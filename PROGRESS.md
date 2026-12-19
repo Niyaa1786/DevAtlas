@@ -11,71 +11,57 @@
 - `typescript`: `^6.0.3`, `vue-tsc`: `^3.4.3`, `@vue/tsconfig`: `^0.9.1`, `@types/node`: `^26.6.12`
 - `tailwindcss`: `^4.3.5`, `@tailwindcss/vite`: `^4.3.5` (CSS-first config, `@custom-variant dark`)
 - `shadcn-vue` CLI: `2.9.0` (cài 14 component: `button`, `tabs`, `accordion`, `alert`, `command`, `tooltip`, `sonner`, `sheet`, `table`, `radio-group`, `card`, `scroll-area`, `collapsible`, `badge` + phụ thuộc `dialog`)
-- `reka-ui`: `^2.12.0`, `vue-sonner`: `^2.1.0`, `cn`: `^0.5.2`, `class-variance-authority`: `^0.7.1` (bổ sung cho `alert`, `badge`, `button`)
+- `reka-ui`: `^2.12.0`, `vue-sonner`: `^2.1.0`, `cn`: `^0.5.2`, `class-variance-authority`: `^0.7.1`
 - `@lucide/vue`: `^1.94.0` (CLI shadcn-vue@2.9.0 tự cài và import gói này; `lucide-vue-next@^1.0.0` đã deprecated)
 - `@vueuse/core`: `^15.1.0`
 - `@fontsource-variable/geist`: `^5.3.1` (có subset `vietnamese`)
 - `@fontsource-variable/geist-mono`: `^5.3.1` (có subset `vietnamese`)
+- `shiki`: `^4.6.1` (fine-grained bundle: `shiki/core` + `shiki/engine/javascript`, theme `github-dark-default`, 9 ngôn ngữ web)
+- `markdown-it`: `^15.1.1`, `@types/markdown-it`: `^14.2.0`
 
-*(Chưa cài `axios`, `zod`, `pinia`, `shiki`, `fuse.js`, `markdown-it` — sẽ cài đúng giai đoạn cần dùng.)*
+*(Chưa cài `axios`, `zod`, `pinia`, `fuse.js` — sẽ cài đúng giai đoạn cần dùng.)*
 
 ## Đã xong
 
 - **Khởi tạo tài liệu dự án** (`dad3f42`): `AGENT.md`, `ROADMAP.md`, `PROGRESS.md`, `README.md`, `.gitignore`.
 - **Bài mẫu chuẩn (nội dung `.md`)** (`6f6e3ee`):
-  - `src/content/frontend/libraries/axios-zod/lessons/01-intro.md` — đã viết đủ 7 mục theo khuôn (`Mục tiêu`, `Giải thích`, `Cú pháp 3 lớp`, `Lỗi thường gặp`, `Quiz` trong frontmatter, `Tóm tắt`, `Đối chiếu tài liệu chính chủ` với 3 link docs Axios). *(Chưa được render lên UI vì pipeline `.md` thuộc Giai đoạn 2.)*
-- **Giai đoạn 1: Dựng khung dự án** (`cfa3515`):
-  - Khởi tạo Vite + Vue 3 + TypeScript `strict: true` (kèm `noUnusedLocals`, `noUnusedParameters`, `noUncheckedSideEffectImports`), alias `@/*` trỏ `./src/*` (`vite.config.ts`, `tsconfig.json`, `tsconfig.app.json`, `tsconfig.node.json`, `index.html`, `src/vite-env.d.ts`).
-  - Cài Tailwind CSS v4 (`@tailwindcss/vite`), font Geist Sans & Geist Mono (variable, hỗ trợ tiếng Việt).
-  - Khởi tạo `components.json` và cài đúng 14 component `shadcn-vue` vào `src/components/ui/` (kèm `dialog` phụ thuộc của `command`).
-  - `src/styles/tokens.css`: file design tokens duy nhất theo AGENT.md mục 3 (light/dark, accent indigo `#4F46E5` / `#818CF8`, callout semantic colors, code block `#0F0F10`, font Geist, bo góc 8px/6px, reduced-motion, focus ring) + mapping shadcn-vue qua `@theme inline`.
-  - `src/composables/useTheme.ts`: dark mode qua `@vueuse/core` `useDark` bọc `try/catch` (lưu duy nhất key `devatlas-theme`). Không có tracking tiến độ hay đăng nhập.
-  - `src/content/tracks.ts` (Frontend đủ 3 category `languages`, `frameworks`, `libraries`; Backend rỗng để kiểm thử ẩn tự động) và 3 `meta.ts` mẫu:
-    - `src/content/frontend/languages/javascript/meta.ts`
-    - `src/content/frontend/frameworks/vue/meta.ts`
-    - `src/content/frontend/libraries/axios-zod/meta.ts`
-  - `src/composables/useContent.ts`: lazy-load `meta.ts` bằng `import.meta.glob`, tự ẩn category rỗng (`getVisibleCategories`).
-  - `src/router/index.ts`: `/`, `/cheatsheet`, `/playground`, `/:track`, `/:track/:category/:course`, `/:track/:category/:course/:lesson`.
-  - Bố cục 3 cột: `src/App.vue`, `src/components/Navbar.vue` (56px sticky, blur, `Ctrl+K`, nút theme, mobile `Sheet`), `src/components/Sidebar.vue` (260px, category viết hoa, tự ẩn category rỗng, Part "Nâng cao" thu gọn mặc định + badge `Nâng cao`, active lesson có nền nhạt + vạch trái indigo), `src/components/SearchCommand.vue`.
-  - Views: `src/views/Home.vue`, `src/views/TrackHome.vue`, `src/views/CourseHome.vue` (và khung placeholder cho `Lesson`, `Cheatsheet`, `Playground`).
-  - Build verification: `vue-tsc -b && vite build` pass sạch, 0 lỗi TS, 0 cảnh báo Vite.
+  - `src/content/frontend/libraries/axios-zod/lessons/01-intro.md` — đủ 7 mục theo khuôn AGENT.md mục 4, 5, 7 (3 mục tiêu, giải thích có ví von đời thường + bảng so sánh + cài đặt, 2 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz trong frontmatter, tóm tắt, 3 link Đối chiếu tài liệu chính chủ).
+- **Giai đoạn 1: Dựng khung dự án** (`cfa3515`, checkpoint `fecd889`):
+  - Vite + Vue 3 + TypeScript `strict: true`, Tailwind CSS v4, font Geist Sans/Mono, 14 component `shadcn-vue`, `src/styles/tokens.css`, `useTheme.ts`, `tracks.ts`, 3 `meta.ts` mẫu (`javascript`, `vue`, `axios-zod`), `useContent.ts`, router, Navbar/Sidebar/SearchCommand, `Home`/`TrackHome`/`CourseHome`.
+- **Giai đoạn 2: Component đặc thù & pipeline render `.md`**:
+  - `src/types/content.ts`: bổ sung types (`DocLink`, `QuizItem`, `LessonFrontmatter`, `TocItem`, `BreakdownRow`, `LessonBlock`, `LoadedLesson`).
+  - `src/lib/frontmatter.ts`: parser YAML frontmatter thuần TypeScript (không thêm thư viện ngoài danh sách cho phép), hỗ trợ CRLF/LF, inline array, block list scalar/object.
+  - `src/lib/slugify.ts`: tạo slug anchor tiếng Việt không trùng lặp cho heading `h2`/`h3`.
+  - `src/lib/shiki.ts`: singleton Shiki fine-grained bundle (`shiki/core` + `createJavaScriptRegexEngine`, không có WASM, không kéo 200+ ngôn ngữ thừa), theme `github-dark-default`, hỗ trợ sentinel tô màu riêng placeholder `<placeholderName>` ở Lớp 1 (kể cả `axios.get<<DataType>>`) mà không ảnh hưởng generic thật (`<User[]>`).
+  - `src/lib/markdown.ts`: parse `.md` bằng `markdown-it` (`html: false`) thành chuỗi `LessonBlock` có kiểu (`heading`, `code`, `breakdown`, `table`, `callout`, `quiz-slot`, `html`), tự trích TOC `h2`/`h3`, mở link ngoài ở tab mới an toàn.
+  - `src/composables/useLessons.ts`: lazy-load `src/content/*/*/*/lessons/*.md` bằng `import.meta.glob(..., { query: '?raw', import: 'default' })` kèm cache bộ nhớ.
+  - `src/components/CodeBlock.vue`: nền `#0F0F10` cả 2 theme, thanh tiêu đề ngôn ngữ + badge `Template` cho Lớp 1, nút Copy bằng `@vueuse/core` `useClipboard` đổi sang `"Đã copy!"` + icon Check trong 1.5s, cuộn ngang trên mobile, hỗ trợ chế độ sơ đồ `Sơ đồ`.
+  - `src/components/SyntaxBreakdown.vue`: dùng shadcn `Table` cho bảng giải phẫu Lớp 2 (`Phần | Ý nghĩa | Bắt buộc? | Kiểu`), hỗ trợ kèm sơ đồ "Đọc từ trái sang phải".
+  - `src/components/Quiz.vue`: dùng shadcn `Card`, `RadioGroup`, `Button`, `Alert`, `Badge`; chấm tại chỗ kèm giải thích và nút "Làm lại". **Không lưu điểm/trạng thái**.
+  - `src/components/DocsReference.vue`: dùng shadcn `Card` hiển thị thẻ "Đối chiếu tài liệu chính chủ" từ frontmatter `docs`.
+  - `src/components/LessonLayout.vue`: bố cục 3 cột cho bài học (content max 720px + TOC phải 200px sticky có `IntersectionObserver` scroll-spy + slot breadcrumb/docs + điều hướng "← Bài trước" / "Bài tiếp theo →").
+  - `src/views/Lesson.vue`: kết nối pipeline render thật bài mẫu `src/content/frontend/libraries/axios-zod/lessons/01-intro.md` (fallback thông báo sạch cho bài chưa viết `.md`).
+  - `src/styles/tokens.css`: bổ sung styling thống nhất cho `.lesson-prose`, `.lesson-callout`, `.code-block-body` và `.code-placeholder`.
+  - `src/views/Home.vue` & `src/content/frontend/libraries/axios-zod/meta.ts`: cập nhật nhãn dẫn tới bài mẫu `01-intro`.
+  - **Kiểm thử**:
+    - `vue-tsc -b && vite build`: pass sạch, 0 lỗi TS, 0 cảnh báo Vite (`01-intro` tách riêng chunk `4.60 kB` gzip; các grammar Shiki split gọn).
+    - Script kiểm tra parser qua Vite SSR (`parseLessonMarkdown` + `highlightCode`) trên `01-intro.md`: parse đúng frontmatter (3 goals, 3 docs, 3 quiz), 17 mục TOC tiếng Việt, 12 code block (đúng 2 block `template=true`, 1 block `diagram=true`), 7/7 placeholder Lớp 1 được bọc `.code-placeholder`, code generic thật `<User[]>` không bị đánh dấu nhầm, 2 bảng `SyntaxBreakdown`, 1 bảng so sánh, 3 callout, 1 `quiz-slot`.
+    - Probe HTTP server phục vụ `dist/` tại `/frontend/libraries/axios-zod/01-intro`: trả `200 OK`.
 
-## Đang làm / Đang dở (ranh giới sạch cuối Giai đoạn 1)
+## Đang làm
 
-Chưa có code viết dở giữa chừng; mọi file đã commit và build sạch. Các phần chưa triển khai (nêu rõ đường dẫn và mục còn thiếu):
-
-- **Giai đoạn 2 (chưa bắt đầu)**:
-  - `src/components/CodeBlock.vue`: chưa tạo (cần Shiki, nền `#0F0F10`, thanh tiêu đề ngôn ngữ + nút Copy `"Đã copy!"`, tô màu riêng placeholder `<...>` ở Lớp 1).
-  - `src/components/Quiz.vue`: chưa tạo (đọc `quiz` từ frontmatter, dùng `RadioGroup`, chấm tại chỗ, không lưu điểm).
-  - `src/components/SyntaxBreakdown.vue`: chưa tạo (bảng giải phẫu Lớp 2 + sơ đồ đọc từ trái sang phải).
-  - `src/components/LessonLayout.vue`: chưa tạo (tách khung bài học 3 cột, mục lục phải highlight heading đang cuộn bằng scroll-spy, Prev/Next).
-  - `src/components/DocsReference.vue`: chưa tạo (render thẻ "Đối chiếu tài liệu chính chủ" từ frontmatter `docs`).
-  - Pipeline render `.md`: chưa cài `shiki`, `markdown-it` (hoặc `unplugin-vue-markdown`) và parser frontmatter để đọc file `lessons/*.md`.
-  - `src/views/Lesson.vue`: hiện chỉ là placeholder hiển thị `sampleToc` tĩnh và `Alert` thông báo; còn thiếu kết nối pipeline `.md` để render `src/content/frontend/libraries/axios-zod/lessons/01-intro.md`.
-- **Giai đoạn 3 (chưa bắt đầu viết thêm bài)**:
-  - `src/content/frontend/libraries/axios-zod/meta.ts`: mới có 5 bài mẫu (3 Core + 2 Nâng cao), cần đồng bộ đầy đủ 37 bài theo `ROADMAP.md` khi viết course `axios-zod` (từ `02-http-methods` trở đi).
-  - `src/content/frontend/languages/javascript/meta.ts` & `src/content/frontend/frameworks/vue/meta.ts`: mới là dữ liệu mẫu kiểm thử khung, chưa có thư mục `lessons/`.
-  - `src/content/frontend/languages/typescript/meta.ts` & `src/content/frontend/libraries/tailwindcss/meta.ts`: chưa tạo (tạo khi tới course đó ở Giai đoạn 3).
-- **Giai đoạn 4 (chưa bắt đầu)**:
-  - `src/components/SearchCommand.vue`: mới lọc theo metadata `tracks.ts`/`meta.ts` bằng `CommandDialog`; còn thiếu tìm kiếm toàn văn bằng `fuse.js` xuyên nội dung mọi bài.
-  - `src/views/Cheatsheet.vue`: mới là placeholder; còn thiếu `src/components/CheatsheetCard.vue` và các file `cheatsheet.ts`.
-  - `src/views/Playground.vue`: mới là placeholder; còn thiếu cài `axios`, `zod` và giao diện gọi API thật (JSONPlaceholder / DummyJSON).
-  - Deploy Vercel: chưa cấu hình (`vercel.json` SPA rewrite nếu cần).
-- **Dọn dẹp nhỏ cần bạn xác nhận**:
-  - `package.json`: còn `lucide-vue-next@^1.0.0` (deprecated, hiện không import ở đâu trong `src/`) song song với `@lucide/vue@^1.94.0` (được `shadcn-vue@2.9.0` và toàn bộ app sử dụng). Chưa gỡ vì đang chờ bạn duyệt.
+- Chờ duyệt kết thúc Giai đoạn 2.
 
 ## Bước tiếp theo
 
-1. Duyệt kết quả Giai đoạn 1 (và xác nhận có gỡ `lucide-vue-next` khỏi `package.json` hay không).
-2. Bắt đầu **Giai đoạn 2**: cài `shiki`, `markdown-it` (hoặc `unplugin-vue-markdown`) + thư viện parse frontmatter; tạo các component đặc thù (`CodeBlock`, `Quiz`, `SyntaxBreakdown`, `LessonLayout`, `DocsReference`); kết nối `src/views/Lesson.vue` với bài mẫu `src/content/frontend/libraries/axios-zod/lessons/01-intro.md` và kiểm tra hiển thị cả light/dark mode.
-3. Sang **Giai đoạn 3**: viết từng bài một theo thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`), sau mỗi bài tick `ROADMAP.md`, cập nhật `PROGRESS.md`, commit.
-4. Cuối cùng **Giai đoạn 4**: `Cheatsheet`, `Playground`, tìm kiếm `Fuse.js` xuyên nội dung bài, và deploy Vercel.
+- **Giai đoạn 3**: viết từng bài một theo thứ tự `ROADMAP.md` (mỗi lượt một bài, bắt đầu với course `axios-zod` từ `02-http-methods`, sau mỗi bài cập nhật `meta.ts`, tick `ROADMAP.md`, cập nhật `PROGRESS.md`, commit).
+  - Sau khi xong `axios-zod` → `javascript` → `typescript` → `vue` → `tailwindcss`.
+- **Giai đoạn 4**: `Cheatsheet` (`CheatsheetCard.vue` + `cheatsheet.ts`), `Playground` (Axios + Zod gọi API thật), tìm kiếm `Fuse.js` xuyên nội dung bài, và deploy Vercel.
 
 ## Quyết định / lưu ý phát sinh
 
-- **Icon package**: `shadcn-vue@2.9.0` mặc định cài và import từ `@lucide/vue` (thay thế chính thức cho `lucide-vue-next` đã deprecated). Code của app cũng dùng `@lucide/vue` để thống nhất.
-- **`cn` & `class-variance-authority`**: `shadcn-vue@2.9.0` import `cn` từ gói npm `cn` (không dùng `src/lib/utils.ts`), và `alert`/`badge`/`button` cần `class-variance-authority@^0.7.1` nên đã cài bổ sung để pass TypeScript.
-- **Vite 8 config**: dùng `import.meta.dirname` thay cho `__dirname` trong `vite.config.ts` để tương thích native config loader.
-- **PowerShell**: trên máy này `npm.ps1` bị chặn execution policy, chạy bằng `npm.cmd` và `npx.cmd`.
-- **Track Backend / Category rỗng**: `tracks.ts` có sẵn track `backend` với 3 category rỗng; UI tự động ẩn category rỗng và hiển thị empty state cho track rỗng mà không phải sửa khung.
-- **Commit `.git` trong sandbox**: sandbox trên Windows chặn ghi `.git/index.lock` và mạng, nên các lệnh `npm.cmd install` / `npx.cmd` / `git commit` cần chạy ngoài sandbox.
+- **Shiki fine-grained bundle**: chuyển từ `import { createHighlighter } from 'shiki'` sang `shiki/core` + `shiki/engine/javascript` + import động riêng từng grammar (`typescript`, `tsx`, `javascript`, `jsx`, `vue`, `html`, `css`, `json`, `bash`) và theme `github-dark-default`. Loại bỏ hoàn toàn WASM chunk và 200+ ngôn ngữ thừa.
+- **Không dùng thư viện ngoài danh sách cho phép**: frontmatter parser viết tay gọn nhẹ trong `src/lib/frontmatter.ts` thay vì cài `gray-matter`/`js-yaml`.
+- **Icon package**: giữ nhất quán `@lucide/vue` (được `shadcn-vue@2.9.0` sử dụng). Chưa gỡ `lucide-vue-next` khỏi `package.json` cho đến khi bạn xác nhận.
+- **PowerShell**: chạy `npm.cmd` / `npx.cmd` do execution policy chặn `npm.ps1`.
+- **Commit `.git` / mạng trong sandbox**: chạy `npm.cmd install` và `git commit` ngoài sandbox.

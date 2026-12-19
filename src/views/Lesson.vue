@@ -1,16 +1,29 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { RouterLink, useRoute } from 'vue-router'
-import { ArrowLeft, ArrowRight, Info } from '@lucide/vue'
+import { CircleCheck, Info, OctagonX, TriangleAlert } from '@lucide/vue'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
-import { Badge } from '@/components/ui/badge'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '@/components/ui/table'
+import CodeBlock from '@/components/CodeBlock.vue'
+import DocsReference from '@/components/DocsReference.vue'
+import LessonLayout from '@/components/LessonLayout.vue'
+import Quiz from '@/components/Quiz.vue'
+import SyntaxBreakdown from '@/components/SyntaxBreakdown.vue'
 import {
   getCategory,
   getLessonNeighbors,
   getTrack,
   loadCourseMeta,
 } from '@/composables/useContent'
-import type { CategoryId, CourseMeta } from '@/types/content'
+import { loadLessonContent } from '@/composables/useLessons'
+import type { CategoryId, CourseMeta, LoadedLesson } from '@/types/content'
 
 const route = useRoute()
 
@@ -21,15 +34,22 @@ const lessonSlug = computed(() => String(route.params.lesson ?? ''))
 
 const track = computed(() => getTrack(trackId.value))
 const category = computed(() => getCategory(trackId.value, categoryId.value))
+const basePath = computed(() => `/${trackId.value}/${categoryId.value}/${courseSlug.value}`)
 
 const course = ref<CourseMeta | null>(null)
+const lesson = ref<LoadedLesson | null>(null)
 const loading = ref(true)
 
 watch(
-  [trackId, categoryId, courseSlug],
-  async ([t, c, s]) => {
+  [trackId, categoryId, courseSlug, lessonSlug],
+  async ([t, c, s, l]) => {
     loading.value = true
-    course.value = await loadCourseMeta(t, c, s)
+    const [courseMeta, lessonData] = await Promise.all([
+      loadCourseMeta(t, c, s),
+      loadLessonContent(t, c, s, l),
+    ])
+    course.value = courseMeta
+    lesson.value = lessonData
     loading.value = false
   },
   { immediate: true },
@@ -41,163 +61,227 @@ const neighbors = computed(() =>
     : { prev: null, next: null, current: null },
 )
 
-const sampleToc = [
-  { id: 'muc-tieu', label: '1. Mục tiêu bài học' },
-  { id: 'giai-thich', label: '2. Giải thích' },
-  { id: 'cu-phap', label: '3. Cú pháp (3 lớp)' },
-  { id: 'loi-thuong-gap', label: '4. Lỗi thường gặp' },
-  { id: 'quiz', label: '5. Quiz' },
-  { id: 'tom-tat', label: '6. Tóm tắt' },
-  { id: 'doi-chieu-tai-lieu', label: '7. Đối chiếu tài liệu chính chủ' },
-]
+const resolvedTitle = computed(
+  () => lesson.value?.frontmatter.title || neighbors.value.current?.title || lessonSlug.value,
+)
+
+const resolvedLevel = computed(
+  () => lesson.value?.frontmatter.level ?? neighbors.value.current?.level ?? 'core',
+)
+
+const resolvedPartTitle = computed(() => lesson.value?.frontmatter.part || undefined)
+
+function calloutClasses(variant: 'info' | 'warning' | 'error' | 'success'): string {
+  switch (variant) {
+    case 'warning':
+      return 'border-l-warning bg-warning-bg'
+    case 'error':
+      return 'border-l-error bg-error-bg'
+    case 'success':
+      return 'border-l-success bg-success-bg'
+    default:
+      return 'border-l-info bg-info-bg'
+  }
+}
+
+function calloutIcon(variant: 'info' | 'warning' | 'error' | 'success') {
+  switch (variant) {
+    case 'warning':
+      return TriangleAlert
+    case 'error':
+      return OctagonX
+    case 'success':
+      return CircleCheck
+    default:
+      return Info
+  }
+}
+
+function calloutIconClass(variant: 'info' | 'warning' | 'error' | 'success'): string {
+  switch (variant) {
+    case 'warning':
+      return 'text-warning'
+    case 'error':
+      return 'text-error'
+    case 'success':
+      return 'text-success'
+    default:
+      return 'text-info'
+  }
+}
 </script>
 
 <template>
-  <div class="mx-auto flex max-w-[1180px] gap-10 px-4 py-10 sm:px-6">
-    <!-- Center Content (max 720px) -->
-    <article class="min-w-0 max-w-[720px] flex-1">
-      <div v-if="loading" class="py-8 text-sm text-muted-foreground">
-        Đang tải bài học...
-      </div>
+  <div v-if="loading" class="mx-auto max-w-[720px] px-4 py-12 text-sm text-muted-foreground sm:px-6">
+    Đang tải bài học...
+  </div>
 
-      <template v-else-if="course && neighbors.current">
-        <!-- Breadcrumb -->
-        <nav class="mb-6 flex flex-wrap items-center gap-2 text-xs text-muted-foreground" aria-label="Breadcrumb">
-          <RouterLink to="/" class="hover:text-foreground">Trang chủ</RouterLink>
-          <span>/</span>
-          <RouterLink :to="`/${trackId}`" class="hover:text-foreground">
-            {{ track?.shortTitle ?? trackId }}
-          </RouterLink>
-          <span>/</span>
-          <span>{{ category?.title ?? categoryId }}</span>
-          <span>/</span>
-          <RouterLink
-            :to="`/${trackId}/${categoryId}/${courseSlug}`"
-            class="hover:text-foreground"
-          >
-            {{ course.shortTitle }}
-          </RouterLink>
-          <span>/</span>
-          <span class="font-medium text-foreground">{{ neighbors.current.slug }}</span>
-        </nav>
+  <!-- Real rendered Markdown lesson -->
+  <LessonLayout
+    v-else-if="course && (lesson || neighbors.current)"
+    :title="resolvedTitle"
+    :level="resolvedLevel"
+    :course-title="course.shortTitle"
+    :part-title="resolvedPartTitle"
+    :toc="lesson?.toc ?? []"
+    :prev="neighbors.prev"
+    :next="neighbors.next"
+    :base-path="basePath"
+  >
+    <template #breadcrumb>
+      <nav
+        class="mb-6 flex flex-wrap items-center gap-2 text-xs text-muted-foreground"
+        aria-label="Breadcrumb"
+      >
+        <RouterLink to="/" class="hover:text-foreground">Trang chủ</RouterLink>
+        <span>/</span>
+        <RouterLink :to="`/${trackId}`" class="hover:text-foreground">
+          {{ track?.shortTitle ?? trackId }}
+        </RouterLink>
+        <span>/</span>
+        <span>{{ category?.title ?? categoryId }}</span>
+        <span>/</span>
+        <RouterLink :to="basePath" class="hover:text-foreground">
+          {{ course.shortTitle }}
+        </RouterLink>
+        <span>/</span>
+        <span class="font-medium text-foreground">{{ lessonSlug }}</span>
+      </nav>
+    </template>
 
-        <!-- Title & badges -->
-        <header class="space-y-3 border-b pb-6">
-          <div class="flex flex-wrap items-center gap-2">
-            <Badge variant="secondary" class="rounded-[4px] text-[11px]">
-              {{ course.shortTitle }}
-            </Badge>
-            <Badge
-              v-if="neighbors.current.level === 'advanced'"
-              variant="outline"
-              class="rounded-[4px] text-[11px]"
-            >
-              Nâng cao
-            </Badge>
-          </div>
-          <h1 class="text-foreground">{{ neighbors.current.title }}</h1>
-          <p v-if="neighbors.current.level === 'advanced'" class="text-sm text-muted-foreground">
-            Bài này tuỳ chọn, học khi đã vững phần Cơ bản.
-          </p>
-        </header>
+    <!-- Rendered lesson blocks -->
+    <div v-if="lesson" class="lesson-prose">
+      <template v-for="(block, idx) in lesson.blocks" :key="idx">
+        <!-- Heading h2 / h3 -->
+        <h2
+          v-if="block.type === 'heading' && block.level === 2"
+          :id="block.id"
+          class="group mt-10 mb-4 scroll-mt-24 border-b pb-2 text-[26px] font-semibold tracking-tight text-foreground first:mt-0"
+        >
+          <a
+            :href="`#${block.id}`"
+            class="no-underline! text-foreground! hover:text-brand!"
+            v-html="block.html"
+          />
+        </h2>
 
-        <!-- Stage 1 placeholder alert -->
-        <Alert class="mt-8 rounded-[8px] border-l-[3px] border-l-info bg-info-bg">
-          <Info class="size-4 text-info" />
-          <AlertTitle>Khung bài học — Giai đoạn 1</AlertTitle>
-          <AlertDescription class="mt-1 text-sm leading-relaxed">
-            Trang này chỉ kiểm thử bố cục 3 cột, sidebar, dark mode và điều hướng
-            <code>/:track/:category/:course/:lesson</code>. Pipeline render Markdown cùng các
-            component <code>CodeBlock</code>, <code>Quiz</code>, <code>SyntaxBreakdown</code>,
-            <code>LessonLayout</code>, <code>DocsReference</code> sẽ được triển khai ở
-            <strong>Giai đoạn 2</strong>.
-          </AlertDescription>
-        </Alert>
+        <h3
+          v-else-if="block.type === 'heading' && block.level === 3"
+          :id="block.id"
+          class="mt-7 mb-3 scroll-mt-24 text-[20px] font-semibold tracking-tight text-foreground"
+          v-html="block.html"
+        />
 
-        <!-- Structural placeholder sections matching AGENT.md mục 4 -->
-        <div class="mt-10 space-y-8 text-muted-foreground">
-          <section v-for="section in sampleToc" :id="section.id" :key="section.id" class="space-y-2">
-            <h2 class="text-xl font-semibold tracking-tight text-foreground">
-              {{ section.label }}
-            </h2>
-            <p class="text-sm leading-relaxed">
-              Vị trí hiển thị nội dung cho mục <em>{{ section.label }}</em> theo khuôn bài học bắt
-              buộc (AGENT.md mục 4–7).
-            </p>
-          </section>
+        <!-- Code block (Shiki + Copy + Layer 1 placeholders) -->
+        <CodeBlock
+          v-else-if="block.type === 'code'"
+          :code="block.code"
+          :lang="block.lang"
+          :title="block.title"
+          :highlight-placeholders="block.highlightPlaceholders"
+          :is-diagram="block.isDiagram"
+        />
+
+        <!-- Layer 2 Syntax Breakdown Table -->
+        <SyntaxBreakdown
+          v-else-if="block.type === 'breakdown'"
+          :headers="block.headers"
+          :rows="block.rows"
+        />
+
+        <!-- Regular Markdown Table (using shadcn-vue Table) -->
+        <div
+          v-else-if="block.type === 'table'"
+          class="my-5 overflow-hidden rounded-[8px] border bg-card"
+        >
+          <Table>
+            <TableHeader class="bg-surface">
+              <TableRow class="hover:bg-surface">
+                <TableHead
+                  v-for="(header, hIdx) in block.headers"
+                  :key="hIdx"
+                  class="h-10 px-4 text-xs font-semibold tracking-wide text-muted-foreground"
+                  v-html="header"
+                />
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              <TableRow
+                v-for="(row, rIdx) in block.rows"
+                :key="rIdx"
+                class="align-top transition-colors hover:bg-surface/60"
+              >
+                <TableCell
+                  v-for="(cell, cIdx) in row"
+                  :key="cIdx"
+                  class="px-4 py-3 text-sm leading-relaxed text-foreground [&_code]:rounded-[4px] [&_code]:border [&_code]:bg-surface [&_code]:px-1 [&_code]:py-0.5 [&_code]:font-mono [&_code]:text-[0.85em]"
+                  v-html="cell"
+                />
+              </TableRow>
+            </TableBody>
+          </Table>
         </div>
 
-        <!-- Prev / Next Navigation -->
-        <nav
-          class="mt-12 grid gap-4 border-t pt-6 sm:grid-cols-2"
-          aria-label="Điều hướng bài trước và bài tiếp theo"
+        <!-- Stripe-style Callout -->
+        <div
+          v-else-if="block.type === 'callout'"
+          class="lesson-callout my-5 flex items-start gap-3 rounded-[8px] border border-l-[3px] px-4 py-3.5"
+          :class="calloutClasses(block.variant)"
         >
-          <RouterLink
-            v-if="neighbors.prev"
-            :to="`/${trackId}/${categoryId}/${courseSlug}/${neighbors.prev.slug}`"
-            class="group flex flex-col gap-1 rounded-[8px] border p-4 transition-colors duration-150 hover:border-brand/50 hover:bg-surface"
-          >
-            <span class="inline-flex items-center gap-1 text-xs text-muted-foreground">
-              <ArrowLeft class="size-3.5" />
-              Bài trước
-            </span>
-            <span class="text-sm font-medium text-foreground group-hover:text-brand">
-              {{ neighbors.prev.title }}
-            </span>
-          </RouterLink>
-          <div v-else />
+          <component
+            :is="calloutIcon(block.variant)"
+            class="mt-0.5 size-4 shrink-0"
+            :class="calloutIconClass(block.variant)"
+          />
+          <div class="min-w-0 flex-1 text-foreground" v-html="block.html" />
+        </div>
 
-          <RouterLink
-            v-if="neighbors.next"
-            :to="`/${trackId}/${categoryId}/${courseSlug}/${neighbors.next.slug}`"
-            class="group flex flex-col items-end gap-1 rounded-[8px] border p-4 text-right transition-colors duration-150 hover:border-brand/50 hover:bg-surface"
-          >
-            <span class="inline-flex items-center gap-1 text-xs text-muted-foreground">
-              Bài tiếp theo
-              <ArrowRight class="size-3.5" />
-            </span>
-            <span class="text-sm font-medium text-foreground group-hover:text-brand">
-              {{ neighbors.next.title }}
-            </span>
-          </RouterLink>
-        </nav>
+        <!-- Interactive Quiz Slot (reads frontmatter quiz, no persistence) -->
+        <Quiz
+          v-else-if="block.type === 'quiz-slot'"
+          :items="lesson.frontmatter.quiz"
+        />
+
+        <!-- Standard Markdown HTML block -->
+        <div v-else-if="block.type === 'html'" v-html="block.html" />
       </template>
+    </div>
 
-      <Alert v-else class="rounded-[8px]">
-        <AlertTitle>Không tìm thấy bài học</AlertTitle>
-        <AlertDescription>
-          Bài học <code>{{ lessonSlug }}</code> không tồn tại trong khoá học này.
-          <RouterLink
-            :to="`/${trackId}/${categoryId}/${courseSlug}`"
-            class="ml-1 font-medium text-brand hover:underline"
-          >
-            Quay về trang khoá học
-          </RouterLink>
-        </AlertDescription>
-      </Alert>
-    </article>
+    <!-- Placeholder for Stage 1 sample lessons without .md file yet -->
+    <Alert v-else class="rounded-[8px] border-l-[3px] border-l-info bg-info-bg">
+      <Info class="size-4 text-info" />
+      <AlertTitle>Bài học chưa có nội dung</AlertTitle>
+      <AlertDescription class="mt-1 text-sm leading-relaxed">
+        File Markdown cho bài <code>{{ lessonSlug }}.md</code> chưa được viết (sẽ bổ sung ở
+        <strong>Giai đoạn 3</strong>). Bạn có thể xem bài mẫu đã render hoàn chỉnh tại
+        <RouterLink
+          to="/frontend/libraries/axios-zod/01-intro"
+          class="font-medium text-brand hover:underline"
+        >
+          Axios + Zod — 01. Giới thiệu
+        </RouterLink>.
+      </AlertDescription>
+    </Alert>
 
-    <!-- Right TOC (Desktop xl: 200px sticky) -->
-    <aside
-      v-if="course && neighbors.current"
-      class="hidden w-[200px] shrink-0 xl:block"
-      aria-label="Trên trang này"
-    >
-      <div class="sticky top-24 space-y-3">
-        <p class="text-xs font-semibold tracking-tight text-foreground">
-          Trên trang này
-        </p>
-        <ul class="space-y-2 border-l pl-3 text-xs">
-          <li v-for="item in sampleToc" :key="item.id">
-            <a
-              :href="`#${item.id}`"
-              class="block leading-snug text-muted-foreground transition-colors duration-150 hover:text-foreground"
-            >
-              {{ item.label }}
-            </a>
-          </li>
-        </ul>
-      </div>
-    </aside>
+    <!-- DocsReference card at the bottom of the lesson -->
+    <template #docs>
+      <DocsReference
+        v-if="lesson && lesson.frontmatter.docs.length > 0"
+        :docs="lesson.frontmatter.docs"
+      />
+    </template>
+  </LessonLayout>
+
+  <!-- Not found -->
+  <div v-else class="mx-auto max-w-[720px] px-4 py-10 sm:px-6">
+    <Alert class="rounded-[8px]">
+      <AlertTitle>Không tìm thấy bài học</AlertTitle>
+      <AlertDescription>
+        Bài học <code>{{ lessonSlug }}</code> không tồn tại trong khoá học này.
+        <RouterLink :to="basePath" class="ml-1 font-medium text-brand hover:underline">
+          Quay về trang khoá học
+        </RouterLink>
+      </AlertDescription>
+    </Alert>
   </div>
 </template>

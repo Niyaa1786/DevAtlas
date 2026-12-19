@@ -24,7 +24,7 @@ const meta: CourseMeta = {
         {
           slug: '01-intro',
           title: 'Axios là gì? Khác gì fetch? Cài đặt và request đầu tiên',
-          summary: 'Bài mẫu chuẩn sẽ được kết nối pipeline render Markdown ở Giai đoạn 2.',
+          summary: 'Bài mẫu chuẩn (đủ khuôn 3 lớp, Quiz và Đối chiếu tài liệu chính chủ).',
           level: 'core',
           order: 1,
         },

@@ -9,8 +9,8 @@ Mỗi bài phải có mục cuối "Đối chiếu tài liệu chính chủ" (AG
 
 - [x] Khung: layout 3 cột, router /:track/:category/:course/:lesson, tokens.css, dark mode
 - [x] Đăng ký tracks.ts + meta.ts (Track → Category → Course → Part, level), sidebar nhóm theo Category
-- [ ] Component: CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, Sidebar, CheatsheetCard, DocsReference
-- [ ] Pipeline render .md (frontmatter, mục lục phải, Shiki, thẻ DocsReference từ frontmatter `docs`)
+- [ ] Component: CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, Sidebar, DocsReference (xong), CheatsheetCard (Giai đoạn 4)
+- [x] Pipeline render .md (frontmatter, mục lục phải, Shiki, thẻ DocsReference từ frontmatter `docs`)
 - [x] Trang Home (chia Track, 3 khối Category) + TrackHome + CourseHome
 - [ ] Tìm kiếm Ctrl+K xuyên course
 - [ ] Trang Cheatsheet (mỗi course 1 cheatsheet, có tìm kiếm + copy)
@@ -23,7 +23,7 @@ Nguồn chính chủ: axios-http.com, zod.dev
 
 ## Part A: Axios (Cơ bản)
 
-- [x] 01-intro (BÀI MẪU CHUẨN — đã viết xong file .md ở commit 6f6e3ee, chờ nối pipeline render Giai đoạn 2)
+- [x] 01-intro (BÀI MẪU CHUẨN — đã xong nội dung .md và nối pipeline render Giai đoạn 2)
 - [ ] 02-http-methods  03-request-options (params/headers/data/timeout)
 - [ ] 04-axios-create  05-generic-response  06-interceptor-request  07-interceptor-response
 - [ ] 08-error-handling  09-abort-request  10-api-structure

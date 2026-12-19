@@ -72,7 +72,7 @@ function totalLessons(course: CourseMeta) {
         <Button as-child variant="outline" class="rounded-[6px]">
           <RouterLink to="/frontend/libraries/axios-zod/01-intro">
             <BookOpen class="mr-1.5 size-4" />
-            Xem khung bài học mẫu
+            Xem bài mẫu: Axios 01
           </RouterLink>
         </Button>
       </div>
