@@ -95,8 +95,14 @@ const firstLesson = computed(() => course.value?.parts[0]?.lessons[0] ?? null)
         </div>
       </header>
 
-      <!-- Parts & Lessons -->
-      <div class="mt-10 space-y-10">
+      <p
+        v-if="course.parts.length === 0"
+        class="mt-10 rounded-[8px] border border-dashed px-4 py-8 text-sm text-muted-foreground"
+      >
+        Sắp ra mắt
+      </p>
+
+      <div v-else class="mt-10 space-y-10">
         <section
           v-for="part in course.parts"
           :key="part.id"

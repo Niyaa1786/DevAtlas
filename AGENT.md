@@ -39,9 +39,9 @@ src/
 ├─ content/
 │  ├─ tracks.ts                       (track → category → danh sách course)
 │  └─ <track>/<category>/<course>/
-│     ├─ meta.ts                      (tên, mô tả, icon, Part → bài, mỗi bài có level)
+│     ├─ meta.ts                      (tên, mô tả, icon, danh sách Part: id, title, level, description — KHÔNG có mảng lessons)
 │     ├─ cheatsheet.ts
-│     └─ lessons/NN-ten-bai.md        (frontmatter: title, level, goals, quiz, docs; thân bài Markdown)
+│     └─ lessons/NN-ten-bai.md        (frontmatter: title, level, part, order, goals, quiz, docs; slug = tên file bỏ .md)
 ├─ views/               (Home, TrackHome, CourseHome, Lesson, Cheatsheet, Playground)
 ├─ router/              (route: /:track/:category/:course/:lesson)
 ├─ api/ schemas/        (chỉ cho Playground demo)
@@ -51,7 +51,9 @@ src/
 Ví dụ: src/content/frontend/libraries/axios-zod/lessons/01-intro.md
 
 - Nội dung tách khỏi giao diện. Mỗi course lazy-load bằng `import()`.
-- Thêm course/track mới = thêm thư mục content + đăng ký trong tracks.ts/meta.ts, KHÔNG sửa khung.
+- Danh sách bài của mỗi course tự sinh từ `lessons/*.md` (chỉ parse frontmatter: `title`, `level`, `part`, `order`). Slug = tên file bỏ đuôi `.md`. Bài gom theo `part` khớp `title` của Part trong `meta.ts`, sắp theo `order`. Bài `level: advanced` vào Part Nâng cao.
+- Thêm bài mới chỉ cần tạo file `.md`, KHÔNG sửa `meta.ts`.
+- Thêm course/track mới = thêm thư mục content + đăng ký trong tracks.ts và meta.ts (thông tin course và các Part), KHÔNG sửa khung.
 - Mỗi course chia thành các **Part** (ví dụ course Vue: Cơ bản, Vue Router, Pinia, Nâng cao).
 - Mỗi course có Part cuối tên **"Nâng cao"** (xem mục 6).
 

@@ -125,7 +125,10 @@ function totalLessons(course: CourseMeta) {
                   v-if="getCourse(category.id, slug)"
                   class="flex items-center justify-between border-t pt-3 text-xs text-muted-foreground"
                 >
-                  <span>
+                  <span v-if="totalLessons(getCourse(category.id, slug)!) === 0">
+                    Sắp ra mắt
+                  </span>
+                  <span v-else>
                     {{ getCourse(category.id, slug)!.parts.length }} Part ·
                     {{ totalLessons(getCourse(category.id, slug)!) }} bài
                   </span>

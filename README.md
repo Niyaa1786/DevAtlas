@@ -26,6 +26,8 @@ Không đăng nhập, không theo dõi tiến độ học.
 **Đường dẫn bài:** `src/content/<track>/<category>/<course>/lessons/NN-ten-bai.md`
 **Route:** `/:track/:category/:course/:lesson`
 
+**Thêm bài mới chỉ cần tạo file `.md`, KHÔNG sửa `meta.ts`.** Slug là tên file bỏ đuôi `.md`. Frontmatter `part` phải khớp `title` của Part đã khai trong `meta.ts`. `meta.ts` chỉ giữ tên course và danh sách Part (`id`, `title`, `level`, `description`), không khai từng bài.
+
 **Bộ file ở thư mục gốc (AI phải đọc đầu mỗi phiên):**
 
 | File | Vai trò |
@@ -313,8 +315,9 @@ ROADMAP.md và meta.ts của course. Part Nâng cao luôn là Part cuối. Chưa
 ```
 Thêm bài "[tên bài]" vào course [course], Part [tên Part], level [core | advanced],
 đặt sau bài [NN-ten-bai]. Đánh số lại tên file các bài phía sau nếu cần và cập nhật
-mọi link nội bộ bị ảnh hưởng, meta.ts và ROADMAP.md. Chưa viết nội dung bài, chỉ tạo mục
-trong ROADMAP (chưa tick).
+mọi link nội bộ bị ảnh hưởng và ROADMAP.md. Thêm bài mới chỉ cần tạo file .md,
+KHÔNG sửa meta.ts. Frontmatter `part` phải khớp title của Part trong meta.ts;
+slug = tên file bỏ đuôi .md. Chưa viết nội dung bài, chỉ tạo mục trong ROADMAP (chưa tick).
 ```
 
 ### 6.4. Tách một course thành hai

@@ -167,8 +167,14 @@ watch(
                 <span class="truncate">{{ getCourse(activeTrackId, category.id, slug)!.shortTitle }}</span>
               </RouterLink>
 
-              <!-- Parts & Lessons inside each course -->
-              <div class="ml-2 space-y-1 border-l pl-2">
+              <p
+                v-if="getCourse(activeTrackId, category.id, slug)!.parts.length === 0"
+                class="ml-2 px-2 py-1 text-xs text-muted-foreground"
+              >
+                Sắp ra mắt
+              </p>
+
+              <div v-else class="ml-2 space-y-1 border-l pl-2">
                 <Collapsible
                   v-for="part in getCourse(activeTrackId, category.id, slug)!.parts"
                   :key="part.id"

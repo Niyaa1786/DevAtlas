@@ -1,15 +1,45 @@
 import { computed } from 'vue'
 import { tracks } from '@/content/tracks'
-import type { CategoryId, CategoryMeta, CourseMeta, LessonMeta, TrackMeta } from '@/types/content'
+import { parseFrontmatter } from '@/lib/frontmatter'
+import type {
+  CategoryId,
+  CategoryMeta,
+  CourseMeta,
+  CourseMetaFile,
+  CoursePart,
+  CoursePartDefinition,
+  LessonLevel,
+  LessonMeta,
+  TrackMeta,
+} from '@/types/content'
 
 // Lazy-load mọi file meta.ts trong src/content/<track>/<category>/<course>/meta.ts
 // Thêm course/track mới chỉ cần thêm thư mục + đăng ký trong tracks.ts.
-const metaModules = import.meta.glob<{ default: CourseMeta }>(
+const metaModules = import.meta.glob<{ default: CourseMetaFile }>(
   '../content/*/*/*/meta.ts',
   { eager: false },
 )
 
-const courseCache = new Map<string, CourseMeta>()
+// Chỉ đọc frontmatter để lập mục lục. Thân bài không được giữ trong cache sidebar.
+const lessonRawModules = import.meta.glob<string>(
+  '../content/*/*/*/lessons/*.md',
+  {
+    query: '?raw',
+    import: 'default',
+    eager: false,
+  },
+)
+
+interface LessonFileSummary {
+  slug: string
+  title: string
+  level: LessonLevel
+  part: string
+  order: number
+}
+
+const courseCache = new Map<string, Promise<CourseMeta | null>>()
+const lessonIndexCache = new Map<string, Promise<LessonFileSummary[]>>()
 
 function courseKey(track: string, category: string, course: string): string {
   return `${track}/${category}/${course}`
@@ -17,6 +47,106 @@ function courseKey(track: string, category: string, course: string): string {
 
 function findModulePath(track: string, category: string, course: string): string | undefined {
   return `../content/${track}/${category}/${course}/meta.ts`
+}
+
+function isAdvancedPart(part: CoursePartDefinition): boolean {
+  return part.level === 'advanced' || part.title.toLowerCase().includes('nâng cao')
+}
+
+function lessonSlugFromPath(path: string): string | null {
+  const match = path.match(/\/lessons\/([^/]+)\.md$/)
+  return match?.[1] ?? null
+}
+
+async function loadLessonIndex(
+  track: string,
+  category: string,
+  course: string,
+): Promise<LessonFileSummary[]> {
+  const key = courseKey(track, category, course)
+  const cached = lessonIndexCache.get(key)
+  if (cached) return cached
+
+  const task = (async () => {
+    const prefix = `../content/${track}/${category}/${course}/lessons/`
+    const entries = Object.entries(lessonRawModules).filter(([path]) => path.startsWith(prefix))
+    const lessons = await Promise.all(
+      entries.map(async ([path, loader]) => {
+        const slug = lessonSlugFromPath(path)
+        if (!slug) return null
+        const raw = await loader()
+        const { frontmatter } = parseFrontmatter(raw)
+        return {
+          slug,
+          title: frontmatter.title || slug,
+          level: frontmatter.level,
+          part: frontmatter.part,
+          order: frontmatter.order,
+        } satisfies LessonFileSummary
+      }),
+    )
+    return lessons.filter((item): item is LessonFileSummary => item !== null)
+  })()
+
+  lessonIndexCache.set(key, task)
+  return task
+}
+
+function placeLesson(parts: CoursePart[], lesson: LessonFileSummary): CoursePart | undefined {
+  const byTitle = parts.find((part) => part.title === lesson.part)
+  if (lesson.level === 'advanced') {
+    if (byTitle && isAdvancedPart(byTitle)) return byTitle
+    return parts.find(isAdvancedPart) ?? byTitle
+  }
+  return byTitle
+}
+
+function attachLessons(source: CourseMetaFile, indexed: LessonFileSummary[]): CourseMeta {
+  const parts: CoursePart[] = source.parts.map((part) => ({ ...part, lessons: [] }))
+
+  for (const item of indexed) {
+    const target = placeLesson(parts, item)
+    if (!target) {
+      if (import.meta.env.DEV) {
+        console.warn(
+          `[content] Bài ${source.slug}/${item.slug} có part "${item.part}" không khớp title nào trong meta.ts`,
+        )
+      }
+      continue
+    }
+    const lesson: LessonMeta = {
+      slug: item.slug,
+      title: item.title,
+      level: item.level,
+      order: item.order,
+    }
+    target.lessons.push(lesson)
+  }
+
+  for (const part of parts) {
+    part.lessons.sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
+  }
+
+  return {
+    ...source,
+    parts: parts.filter((part) => part.lessons.length > 0),
+  }
+}
+
+async function hydrateCourse(
+  track: string,
+  category: string,
+  course: string,
+): Promise<CourseMeta | null> {
+  const modulePath = findModulePath(track, category, course)
+  const loader = modulePath ? metaModules[modulePath] : undefined
+  if (!loader) return null
+
+  const [mod, indexed] = await Promise.all([
+    loader(),
+    loadLessonIndex(track, category, course),
+  ])
+  return attachLessons(mod.default, indexed)
 }
 
 export async function loadCourseMeta(
@@ -28,13 +158,11 @@ export async function loadCourseMeta(
   const cached = courseCache.get(key)
   if (cached) return cached
 
-  const modulePath = findModulePath(track, category, course)
-  const loader = modulePath ? metaModules[modulePath] : undefined
-  if (!loader) return null
-
-  const mod = await loader()
-  courseCache.set(key, mod.default)
-  return mod.default
+  const task = hydrateCourse(track, category, course)
+  courseCache.set(key, task)
+  const result = await task
+  if (!result) courseCache.delete(key)
+  return result
 }
 
 export async function loadTrackCourses(trackId: string): Promise<CourseMeta[]> {

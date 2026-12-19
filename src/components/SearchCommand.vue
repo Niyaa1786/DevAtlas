@@ -60,7 +60,7 @@ function navigate(path: string) {
 
       <CommandSeparator />
 
-      <CommandGroup heading="Bài học (mẫu Giai đoạn 1)">
+      <CommandGroup heading="Bài học">
         <template v-for="course in courses" :key="`lessons-${course.slug}`">
           <template v-for="part in course.parts" :key="`${course.slug}-${part.id}`">
             <CommandItem

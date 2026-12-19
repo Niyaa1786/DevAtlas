@@ -10,11 +10,16 @@ export interface LessonMeta {
   order: number
 }
 
-export interface CoursePart {
+/** Part khai trong meta.ts: thứ tự và tên, không kèm danh sách bài. */
+export interface CoursePartDefinition {
   id: string
   title: string
   level: LessonLevel
   description?: string
+}
+
+/** Part sau khi đã gắn bài sinh từ lessons/*.md. */
+export interface CoursePart extends CoursePartDefinition {
   lessons: LessonMeta[]
 }
 
@@ -82,7 +87,7 @@ export interface LoadedLesson {
   rawMarkdown: string
 }
 
-export interface CourseMeta {
+interface CourseMetaBase {
   slug: string
   track: string
   category: CategoryId
@@ -92,6 +97,15 @@ export interface CourseMeta {
   icon: string
   orderLabel?: string
   officialDocs?: DocLink[]
+}
+
+/** Nội dung file meta.ts: chỉ mô tả course và các Part, không có mảng lessons. */
+export interface CourseMetaFile extends CourseMetaBase {
+  parts: CoursePartDefinition[]
+}
+
+/** Course đã gắn bài, dùng cho Sidebar, CourseHome và điều hướng trước/sau. */
+export interface CourseMeta extends CourseMetaBase {
   parts: CoursePart[]
 }
 

@@ -72,9 +72,8 @@
 ## Bước tiếp theo
 
 - **Giai đoạn 3 (tiếp tục Vue / Part B: Vue Router)**: `16-navigation` (`RouterLink`, `useRouter`), `17-navigation-guards`, `18-lazy-loading-routes`.
-- Sau khi xong Part B (hoặc khi bạn muốn hiển thị lên sidebar), cập nhật `src/content/frontend/frameworks/vue/meta.ts`.
-  - *Lưu ý đồng bộ sau khi xong Part A:* cập nhật `src/content/frontend/frameworks/vue/meta.ts` để hiển thị đủ các bài đã viết lên sidebar (hiện vẫn giữ slug mẫu Giai đoạn 1).
-  - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
+- Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
+  - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
 - **Giai đoạn 4**: `Cheatsheet` (`CheatsheetCard.vue` + `cheatsheet.ts`), `Playground` (Axios + Zod gọi API thật), tìm kiếm `Fuse.js` xuyên nội dung bài, và deploy Vercel.
 

@@ -189,9 +189,12 @@ function totalLessons(course: CourseMeta) {
                 v-if="getCourse(activeTrack.id, category.id, slug)"
                 class="flex items-center justify-between border-t pt-3 text-xs text-muted-foreground"
               >
-                <span>
+                <span v-if="totalLessons(getCourse(activeTrack.id, category.id, slug)!) === 0">
+                  Sắp ra mắt
+                </span>
+                <span v-else>
                   {{ getCourse(activeTrack.id, category.id, slug)!.parts.length }} Part ·
-                  {{ totalLessons(getCourse(activeTrack.id, category.id, slug)!) }} bài (mẫu)
+                  {{ totalLessons(getCourse(activeTrack.id, category.id, slug)!) }} bài
                 </span>
                 <span class="inline-flex items-center gap-1 font-medium text-brand">
                   Xem

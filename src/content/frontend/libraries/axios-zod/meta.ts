@@ -1,13 +1,12 @@
-import type { CourseMeta } from '@/types/content'
+import type { CourseMetaFile } from '@/types/content'
 
-const meta: CourseMeta = {
+const meta: CourseMetaFile = {
   slug: 'axios-zod',
   track: 'frontend',
   category: 'libraries',
   title: 'Axios + Zod',
   shortTitle: 'Axios + Zod',
-  description:
-    'Gọi API an toàn với Axios và kiểm tra dữ liệu runtime với Zod + TypeScript strict. Dữ liệu mẫu cho Giai đoạn 1.',
+  description: 'Gọi API an toàn với Axios và kiểm tra dữ liệu runtime với Zod + TypeScript strict.',
   icon: 'ShieldCheck',
   orderLabel: 'Bước 3',
   officialDocs: [
@@ -16,55 +15,28 @@ const meta: CourseMeta = {
   ],
   parts: [
     {
-      id: 'core',
-      title: 'Part A: Axios (Cơ bản)',
+      id: 'axios',
+      title: 'Part A: Axios',
       level: 'core',
       description: 'Cài đặt, gửi HTTP request, cấu hình instance và xử lý lỗi.',
-      lessons: [
-        {
-          slug: '01-intro',
-          title: 'Axios là gì? Khác gì fetch? Cài đặt và request đầu tiên',
-          summary: 'Bài mẫu chuẩn (đủ khuôn 3 lớp, Quiz và Đối chiếu tài liệu chính chủ).',
-          level: 'core',
-          order: 1,
-        },
-        {
-          slug: '02-http-methods',
-          title: 'Các phương thức HTTP: GET, POST, PUT, PATCH, DELETE',
-          summary: 'Dữ liệu mẫu kiểm thử khung giao diện (chưa viết nội dung bài).',
-          level: 'core',
-          order: 2,
-        },
-        {
-          slug: '03-axios-create',
-          title: 'Tạo instance với axios.create()',
-          summary: 'Dữ liệu mẫu kiểm thử khung giao diện (chưa viết nội dung bài).',
-          level: 'core',
-          order: 3,
-        },
-      ],
+    },
+    {
+      id: 'zod',
+      title: 'Part B: Zod',
+      level: 'core',
+      description: 'Kiểm tra dữ liệu runtime, suy luận kiểu và xử lý lỗi validation.',
+    },
+    {
+      id: 'axios-zod',
+      title: 'Part C: Kết hợp Axios + Zod',
+      level: 'core',
+      description: 'Kết hợp request HTTP với validation dữ liệu trong ứng dụng thực tế.',
     },
     {
       id: 'advanced',
-      title: 'Part B: Nâng cao',
+      title: 'Part D: Nâng cao',
       level: 'advanced',
       description: 'Tuỳ chọn, học khi đã vững phần Cơ bản.',
-      lessons: [
-        {
-          slug: '04-adv-axios-retry-cache',
-          title: 'Cơ chế retry và cache request với Axios',
-          summary: 'Dữ liệu mẫu kiểm thử Part Nâng cao thu gọn mặc định.',
-          level: 'advanced',
-          order: 4,
-        },
-        {
-          slug: '05-adv-zod-discriminated-union',
-          title: 'Discriminated Union và xử lý lỗi tuỳ biến trong Zod',
-          summary: 'Dữ liệu mẫu kiểm thử Part Nâng cao thu gọn mặc định.',
-          level: 'advanced',
-          order: 5,
-        },
-      ],
     },
   ],
 }
