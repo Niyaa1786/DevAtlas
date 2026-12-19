@@ -62,15 +62,17 @@
   - `src/content/frontend/frameworks/vue/lessons/11-provide-inject.md` (`d203ee7`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/12-typing-vue-ts.md` (`67f45ae`) — đủ 7 mục theo khuôn, hoàn tất **12/12 bài Part A: Vue cơ bản**.
   - `src/content/frontend/frameworks/vue/lessons/13-router-setup.md` (`6243193`) — đủ 7 mục theo khuôn, 2 link `router.vuejs.org`.
-  - `src/content/frontend/frameworks/vue/lessons/14-dynamic-routes.md` — đủ 7 mục theo khuôn (278 dòng, ví von biển chỉ đường lắp số phòng, bảng so sánh Static vs Dynamic, 2 mục cú pháp 3 lớp: `:id` + 404 catch-all, `useRoute()` + `watch` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `router.vuejs.org`). Verified qua Vite SSR parser.
+  - `src/content/frontend/frameworks/vue/lessons/14-dynamic-routes.md` (`085e16f`) — đủ 7 mục theo khuôn, 2 link `router.vuejs.org`.
+  - `src/content/frontend/frameworks/vue/lessons/15-nested-routes.md` — đủ 7 mục theo khuôn (288 dòng, ví von búp bê Nga, bảng so sánh Flat vs Nested, 2 mục cú pháp 3 lớp: `children` + `<RouterView />` lồng nhau + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `router.vuejs.org`). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đang viết 5 bài kế tiếp của `vue` (đã xong `11`, `12`, `13`, `14`; còn bài thứ 5: `15-nested-routes`).
+- Đã hoàn tất 5 bài trong lượt này (`11` → `15`). Tổng tiến độ course `vue`: **12/12 Part A (Vue cơ bản)** + **3/6 Part B (Vue Router)** = **15/30 bài**.
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part B: Vue Router)**: `15-nested-routes`.
+- **Giai đoạn 3 (tiếp tục Vue / Part B: Vue Router)**: `16-navigation` (`RouterLink`, `useRouter`), `17-navigation-guards`, `18-lazy-loading-routes`.
+- Sau khi xong Part B (hoặc khi bạn muốn hiển thị lên sidebar), cập nhật `src/content/frontend/frameworks/vue/meta.ts`.
   - *Lưu ý đồng bộ sau khi xong Part A:* cập nhật `src/content/frontend/frameworks/vue/meta.ts` để hiển thị đủ các bài đã viết lên sidebar (hiện vẫn giữ slug mẫu Giai đoạn 1).
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.

@@ -100,7 +100,8 @@ Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
 
 - [x] 13-router-setup
 - [x] 14-dynamic-routes
-- [ ] 15-nested-routes  16-navigation (RouterLink, useRouter)
+- [x] 15-nested-routes
+- [ ] 16-navigation (RouterLink, useRouter)
 - [ ] 17-navigation-guards  18-lazy-loading-routes
 
 ## Part C: Pinia
