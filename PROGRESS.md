@@ -57,15 +57,16 @@
   - `src/content/frontend/frameworks/vue/lessons/06-events-forms.md` (`914c62d`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/07-components-props-emit.md` (`43a9ac8`) — đủ 7 mục theo khuôn, 3 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/08-slots.md` (`f457a31`) — đủ 7 mục theo khuôn, 1 link `vuejs.org`.
-  - `src/content/frontend/frameworks/vue/lessons/09-lifecycle.md` — đủ 7 mục theo khuôn (284 dòng, ví von quán ăn mở cửa, bảng so sánh các giai đoạn, 2 mục cú pháp 3 lớp: `onMounted` + `onUnmounted` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org`). Verified qua Vite SSR parser.
+  - `src/content/frontend/frameworks/vue/lessons/09-lifecycle.md` (`748079b`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
+  - `src/content/frontend/frameworks/vue/lessons/10-composables.md` — đủ 7 mục theo khuôn (272 dòng, ví von ổ cắm điện đa năng, bảng so sánh Utility vs Composable, 2 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, link `vuejs.org`). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đang viết 5 bài kế tiếp của `vue / Part A` (đã xong `06-events-forms`, `07-components-props-emit`, `08-slots`, `09-lifecycle`; còn `10-composables`).
+- Đã hoàn tất 10/12 bài của `vue / Part A: Vue cơ bản` (`01-intro-setup` → `10-composables`), mỗi bài đều đã kiểm tra độ dài/số mục so với bài mẫu `axios-zod/01-intro.md` và có commit riêng.
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `10-composables`.
+- **Giai đoạn 3 (2 bài cuối của Vue / Part A)**: `11-provide-inject` và `12-typing-vue-ts` (`defineProps` / `defineEmits` với TypeScript), sau đó đồng bộ `src/content/frontend/frameworks/vue/meta.ts`.
   - *Lưu ý đồng bộ sau khi xong Part A:* cập nhật `src/content/frontend/frameworks/vue/meta.ts` để hiển thị đủ các bài đã viết lên sidebar (hiện vẫn giữ slug mẫu Giai đoạn 1).
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
