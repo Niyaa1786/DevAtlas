@@ -1,0 +1,121 @@
+# ROADMAP (tick [x] khi bài đã xong và đạt khuôn)
+
+Đường dẫn: src/content/frontend/<category>/<course>/lessons/NN-ten-bai.md
+Thứ tự làm: axios-zod (chứa bài mẫu) → javascript → typescript → vue → tailwindcss.
+Thứ tự HỌC hiển thị trên web: Languages → Frameworks → Libraries.
+Mỗi bài phải có mục cuối "Đối chiếu tài liệu chính chủ" (AGENT.md mục 7).
+
+# KHUNG & TÍNH NĂNG CHUNG
+
+- [ ] Khung: layout 3 cột, router /:track/:category/:course/:lesson, tokens.css, dark mode
+- [ ] Đăng ký tracks.ts + meta.ts (Track → Category → Course → Part, level), sidebar nhóm theo Category
+- [ ] Component: CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, Sidebar, CheatsheetCard, DocsReference
+- [ ] Pipeline render .md (frontmatter, mục lục phải, Shiki, thẻ DocsReference từ frontmatter `docs`)
+- [ ] Trang Home (chia Track, 3 khối Category) + TrackHome + CourseHome
+- [ ] Tìm kiếm Ctrl+K xuyên course
+- [ ] Trang Cheatsheet (mỗi course 1 cheatsheet, có tìm kiếm + copy)
+- [ ] Trang Playground (Axios + Zod, gọi API thật)
+- [ ] Deploy Vercel
+
+# [Frontend / Libraries & Tools] COURSE: axios-zod  (làm đầu tiên)
+
+Nguồn chính chủ: axios-http.com, zod.dev
+
+## Part A: Axios (Cơ bản)
+
+- [ ] 01-intro (BÀI MẪU CHUẨN)  02-http-methods  03-request-options (params/headers/data/timeout)
+- [ ] 04-axios-create  05-generic-response  06-interceptor-request  07-interceptor-response
+- [ ] 08-error-handling  09-abort-request  10-api-structure
+
+## Part B: Zod (Cơ bản)
+
+- [ ] 11-zod-intro  12-primitives  13-object-array  14-optional-default  15-enum-union
+- [ ] 16-constraints  17-parse-safeparse  18-infer  19-error-fields  20-transform-coerce  21-refine
+
+## Part C: Kết hợp Axios + Zod (Cơ bản, trọng tâm production)
+
+- [ ] 22-validate-response  23-request-helper  24-error-classes  25-user-service
+- [ ] 26-use-async  27-form-validation  28-project-structure  29-production-checklist
+
+## Part D: Nâng cao
+
+- [ ] 30-adv-axios-adapter-transform  31-adv-axios-progress  32-adv-axios-retry-cache
+- [ ] 33-adv-zod-preprocess-pipe  34-adv-zod-brand  35-adv-zod-recursive
+- [ ] 36-adv-zod-discriminated-union  37-adv-zod-custom-error
+
+# [Frontend / Programming Languages] COURSE: javascript
+
+Nguồn chính chủ: developer.mozilla.org (MDN)
+
+## Part A: Cơ bản
+
+- [ ] 01-intro-variables (let/const, kiểu dữ liệu)  02-operators-conditions  03-loops
+- [ ] 04-functions (khai báo, arrow, tham số mặc định)  05-arrays (map/filter/find/reduce)
+- [ ] 06-objects (destructuring, spread, optional chaining)  07-modules (import/export)
+- [ ] 08-this-scope-closure (mức cơ bản)  09-async (Promise, async/await, try/catch)
+- [ ] 10-fetch-json  11-dom-events (cơ bản)  12-error-handling
+
+## Part B: Nâng cao
+
+- [ ] 13-adv-prototype-class  14-adv-event-loop  15-adv-generators-iterators
+- [ ] 16-adv-proxy-reflect  17-adv-closures-patterns
+
+# [Frontend / Programming Languages] COURSE: typescript
+
+Nguồn chính chủ: typescriptlang.org/docs
+
+## Part A: Cơ bản
+
+- [ ] 01-intro (vì sao TS)  02-basic-types  03-interface-type  04-functions-typing
+- [ ] 05-union-literal  06-arrays-tuples-enums  07-generics-basic  08-optional-readonly
+- [ ] 09-type-narrowing  10-utility-types (Partial/Pick/Omit/Record)  11-modules-tsconfig
+- [ ] 12-typing-api-data (typing dữ liệu API)
+
+## Part B: Nâng cao
+
+- [ ] 13-adv-generics-constraints  14-adv-conditional-types  15-adv-mapped-types
+- [ ] 16-adv-template-literal-types  17-adv-infer-keyword  18-adv-declaration-files
+
+# [Frontend / Frameworks] COURSE: vue
+
+Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
+
+## Part A: Vue cơ bản
+
+- [ ] 01-intro-setup  02-template-syntax  03-reactivity (ref/reactive)  04-computed-watch
+- [ ] 05-conditional-list (v-if/v-for)  06-events-forms (v-model)  07-components-props-emit
+- [ ] 08-slots  09-lifecycle  10-composables  11-provide-inject  12-typing-vue-ts (defineProps/defineEmits với TS)
+
+## Part B: Vue Router
+
+- [ ] 13-router-setup  14-dynamic-routes  15-nested-routes  16-navigation (RouterLink, useRouter)
+- [ ] 17-navigation-guards  18-lazy-loading-routes
+
+## Part C: Pinia
+
+- [ ] 19-pinia-intro  20-define-store (setup store)  21-state-getters-actions
+- [ ] 22-pinia-ts  23-storeToRefs  24-pinia-with-axios (gọi API trong action)
+
+## Part D: Nâng cao
+
+- [ ] 25-adv-custom-directives  26-adv-teleport-suspense  27-adv-render-functions
+- [ ] 28-adv-plugins  29-adv-performance (shallowRef, v-memo)  30-adv-pinia-plugins-persist
+
+# [Frontend / Libraries & Tools] COURSE: tailwindcss
+
+Nguồn chính chủ: tailwindcss.com/docs
+
+## Part A: Cơ bản
+
+- [ ] 01-intro-setup  02-utility-first  03-spacing-sizing  04-typography-colors
+- [ ] 05-flexbox-grid  06-responsive (breakpoints)  07-states (hover/focus)  08-dark-mode
+- [ ] 09-borders-shadows  10-component-patterns (button, card, form)  11-with-vue
+
+## Part B: Nâng cao
+
+- [ ] 12-adv-customize-theme  13-adv-custom-utilities-plugins  14-adv-animation
+- [ ] 15-adv-arbitrary-values  16-adv-group-peer-variants  17-adv-design-tokens
+
+# BACKEND (để trống, thêm sau)
+
+- Ví dụ: [Backend / Programming Languages] nodejs, [Backend / Frameworks] nestjs, [Backend / Libraries & Tools] prisma
