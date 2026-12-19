@@ -94,7 +94,7 @@ Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
 - [x] 09-lifecycle
 - [x] 10-composables
 - [x] 11-provide-inject
-- [ ] 12-typing-vue-ts (defineProps/defineEmits với TS)
+- [x] 12-typing-vue-ts (defineProps/defineEmits với TS)
 
 ## Part B: Vue Router
 

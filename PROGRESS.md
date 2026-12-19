@@ -59,15 +59,16 @@
   - `src/content/frontend/frameworks/vue/lessons/08-slots.md` (`f457a31`) — đủ 7 mục theo khuôn, 1 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/09-lifecycle.md` (`748079b`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/10-composables.md` (`f3c46ac`) — đủ 7 mục theo khuôn, link `vuejs.org`.
-  - `src/content/frontend/frameworks/vue/lessons/11-provide-inject.md` — đủ 7 mục theo khuôn (276 dòng, ví von đài phát sóng nội bộ, bảng so sánh Props vs Provide/Inject, 2 mục cú pháp 3 lớp + `readonly` pattern + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org`). Verified qua Vite SSR parser.
+  - `src/content/frontend/frameworks/vue/lessons/11-provide-inject.md` (`d203ee7`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
+  - `src/content/frontend/frameworks/vue/lessons/12-typing-vue-ts.md` — đủ 7 mục theo khuôn (278 dòng, ví von đầu cắm sạc, bảng so sánh Runtime vs Type-based, 2 mục cú pháp 3 lớp: `defineProps`+`withDefaults`, `defineEmits` tuple + template ref + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org`). **Xong toàn bộ 12/12 bài Part A: Vue cơ bản.** Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đang viết 5 bài kế tiếp của `vue` (đã xong `11-provide-inject`; còn `12-typing-vue-ts`, `13-router-setup`, `14-dynamic-routes`, `15-nested-routes`).
+- Đang viết 5 bài kế tiếp của `vue` (đã xong `11`, `12` — hoàn tất Part A; tiếp tục Part B: Vue Router với `13-router-setup`, `14-dynamic-routes`, `15-nested-routes`).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `12-typing-vue-ts` (`defineProps` / `defineEmits` với TypeScript).
+- **Giai đoạn 3 (bắt đầu Vue / Part B: Vue Router)**: `13-router-setup`.
   - *Lưu ý đồng bộ sau khi xong Part A:* cập nhật `src/content/frontend/frameworks/vue/meta.ts` để hiển thị đủ các bài đã viết lên sidebar (hiện vẫn giữ slug mẫu Giai đoạn 1).
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
