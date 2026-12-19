@@ -107,8 +107,12 @@ Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
 
 ## Part C: Pinia
 
-- [ ] 19-pinia-intro  20-define-store (setup store)  21-state-getters-actions
-- [ ] 22-pinia-ts  23-storeToRefs  24-pinia-with-axios (gọi API trong action)
+- [x] 19-pinia-intro
+- [x] 20-define-store (setup store)
+- [x] 21-state-getters-actions
+- [x] 22-pinia-ts
+- [x] 23-storeToRefs
+- [x] 24-pinia-with-axios (gọi API trong action)
 
 ## Part D: Nâng cao
 
