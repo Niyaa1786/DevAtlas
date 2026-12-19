@@ -48,14 +48,18 @@
     - Script kiểm tra parser qua Vite SSR (`parseLessonMarkdown` + `highlightCode`) trên `01-intro.md`: parse đúng frontmatter (3 goals, 3 docs, 3 quiz), 17 mục TOC tiếng Việt, 12 code block (đúng 2 block `template=true`, 1 block `diagram=true`), 7/7 placeholder Lớp 1 được bọc `.code-placeholder`, code generic thật `<User[]>` không bị đánh dấu nhầm, 2 bảng `SyntaxBreakdown`, 1 bảng so sánh, 3 callout, 1 `quiz-slot`.
     - Probe HTTP server phục vụ `dist/` tại `/frontend/libraries/axios-zod/01-intro`: trả `200 OK`.
 
+- **Giai đoạn 3 — Course `vue` / Part A: Vue cơ bản**:
+  - `src/content/frontend/frameworks/vue/lessons/01-intro-setup.md` — đã viết đủ 7 mục theo khuôn (`Mục tiêu`, `Giải thích` + ví von nhà lắp ghép + bảng so sánh, 3 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz trong frontmatter, 5 ý tóm tắt, 4 link `vuejs.org` đã xác minh trong `Đối chiếu tài liệu chính chủ`). Đã kiểm tra qua Vite SSR parser.
+
 ## Đang làm
 
-- Chờ duyệt kết thúc Giai đoạn 2.
+- Đã hoàn tất 1 bài theo giới hạn lượt (`vue / Part A / 01-intro-setup`). Sẵn sàng viết bài kế tiếp khi bạn ra lệnh.
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3**: viết từng bài một theo thứ tự `ROADMAP.md` (mỗi lượt một bài, bắt đầu với course `axios-zod` từ `02-http-methods`, sau mỗi bài cập nhật `meta.ts`, tick `ROADMAP.md`, cập nhật `PROGRESS.md`, commit).
-  - Sau khi xong `axios-zod` → `javascript` → `typescript` → `vue` → `tailwindcss`.
+- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `02-template-syntax` (cú pháp template Vue: interpolation, `v-bind` / `:`, `v-on` / `@`, dynamic arguments).
+  - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
+- **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
 - **Giai đoạn 4**: `Cheatsheet` (`CheatsheetCard.vue` + `cheatsheet.ts`), `Playground` (Axios + Zod gọi API thật), tìm kiếm `Fuse.js` xuyên nội dung bài, và deploy Vercel.
 
 ## Quyết định / lưu ý phát sinh
