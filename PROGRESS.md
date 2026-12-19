@@ -49,15 +49,16 @@
     - Probe HTTP server phục vụ `dist/` tại `/frontend/libraries/axios-zod/01-intro`: trả `200 OK`.
 
 - **Giai đoạn 3 — Course `vue` / Part A: Vue cơ bản**:
-  - `src/content/frontend/frameworks/vue/lessons/01-intro-setup.md` — đã viết đủ 7 mục theo khuôn (`Mục tiêu`, `Giải thích` + ví von nhà lắp ghép + bảng so sánh, 3 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz trong frontmatter, 5 ý tóm tắt, 4 link `vuejs.org` đã xác minh trong `Đối chiếu tài liệu chính chủ`). Đã kiểm tra qua Vite SSR parser.
+  - `src/content/frontend/frameworks/vue/lessons/01-intro-setup.md` (`b680fac`) — đủ 7 mục theo khuôn, 4 link `vuejs.org`.
+  - `src/content/frontend/frameworks/vue/lessons/02-template-syntax.md` — đủ 7 mục theo khuôn (ví von mẫu hoá đơn, 3 mục cú pháp 3 lớp: `{{ }}`, `v-bind`/`:`, directive + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org` đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, không có `any`).
 
 ## Đang làm
 
-- Đã hoàn tất 1 bài theo giới hạn lượt (`vue / Part A / 01-intro-setup`). Sẵn sàng viết bài kế tiếp khi bạn ra lệnh.
+- Đang viết tiếp 4 bài kế tiếp của `vue / Part A` (đã xong `02-template-syntax`, còn `03-reactivity`, `04-computed-watch`, `05-conditional-list`).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `02-template-syntax` (cú pháp template Vue: interpolation, `v-bind` / `:`, `v-on` / `@`, dynamic arguments).
+- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `03-reactivity` (`ref` / `reactive`).
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
 - **Giai đoạn 4**: `Cheatsheet` (`CheatsheetCard.vue` + `cheatsheet.ts`), `Playground` (Axios + Zod gọi API thật), tìm kiếm `Fuse.js` xuyên nội dung bài, và deploy Vercel.

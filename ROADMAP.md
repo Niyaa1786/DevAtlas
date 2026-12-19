@@ -84,7 +84,8 @@ Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
 ## Part A: Vue cơ bản
 
 - [x] 01-intro-setup
-- [ ] 02-template-syntax  03-reactivity (ref/reactive)  04-computed-watch
+- [x] 02-template-syntax
+- [ ] 03-reactivity (ref/reactive)  04-computed-watch
 - [ ] 05-conditional-list (v-if/v-for)  06-events-forms (v-model)  07-components-props-emit
 - [ ] 08-slots  09-lifecycle  10-composables  11-provide-inject  12-typing-vue-ts (defineProps/defineEmits với TS)
 
