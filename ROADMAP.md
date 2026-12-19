@@ -23,7 +23,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 
 ## Part A: Axios (Cơ bản)
 
-- [ ] 01-intro (BÀI MẪU CHUẨN)  02-http-methods  03-request-options (params/headers/data/timeout)
+- [x] 01-intro (BÀI MẪU CHUẨN — đã viết xong file .md ở commit 6f6e3ee, chờ nối pipeline render Giai đoạn 2)
+- [ ] 02-http-methods  03-request-options (params/headers/data/timeout)
 - [ ] 04-axios-create  05-generic-response  06-interceptor-request  07-interceptor-response
 - [ ] 08-error-handling  09-abort-request  10-api-structure
 
