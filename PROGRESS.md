@@ -53,15 +53,16 @@
   - `src/content/frontend/frameworks/vue/lessons/02-template-syntax.md` (`8653c3c`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/03-reactivity.md` (`a9eb1ce`) — đủ 7 mục theo khuôn, link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/04-computed-watch.md` (`3690ac3`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
-  - `src/content/frontend/frameworks/vue/lessons/05-conditional-list.md` — đủ 7 mục theo khuôn (ví von sân khấu kịch, bảng so sánh `v-if` vs `v-show`, 2 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org` đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, không có `any`).
+  - `src/content/frontend/frameworks/vue/lessons/05-conditional-list.md` (`b452ec8`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
+  - `src/content/frontend/frameworks/vue/lessons/06-events-forms.md` — đủ 7 mục theo khuôn (275 dòng, ví von bộ đàm hai chiều, bảng so sánh `:value` vs `v-model`, 2 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org`). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đã hoàn tất 5/12 bài của `vue / Part A: Vue cơ bản` (`01-intro-setup` → `05-conditional-list`), mỗi bài có commit riêng.
+- Đang viết 5 bài kế tiếp của `vue / Part A` (đã xong `06-events-forms`; còn `07` → `10`).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `06-events-forms` (`v-on` / `@`, `v-model`, modifiers cơ bản).
+- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `07-components-props-emit`.
   - *Lưu ý đồng bộ sau khi xong Part A:* cập nhật `src/content/frontend/frameworks/vue/meta.ts` để hiển thị đủ các bài đã viết lên sidebar (hiện vẫn giữ slug mẫu Giai đoạn 1).
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
