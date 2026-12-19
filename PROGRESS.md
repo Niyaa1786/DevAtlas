@@ -51,15 +51,16 @@
 - **Giai đoạn 3 — Course `vue` / Part A: Vue cơ bản**:
   - `src/content/frontend/frameworks/vue/lessons/01-intro-setup.md` (`b680fac`) — đủ 7 mục theo khuôn, 4 link `vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/02-template-syntax.md` (`8653c3c`) — đủ 7 mục theo khuôn, 2 link `vuejs.org`.
-  - `src/content/frontend/frameworks/vue/lessons/03-reactivity.md` — đủ 7 mục theo khuôn (ví von bảng tính Excel, bảng so sánh `ref()` vs `reactive()`, 2 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, link `vuejs.org` đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, không có `any`).
+  - `src/content/frontend/frameworks/vue/lessons/03-reactivity.md` (`a9eb1ce`) — đủ 7 mục theo khuôn, link `vuejs.org`.
+  - `src/content/frontend/frameworks/vue/lessons/04-computed-watch.md` — đủ 7 mục theo khuôn (ví von quán cà phê, bảng so sánh `computed()` vs `watch()`, 2 mục cú pháp 3 lớp + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `vuejs.org` đã xác minh). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đang viết tiếp 4 bài kế tiếp của `vue / Part A` (đã xong `02-template-syntax`, `03-reactivity`; còn `04-computed-watch`, `05-conditional-list`).
+- Đang viết tiếp 4 bài kế tiếp của `vue / Part A` (đã xong `02-template-syntax`, `03-reactivity`, `04-computed-watch`; còn `05-conditional-list`).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `04-computed-watch`.
+- **Giai đoạn 3 (tiếp tục Vue / Part A)**: `05-conditional-list` (`v-if` / `v-for`).
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`).
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
 - **Giai đoạn 4**: `Cheatsheet` (`CheatsheetCard.vue` + `cheatsheet.ts`), `Playground` (Axios + Zod gọi API thật), tìm kiếm `Fuse.js` xuyên nội dung bài, và deploy Vercel.
