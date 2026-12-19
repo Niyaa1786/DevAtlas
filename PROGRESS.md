@@ -64,14 +64,16 @@
   - `src/content/frontend/frameworks/vue/lessons/13-router-setup.md` (`6243193`) — đủ 7 mục theo khuôn, 2 link `router.vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/14-dynamic-routes.md` (`085e16f`) — đủ 7 mục theo khuôn, 2 link `router.vuejs.org`.
   - `src/content/frontend/frameworks/vue/lessons/15-nested-routes.md` — đủ 7 mục theo khuôn (288 dòng, ví von búp bê Nga, bảng so sánh Flat vs Nested, 2 mục cú pháp 3 lớp: `children` + `<RouterView />` lồng nhau + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `router.vuejs.org`). Verified qua Vite SSR parser.
+  - `src/content/frontend/frameworks/vue/lessons/17-navigation-guards.md` (chưa commit) — đủ 7 mục theo khuôn (ví von sân bay, bảng vị trí đặt guard + bảng giá trị trả về, 5 mục cú pháp 3 lớp: `beforeEach`, `meta` + `RouteMeta` typing, `afterEach`, `beforeEnter`, `onBeforeRouteLeave` + thứ tự chạy, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 1 link `router.vuejs.org`). Đã đối chiếu trang docs; `next` được ghi là deprecated (theo docs: từ Vue Router 5.0.3), bài chỉ dạy cách `return`. Phần ít dùng (`beforeResolve`, guard Options API, `inject()` trong guard) chỉ nhắc trong mục Đối chiếu.
+  - `src/content/frontend/frameworks/vue/lessons/18-lazy-loading-routes.md` (chưa commit) — đủ 7 mục theo khuôn (ví von cặp sách đi học, bảng so sánh import tĩnh vs lazy, 2 mục cú pháp 3 lớp: `component: () => import(...)` + `defineAsyncComponent`, 1 mục "Biết thêm" về `manualChunks`, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 1 link `router.vuejs.org`). Đã đối chiếu trang docs. Cần kiểm tra lại với tài liệu Vue: phần `defineAsyncComponent` (tuỳ chọn loading/error) và việc dùng `router.onError()` để bắt lỗi tải chunk.
 
 ## Đang làm
 
-- Đã hoàn tất 5 bài trong lượt này (`11` → `15`). Tổng tiến độ course `vue`: **12/12 Part A (Vue cơ bản)** + **3/6 Part B (Vue Router)** = **15/30 bài**.
+- Đã hoàn tất 2 bài trong lượt này (`17`, `18`). Tổng tiến độ course `vue`: **12/12 Part A (Vue cơ bản)** + **5/6 Part B (Vue Router)** = **17/30 bài**. Bài `16-navigation` của Part B vẫn chưa viết.
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục Vue / Part B: Vue Router)**: `16-navigation` (`RouterLink`, `useRouter`), `17-navigation-guards`, `18-lazy-loading-routes`.
+- **Giai đoạn 3 (tiếp tục Vue / Part B: Vue Router)**: còn `16-navigation` (`RouterLink`, `useRouter`). Sau đó sang **Part C: Pinia**, bắt đầu từ `19-pinia-intro`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
