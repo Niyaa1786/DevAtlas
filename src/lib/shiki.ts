@@ -8,6 +8,28 @@ const LANG_ALIASES: Record<string, string> = {
   zsh: 'bash',
 }
 
+const HTML_VUE_TAGS = new Set(
+  `a abbr acronym address applet area article aside audio b base basefont bdi bdo
+  big blockquote body br button canvas caption center cite code col colgroup data
+  datalist dd del details dfn dialog dir div dl dt em embed fieldset
+  figcaption figure font footer form frame frameset h1 h2 h3 h4 h5 h6 head
+  header hgroup hr html i iframe img input ins isindex kbd keygen label legend
+  li link main map mark marquee menu menuitem meta meter nav noframes noscript
+  object ol optgroup option output p param picture plaintext portal pre progress
+  q rp rt ruby s samp script search section select slot small source span strike
+  strong style sub summary sup table tbody td template textarea tfoot th thead
+  time title tr track tt u ul var video wbr xmp
+  baseTransition component keepAlive routerLink routerView suspense teleport
+  transition transitionGroup svg animate animateMotion animateTransform circle
+  clipPath defs desc ellipse feBlend feColorMatrix feComponentTransfer feComposite
+  feConvolveMatrix feDiffuseLighting feDisplacementMap feDistantLight feDropShadow
+  feFlood feFuncA feFuncB feFuncG feFuncR feGaussianBlur feImage feMerge feMergeNode
+  feMorphology feOffset fePointLight feSpecularLighting feSpotLight feTile feTurbulence
+  filter foreignObject g image line linearGradient marker mask metadata mpath path
+  pattern polygon polyline radialGradient rect set stop switch symbol text textPath
+  tspan use view`.split(/\s+/).map((tag) => tag.toLowerCase()),
+)
+
 let highlighterPromise: Promise<HighlighterCore> | null = null
 
 async function getHighlighter(): Promise<HighlighterCore> {
@@ -52,12 +74,16 @@ function escapeHtml(raw: string): string {
  * đưa vào Shiki (để kể cả `axios.get<<DataType>>` cũng được highlight đúng cú pháp TS),
  * sau đó gắn lại `<span class="code-placeholder">&lt;placeholderName&gt;</span>`.
  */
-function preparePlaceholders(code: string): {
+function preparePlaceholders(code: string, lang: string): {
   transformed: string
   placeholders: string[]
 } {
   const placeholders: string[] = []
   const transformed = code.replace(/<([a-zA-Z][a-zA-Z0-9]*)>/g, (_match, name: string) => {
+    if ((lang === 'vue' || lang === 'html') && HTML_VUE_TAGS.has(name.toLowerCase())) {
+      return _match
+    }
+
     const token = `__DEVATLAS_PH_${placeholders.length}__`
     placeholders.push(`<${name}>`)
     return token
@@ -123,8 +149,8 @@ export async function highlightCode(
   const loaded = highlighter.getLoadedLanguages()
   const targetLang = loaded.includes(normalized) ? normalized : 'text'
 
-  if (options?.highlightPlaceholders && targetLang !== 'text') {
-    const { transformed, placeholders } = preparePlaceholders(trimmed)
+  if (options?.highlightPlaceholders === true && targetLang !== 'text') {
+    const { transformed, placeholders } = preparePlaceholders(trimmed, targetLang)
     if (placeholders.length > 0) {
       const html = highlighter.codeToHtml(transformed, {
         lang: targetLang,
