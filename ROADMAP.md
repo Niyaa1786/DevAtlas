@@ -91,7 +91,8 @@ Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
 - [x] 06-events-forms (v-model)
 - [x] 07-components-props-emit
 - [x] 08-slots
-- [ ] 09-lifecycle  10-composables  11-provide-inject  12-typing-vue-ts (defineProps/defineEmits với TS)
+- [x] 09-lifecycle
+- [ ] 10-composables  11-provide-inject  12-typing-vue-ts (defineProps/defineEmits với TS)
 
 ## Part B: Vue Router
 
