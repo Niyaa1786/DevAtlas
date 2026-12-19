@@ -116,8 +116,12 @@ Nguồn chính chủ: vuejs.org, router.vuejs.org, pinia.vuejs.org
 
 ## Part D: Nâng cao
 
-- [ ] 25-adv-custom-directives  26-adv-teleport-suspense  27-adv-render-functions
-- [ ] 28-adv-plugins  29-adv-performance (shallowRef, v-memo)  30-adv-pinia-plugins-persist
+- [x] 25-adv-custom-directives
+- [x] 26-adv-teleport-suspense
+- [x] 27-adv-render-functions
+- [x] 28-adv-plugins
+- [x] 29-adv-performance (shallowRef, v-memo)
+- [x] 30-adv-pinia-plugins-persist
 
 # [Frontend / Libraries & Tools] COURSE: tailwindcss
 
