@@ -7,11 +7,11 @@ Mỗi bài phải có mục cuối "Đối chiếu tài liệu chính chủ" (AG
 
 # KHUNG & TÍNH NĂNG CHUNG
 
-- [ ] Khung: layout 3 cột, router /:track/:category/:course/:lesson, tokens.css, dark mode
-- [ ] Đăng ký tracks.ts + meta.ts (Track → Category → Course → Part, level), sidebar nhóm theo Category
+- [x] Khung: layout 3 cột, router /:track/:category/:course/:lesson, tokens.css, dark mode
+- [x] Đăng ký tracks.ts + meta.ts (Track → Category → Course → Part, level), sidebar nhóm theo Category
 - [ ] Component: CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, Sidebar, CheatsheetCard, DocsReference
 - [ ] Pipeline render .md (frontmatter, mục lục phải, Shiki, thẻ DocsReference từ frontmatter `docs`)
-- [ ] Trang Home (chia Track, 3 khối Category) + TrackHome + CourseHome
+- [x] Trang Home (chia Track, 3 khối Category) + TrackHome + CourseHome
 - [ ] Tìm kiếm Ctrl+K xuyên course
 - [ ] Trang Cheatsheet (mỗi course 1 cheatsheet, có tìm kiếm + copy)
 - [ ] Trang Playground (Axios + Zod, gọi API thật)

@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   DevAtlas Design Tokens (SINGLE SOURCE OF TRUTH)
+   Ref: Stripe Docs + Vercel (Geist) + Scalar — AGENT.md mục 3
+   ========================================================================== */
+
+:root {
+  /* Core surfaces & text (Light) */
+  --bg: #FFFFFF;
+  --bg-subtle: #FAFAFA;
+  --border-hairline: #EAEAEA;
+  --fg: #0A0A0A;
+  --fg-muted: #666666;
+
+  /* Single Accent (Indigo) */
+  --accent-brand: #4F46E5;
+  --accent-brand-fg: #FFFFFF;
+  --accent-brand-soft: #EEF2FF;
+
+  /* Callout semantic colors */
+  --info: #2563EB;
+  --info-bg: #EFF6FF;
+  --warning: #D97706;
+  --warning-bg: #FFFBEB;
+  --error: #DC2626;
+  --error-bg: #FEF2F2;
+  --success: #16A34A;
+  --success-bg: #F0FDF4;
+
+  /* Code block (soft dark in both themes) */
+  --code-bg: #0F0F10;
+  --code-header-bg: #161618;
+  --code-border: #262626;
+  --code-fg: #EDEDED;
+  --code-placeholder: #A5B4FC;
+
+  /* Typography */
+  --font-sans: "Geist Variable", "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout dimensions */
+  --navbar-height: 56px;
+  --sidebar-width: 260px;
+  --toc-width: 200px;
+  --content-max-width: 720px;
+
+  /* Border radius */
+  --radius: 8px;
+  --radius-control: 6px;
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+
+  /* Floating shadow only (modals, dropdowns) */
+  --shadow-float: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  /* shadcn-vue semantic mapping */
+  --background: var(--bg);
+  --foreground: var(--fg);
+  --card: var(--bg);
+  --card-foreground: var(--fg);
+  --popover: var(--bg);
+  --popover-foreground: var(--fg);
+  --primary: var(--accent-brand);
+  --primary-foreground: var(--accent-brand-fg);
+  --secondary: var(--bg-subtle);
+  --secondary-foreground: var(--fg);
+  --muted: var(--bg-subtle);
+  --muted-foreground: var(--fg-muted);
+  --accent: var(--bg-subtle);
+  --accent-foreground: var(--fg);
+  --destructive: var(--error);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--border-hairline);
+  --input: var(--border-hairline);
+  --ring: var(--accent-brand);
+}
+
+.dark {
+  /* Core surfaces & text (Dark) */
+  --bg: #0A0A0A;
+  --bg-subtle: #111111;
+  --border-hairline: #262626;
+  --fg: #EDEDED;
+  --fg-muted: #A1A1A1;
+
+  /* Single Accent (Indigo) */
+  --accent-brand: #818CF8;
+  --accent-brand-fg: #0A0A0A;
+  --accent-brand-soft: rgba(129, 140, 248, 0.12);
+
+  /* Callout semantic colors */
+  --info: #60A5FA;
+  --info-bg: rgba(37, 99, 235, 0.12);
+  --warning: #FBBF24;
+  --warning-bg: rgba(217, 119, 6, 0.12);
+  --error: #F87171;
+  --error-bg: rgba(220, 38, 38, 0.12);
+  --success: #4ADE80;
+  --success-bg: rgba(22, 163, 74, 0.12);
+
+  /* Code block */
+  --code-bg: #0F0F10;
+  --code-header-bg: #161618;
+  --code-border: #262626;
+  --code-fg: #EDEDED;
+  --code-placeholder: #A5B4FC;
+
+  /* Floating shadow */
+  --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.48);
+
+  /* shadcn-vue semantic mapping */
+  --background: var(--bg);
+  --foreground: var(--fg);
+  --card: var(--bg-subtle);
+  --card-foreground: var(--fg);
+  --popover: var(--bg-subtle);
+  --popover-foreground: var(--fg);
+  --primary: var(--accent-brand);
+  --primary-foreground: var(--accent-brand-fg);
+  --secondary: #171717;
+  --secondary-foreground: var(--fg);
+  --muted: #171717;
+  --muted-foreground: var(--fg-muted);
+  --accent: #1A1A1A;
+  --accent-foreground: var(--fg);
+  --destructive: #DC2626;
+  --destructive-foreground: #EDEDED;
+  --border: var(--border-hairline);
+  --input: var(--border-hairline);
+  --ring: var(--accent-brand);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Project specific colors */
+  --color-surface: var(--bg-subtle);
+  --color-brand: var(--accent-brand);
+  --color-brand-soft: var(--accent-brand-soft);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-error: var(--error);
+  --color-error-bg: var(--error-bg);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-code: var(--code-bg);
+  --color-code-header: var(--code-header-bg);
+  --color-code-border: var(--code-border);
+  --color-code-fg: var(--code-fg);
+  --color-code-placeholder: var(--code-placeholder);
+
+  /* Fonts */
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: var(--radius-control);
+  --radius-lg: var(--radius);
+  --radius-xl: 12px;
+
+  /* Shadows (minimal — floating overlays only) */
+  --shadow-float: var(--shadow-float);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.7;
+    background-color: var(--bg);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: calc(var(--navbar-height) + 24px);
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-size: 1rem;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  h1 {
+    font-size: 2.25rem; /* 36px */
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: 1.625rem; /* 26px */
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+  }
+
+  code,
+  kbd,
+  pre {
+    font-family: var(--font-mono);
+  }
+
+  /* Clear accessible focus ring */
+  :focus-visible {
+    outline: 2px solid var(--accent-brand);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
