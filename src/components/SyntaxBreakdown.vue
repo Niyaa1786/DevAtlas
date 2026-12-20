@@ -47,7 +47,8 @@ withDefaults(
             class="align-top transition-colors hover:bg-surface/60"
           >
             <TableCell
-              class="px-4 py-3 font-mono text-[13px] font-medium whitespace-nowrap text-foreground"
+              class="min-w-[150px] max-w-[240px] px-4 py-3.5 font-mono text-[13px] font-medium break-words text-foreground"
+
               v-html="row.part"
             />
             <TableCell

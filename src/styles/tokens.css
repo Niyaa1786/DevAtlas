@@ -9,11 +9,15 @@
 
 :root {
   /* Core surfaces & text (Light) */
-  --bg: #FFFFFF;
-  --bg-subtle: #FAFAFA;
-  --border-hairline: #EAEAEA;
-  --fg: #0A0A0A;
-  --fg-muted: #666666;
+--bg: #F6F5F1;
+  --bg-subtle: #EEEDE7;
+  --border-hairline: #DEDCD3;
+  --fg: #1C1C1A;
+  --fg-muted: #66645E;
+  
+  /* Dot pattern */
+  --dot-color: rgba(28, 28, 26, 0.10);
+  --dot-size: 22px;
 
   /* Single Accent (Indigo) */
   --accent-brand: #4F46E5;
@@ -60,9 +64,9 @@
   /* shadcn-vue semantic mapping */
   --background: var(--bg);
   --foreground: var(--fg);
-  --card: var(--bg);
+  --card: #FBFAF7;
   --card-foreground: var(--fg);
-  --popover: var(--bg);
+  --popover: #FBFAF7;
   --popover-foreground: var(--fg);
   --primary: var(--accent-brand);
   --primary-foreground: var(--accent-brand-fg);
@@ -81,6 +85,7 @@
 
 .dark {
   /* Core surfaces & text (Dark) */
+  --dot-color: rgba(255, 255, 255, 0.06);
   --bg: #0A0A0A;
   --bg-subtle: #111111;
   --border-hairline: #262626;
@@ -207,6 +212,8 @@
   body {
     margin: 0;
     background-color: var(--bg);
+    background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
+    background-size: var(--dot-size) var(--dot-size);
     color: var(--fg);
     font-size: 1rem;
     line-height: 1.7;

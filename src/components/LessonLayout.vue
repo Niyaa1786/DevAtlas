@@ -99,9 +99,9 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div class="mx-auto flex max-w-[1180px] gap-10 px-4 py-10 sm:px-6">
+ <div class="mx-auto flex max-w-[1320px] gap-12 px-4 py-10 sm:px-8 lg:px-10">
     <!-- Center Content (max 720px) -->
-    <article class="min-w-0 max-w-[720px] flex-1">
+    <article class="min-w-0 max-w-[1000px] flex-1">
       <!-- Breadcrumb slot -->
       <slot name="breadcrumb" />
 
