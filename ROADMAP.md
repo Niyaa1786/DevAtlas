@@ -95,7 +95,7 @@ Nguồn chính chủ: developer.mozilla.org (MDN)
 - [x] 14-adv-event-loop
 - [x] 15-adv-generators-iterators
 - [x] 16-adv-proxy-reflect
-- [ ] 17-adv-closures-patterns
+- [x] 17-adv-closures-patterns
 
 # [Frontend / Programming Languages] COURSE: typescript
 
