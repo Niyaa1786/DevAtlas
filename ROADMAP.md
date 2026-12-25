@@ -30,7 +30,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 05-generic-response
 - [x] 06-interceptor-request
 - [x] 07-interceptor-response
-- [ ] 08-error-handling  09-abort-request  10-api-structure
+- [x] 08-error-handling
+- [ ] 09-abort-request  10-api-structure
 
 ## Part B: Zod (Cơ bản)
 
