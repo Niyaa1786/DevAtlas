@@ -37,7 +37,9 @@ Nguồn chính chủ: axios-http.com, zod.dev
 ## Part B: Zod (Cơ bản)
 
 - [x] 11-zod-intro
-- [ ] 12-primitives  13-object-array  14-optional-default  15-enum-union
+- [x] 12-primitives
+- [x] 13-object-array
+- [ ] 14-optional-default  15-enum-union
 - [ ] 16-constraints  17-parse-safeparse  18-infer  19-error-fields  20-transform-coerce  21-refine
 
 ## Part C: Kết hợp Axios + Zod (Cơ bản, trọng tâm production)
