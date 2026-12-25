@@ -107,7 +107,6 @@ export function useAsync<T>(asyncFn: (signal: AbortSignal) => Promise<T>) {
   const errorMessage = ref('')
   let controller: AbortController | null = null
   const cancel = () => { controller?.abort(); controller = null }
-
   async function execute() {
     cancel()
     const current = (controller = new AbortController())
@@ -116,10 +115,8 @@ export function useAsync<T>(asyncFn: (signal: AbortSignal) => Promise<T>) {
       const result = await asyncFn(current.signal)
       if (controller === current) data.value = result
     } catch (err: unknown) {
-      const normalized = normalizeError(err)
-      if (controller === current && normalized.code !== 'CANCELED') {
-        errorMessage.value = normalized.message
-      }
+      const norm = normalizeError(err)
+      if (controller === current && norm.code !== 'CANCELED') errorMessage.value = norm.message
     } finally { if (controller === current) isLoading.value = false }
   }
   onUnmounted(cancel)
