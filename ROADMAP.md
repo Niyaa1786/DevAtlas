@@ -78,7 +78,7 @@ Nguồn chính chủ: developer.mozilla.org (MDN)
 
 - [x] 01-intro-variables (let/const, kiểu dữ liệu)
 - [x] 02-operators-conditions
-- [ ] 03-loops
+- [x] 03-loops
 - [ ] 04-functions (khai báo, arrow, tham số mặc định)  05-arrays (map/filter/find/reduce)
 - [ ] 06-objects (destructuring, spread, optional chaining)  07-modules (import/export)
 - [ ] 08-this-scope-closure (mức cơ bản)  09-async (Promise, async/await, try/catch)
