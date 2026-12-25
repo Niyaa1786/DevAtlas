@@ -111,7 +111,9 @@ Nguồn chính chủ: typescriptlang.org/docs
 - [x] 06-arrays-tuples-enums
 - [x] 07-generics-basic
 - [x] 08-optional-readonly
-- [ ] 09-type-narrowing  10-utility-types (Partial/Pick/Omit/Record)  11-modules-tsconfig
+- [x] 09-type-narrowing
+- [ ] 10-utility-types (Partial/Pick/Omit/Record)
+- [ ] 11-modules-tsconfig
 - [ ] 12-typing-api-data (typing dữ liệu API)
 
 ## Part B: Nâng cao
