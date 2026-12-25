@@ -118,19 +118,23 @@
   - `src/content/frontend/libraries/axios-zod/lessons/32-adv-axios-retry-cache.md` (`5b66e45`) — `level: advanced`, đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/33-adv-zod-preprocess-pipe.md` (`3d608c8`) — `level: advanced`, đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/34-adv-zod-brand.md` (`7a2fbe4`) — `level: advanced`, đủ 7 mục theo khuôn.
-  - `src/content/frontend/libraries/axios-zod/lessons/35-adv-zod-recursive.md` — `level: advanced`, đủ 7 mục theo khuôn (Zod v4 getter `get replies()`).
-  - `src/content/frontend/libraries/axios-zod/lessons/36-adv-zod-discriminated-union.md` — `level: advanced`, đủ 7 mục theo khuôn (`z.discriminatedUnion`, `assertNever`).
-  - `src/content/frontend/libraries/axios-zod/lessons/37-adv-zod-custom-error.md` — `level: advanced`, đủ 7 mục theo khuôn (`z.config({ customError })`, 5 cấp ưu tiên). **Hoàn tất trọn bộ 37/37 bài course `axios-zod`!**
+  - `src/content/frontend/libraries/axios-zod/lessons/35-adv-zod-recursive.md` (`15cd3ed` + `a637c34`) — `level: advanced`, đủ 7 mục theo khuôn (Zod v4 getter `get replies()`).
+  - `src/content/frontend/libraries/axios-zod/lessons/36-adv-zod-discriminated-union.md` (`3dc9701` + `a637c34`) — `level: advanced`, đủ 7 mục theo khuôn (`z.discriminatedUnion`, `assertNever`).
+  - `src/content/frontend/libraries/axios-zod/lessons/37-adv-zod-custom-error.md` (`e9559a9` + `a637c34`) — `level: advanced`, đủ 7 mục theo khuôn (`z.config({ customError })`, 5 cấp ưu tiên). **Hoàn tất trọn bộ 37/37 bài course `axios-zod`!**
+- **Giai đoạn 3 — Course `javascript` / Part A: Cơ bản** (đối chiếu MDN Web Docs):
+  - `src/content/frontend/languages/javascript/lessons/01-intro-variables.md` — đủ 7 mục theo khuôn (280 dòng, 13.768 ký tự, 18 TOC, ví von kệ tủ dán nhãn, bảng `const`/`let`/`var` + bảng 7 kiểu dữ liệu, 2 mục cú pháp 3 lớp: `const`/`let` + `typeof`/`=== null`/`Array.isArray()` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 4 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
 
 ## Đang làm
 
-- Đã hoàn tất **3 bài cuối** trong lượt này (`axios-zod/35`, `36`, `37`). Tổng tiến độ:
+- Đã hoàn tất **1 bài** trong lượt này (`javascript/01-intro-variables`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
+  - Course **`javascript`**: **1/17 bài** (`Part A`: 1/12, `Part B`: 0/5).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (chuyển sang course kế tiếp theo `ROADMAP.md`)**: **`javascript` (MDN)** — Part A: Cơ bản (12 bài: `01-intro-variables` → `12-error-handling`) & Part B: Nâng cao (5 bài: `13-adv-prototype-class` → `17-adv-closures-patterns`), sau đó là `typescript` và `tailwindcss`.
+- **Giai đoạn 3 (tiếp tục `javascript / Part A: Cơ bản`)**: `02-operators-conditions` (toán tử, `===` vs `==`, `if/else`, `switch`, toán tử ba ngôi, truthy/falsy — nguồn MDN), sau đó `03-loops` → `12-error-handling` và Part B (`13-adv-prototype-class` → `17-adv-closures-patterns`).
+- Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
