@@ -145,19 +145,20 @@
   - `src/content/frontend/languages/typescript/lessons/02-basic-types.md` (`64eb375`) — đủ 7 mục theo khuôn (296 dòng, 13.150 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
   - `src/content/frontend/languages/typescript/lessons/03-interface-type.md` (`7010357`) — đủ 7 mục theo khuôn (323 dòng, 13.151 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
   - `src/content/frontend/languages/typescript/lessons/04-functions-typing.md` (`b968c08`) — đủ 7 mục theo khuôn (315 dòng, 14.220 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
-  - `src/content/frontend/languages/typescript/lessons/05-union-literal.md` — đủ 7 mục theo khuôn (284 dòng, 12.381 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/05-union-literal.md` (`5eb30d2`) — đủ 7 mục theo khuôn (284 dòng, 12.381 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/06-arrays-tuples-enums.md` — đủ 7 mục theo khuôn (313 dòng, 12.772 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org` đã xác minh).
 
 ## Đang làm
 
-- Đã hoàn tất **5/18 bài** trong `typescript` (`01-intro` → `05-union-literal`). Tổng tiến độ:
+- Đã hoàn tất **6/18 bài** trong `typescript` (`01-intro` → `06-arrays-tuples-enums`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
   - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
-  - Course **`typescript`**: **5/18 bài** (`Part A`: 5/12, `Part B`: 0/6).
+  - Course **`typescript`**: **6/18 bài** (`Part A`: 6/12, `Part B`: 0/6).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `06-arrays-tuples-enums` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
+- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `07-generics-basic` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
