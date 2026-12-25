@@ -95,8 +95,10 @@
   - `src/content/frontend/libraries/axios-zod/lessons/11-zod-intro.md` (`db9f9f1`) — đủ 7 mục theo khuôn, 3 link `zod.dev`.
   - `src/content/frontend/libraries/axios-zod/lessons/12-primitives.md` (`7efba9f`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/13-object-array.md` (`68c8856`) — đủ 7 mục theo khuôn.
-  - `src/content/frontend/libraries/axios-zod/lessons/14-optional-default.md` — đủ 7 mục theo khuôn (265 dòng, 10.591 ký tự, 17 TOC, `.optional()`/`.nullable()`/`.nullish()`/`.default()`). Verified qua Vite SSR parser.
-  - `src/content/frontend/libraries/axios-zod/lessons/15-enum-union.md` — đủ 7 mục theo khuôn (264+ dòng, >10.500 ký tự, 17 TOC, `z.enum()`/`z.literal()`/`z.union()` + narrowing). Verified qua Vite SSR parser.
+  - `src/content/frontend/libraries/axios-zod/lessons/14-optional-default.md` (`0195e5f`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/15-enum-union.md` (`8489a0a`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/16-constraints.md` — đủ 7 mục theo khuôn (268 dòng, 17 TOC, `.trim()`/`.min()`/`.max()`/`.regex()`/`.int()`/`.positive()`/`.length()`).
+  - `src/content/frontend/libraries/axios-zod/lessons/17-parse-safeparse.md` — đủ 7 mục theo khuôn (272 dòng, 17 TOC, `.parse()` vs `.safeParse()` + async variants + bảng chọn nhanh).
 
 ## Đang làm
 

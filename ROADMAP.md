@@ -41,7 +41,9 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 13-object-array
 - [x] 14-optional-default
 - [x] 15-enum-union
-- [ ] 16-constraints  17-parse-safeparse  18-infer  19-error-fields  20-transform-coerce  21-refine
+- [x] 16-constraints
+- [x] 17-parse-safeparse
+- [ ] 18-infer  19-error-fields  20-transform-coerce  21-refine
 
 ## Part C: Kết hợp Axios + Zod (Cơ bản, trọng tâm production)
 
