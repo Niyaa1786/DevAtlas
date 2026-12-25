@@ -93,8 +93,10 @@
   - `src/content/frontend/libraries/axios-zod/lessons/10-api-structure.md` (`f20f03e`) — đủ 7 mục theo khuôn, 3 link `axios-http.com`. **Hoàn tất 10/10 bài Part A: Axios.**
 - **Giai đoạn 3 — Course `axios-zod` / Part B: Zod** (đối chiếu tài liệu chính chủ **Zod v4** tại `zod.dev`):
   - `src/content/frontend/libraries/axios-zod/lessons/11-zod-intro.md` (`db9f9f1`) — đủ 7 mục theo khuôn, 3 link `zod.dev`.
-  - `src/content/frontend/libraries/axios-zod/lessons/12-primitives.md` — đủ 7 mục theo khuôn (276 dòng, 11.256 ký tự, Zod v4 top-level `z.email()`/`z.url()`/`z.uuid()`/`z.iso.datetime()` + `{ error }`). Verified qua Vite SSR parser.
-  - `src/content/frontend/libraries/axios-zod/lessons/13-object-array.md` — đủ 7 mục theo khuôn (280 dòng, 10.899 ký tự, `z.object()`, `z.strictObject()`, `z.looseObject()`, `z.array()`, `.pick()`/`.omit()`/`.partial()`). Verified qua Vite SSR parser.
+  - `src/content/frontend/libraries/axios-zod/lessons/12-primitives.md` (`7efba9f`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/13-object-array.md` (`68c8856`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/14-optional-default.md` — đủ 7 mục theo khuôn (265 dòng, 10.591 ký tự, 17 TOC, `.optional()`/`.nullable()`/`.nullish()`/`.default()`). Verified qua Vite SSR parser.
+  - `src/content/frontend/libraries/axios-zod/lessons/15-enum-union.md` — đủ 7 mục theo khuôn (264+ dòng, >10.500 ký tự, 17 TOC, `z.enum()`/`z.literal()`/`z.union()` + narrowing). Verified qua Vite SSR parser.
 
 ## Đang làm
 
