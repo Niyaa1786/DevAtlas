@@ -41,7 +41,7 @@ src/
 │  └─ <track>/<category>/<course>/
 │     ├─ meta.ts                      (tên, mô tả, icon, danh sách Part: id, title, level, description — KHÔNG có mảng lessons)
 │     ├─ cheatsheet.ts
-│     └─ lessons/NN-ten-bai.md        (frontmatter: title, level, part, order, goals, quiz, docs; slug = tên file bỏ .md)
+│     └─ lessons/NN-ten-bai.md        (frontmatter: title, navTitle, level, part, order, goals, quiz, docs; slug = tên file bỏ .md)
 ├─ views/               (Home, TrackHome, CourseHome, Lesson, Cheatsheet, Playground)
 ├─ router/              (route: /:track/:category/:course/:lesson)
 ├─ api/ schemas/        (chỉ cho Playground demo)
@@ -51,7 +51,15 @@ src/
 Ví dụ: src/content/frontend/libraries/axios-zod/lessons/01-intro.md
 
 - Nội dung tách khỏi giao diện. Mỗi course lazy-load bằng `import()`.
-- Danh sách bài của mỗi course tự sinh từ `lessons/*.md` (chỉ parse frontmatter: `title`, `level`, `part`, `order`). Slug = tên file bỏ đuôi `.md`. Bài gom theo `part` khớp `title` của Part trong `meta.ts`, sắp theo `order`. Bài `level: advanced` vào Part Nâng cao.
+- Danh sách bài của mỗi course tự sinh từ `lessons/*.md` (chỉ parse frontmatter: `title`, `navTitle`, `level`, `part`, `order`). Slug = tên file bỏ đuôi `.md`. Bài gom theo `part` khớp `title` của Part trong `meta.ts`, sắp theo `order`. Bài `level: advanced` vào Part Nâng cao.
+- Quy tắc đặt `navTitle` (tên ngắn hiển thị trên sidebar; thiếu thì dùng `title`):
+  - Viết HOÀN TOÀN bằng tiếng Anh, không dùng tiếng Việt (kể cả một từ).
+  - 1–4 từ, tối đa khoảng 28 ký tự để nằm gọn trên một dòng.
+  - Phong cách docs chính thức: sentence case, dùng đúng thuật ngữ của thư viện, bỏ ngoặc đơn và danh sách cú pháp.
+  - Không trùng nhau trong cùng một khoá.
+  - Chỉ áp dụng cho `navTitle`; `title` và nội dung bài giữ nguyên tiếng Việt.
+  - Trang bài học, breadcrumb, nút Trước/Sau và search vẫn hiển thị `title` đầy đủ; search tìm được cả `title` và `navTitle`.
+  - Ví dụ: `"Introduction"`, `"Variables and types"`, `"Operators and conditionals"`, `"Loops"`, `"Functions"`, `"Arrays"`, `"Objects"`, `"ES modules"`, `"Scope and closures"`, `"Async/await"`, `"Fetch and JSON"`, `"DOM and events"`.
 - Thêm bài mới chỉ cần tạo file `.md`, KHÔNG sửa `meta.ts`.
 - Thêm course/track mới = thêm thư mục content + đăng ký trong tracks.ts và meta.ts (thông tin course và các Part), KHÔNG sửa khung.
 - Mỗi course chia thành các **Part** (ví dụ course Vue: Cơ bản, Vue Router, Pinia, Nâng cao).
@@ -71,8 +79,12 @@ Cảm giác mong muốn: hiện đại, tối giản, sắc nét, đọc lâu kh
 **Bố cục**
 
 - Navbar cao 56px, sticky, nền mờ (backdrop-blur) + viền dưới hairline: logo, link, ô tìm kiếm Ctrl+K, nút theme.
-- Sidebar trái 260px (Track → Category nhãn nhỏ viết hoa → Course → Part → Lesson).
-  Part "Nâng cao" thu gọn mặc định + badge "Nâng cao". Bài đang xem: nền nhạt + vạch trái màu accent.
+- Sidebar trái 260px, nền phẳng đặc, viền phải mảnh (Track → Category nhãn nhỏ viết hoa → Course → Part → Lesson).
+  Mặc định thu gọn 2 cấp: ban đầu chỉ hiện tiêu đề category và tên khoá học (không hiện Part hay bài học).
+  Click vào khoá học: xổ ra danh sách Part (các Part vẫn đóng) và chuyển đến trang khoá học; click lại khi đang ở trang đó thì thu gọn.
+  Click vào Part: xổ ra danh sách bài học. Part cuối có badge "Nâng cao".
+  Ngoại lệ: vào thẳng URL bài học hoặc chuyển bài bằng nút Trước/Sau thì tự mở đúng khoá học và Part chứa bài đó; vào URL trang khoá học thì mở khoá học đó.
+  Phân cấp bằng cỡ chữ, độ đậm và thụt lề; mục đang chọn chữ màu brand đậm hơn, hover đổi màu chữ nhẹ; tên bài dài được xuống dòng.
 - Nội dung giữa tối đa 720px. Mục lục phải 200px ("Trên trang này", highlight heading đang cuộn).
 - Cuối bài: thẻ "Đối chiếu tài liệu chính chủ" và hai nút "← Bài trước" / "Bài tiếp theo →".
 - Mobile: sidebar thành Sheet, mục lục ẩn, code block cuộn ngang.
