@@ -1,5 +1,6 @@
 ---
 title: "Responsive Design: breakpoints mobile-first (sm, md, lg, xl, 2xl)"
+navTitle: "Responsive design"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

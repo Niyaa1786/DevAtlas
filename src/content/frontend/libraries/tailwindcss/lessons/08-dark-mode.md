@@ -1,5 +1,6 @@
 ---
 title: "Dark Mode trong Tailwind CSS v4: hệ thống và nút bật/tắt thủ công (.dark)"
+navTitle: "Dark mode"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

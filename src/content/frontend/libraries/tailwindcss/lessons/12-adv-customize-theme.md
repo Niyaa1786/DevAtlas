@@ -1,5 +1,6 @@
 ---
 title: "Tuỳ biến Theme trong Tailwind CSS v4 với @theme (CSS-first)"
+navTitle: "Theme variables"
 level: advanced
 course: tailwindcss
 part: "Part B: Nâng cao"

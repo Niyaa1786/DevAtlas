@@ -1,5 +1,6 @@
 ---
 title: "Spacing & Sizing: kiểm soát khoảng cách và kích thước (p, m, gap, w, h, size)"
+navTitle: "Spacing and sizing"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

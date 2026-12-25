@@ -1,5 +1,6 @@
 ---
 title: "Arbitrary Values ([...]) và CSS Variables: linh hoạt khi cần thiết"
+navTitle: "Arbitrary values"
 level: advanced
 course: tailwindcss
 part: "Part B: Nâng cao"

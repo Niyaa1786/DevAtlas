@@ -1,5 +1,6 @@
 ---
 title: "Transition & Animation: hiệu ứng tinh tế và @keyframes trong Tailwind v4"
+navTitle: "Transitions and animations"
 level: advanced
 course: tailwindcss
 part: "Part B: Nâng cao"

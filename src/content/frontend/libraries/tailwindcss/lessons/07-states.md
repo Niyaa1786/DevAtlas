@@ -1,5 +1,6 @@
 ---
 title: "States & Interactivity: hover, focus-visible, active và disabled"
+navTitle: "Hover, focus, and states"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

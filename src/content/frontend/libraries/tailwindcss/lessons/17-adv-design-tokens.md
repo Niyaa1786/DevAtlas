@@ -1,5 +1,6 @@
 ---
 title: "Design Tokens với CSS Variables & Tailwind v4: một nguồn sự thật duy nhất"
+navTitle: "Design tokens"
 level: advanced
 course: tailwindcss
 part: "Part B: Nâng cao"

@@ -1,5 +1,6 @@
 ---
 title: "Flexbox & Grid: dàn bố cục 1 chiều và 2 chiều chuẩn xác"
+navTitle: "Flexbox and grid"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

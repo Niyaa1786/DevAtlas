@@ -1,5 +1,6 @@
 ---
 title: "Typography & Colors: kiểu chữ, độ tương phản và bảng màu (text, font, bg)"
+navTitle: "Typography and colors"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

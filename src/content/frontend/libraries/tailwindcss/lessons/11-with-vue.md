@@ -1,5 +1,6 @@
 ---
 title: "Kết hợp Tailwind CSS với Vue 3: :class, props variants và tái sử dụng sạch"
+navTitle: "Using with Vue"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

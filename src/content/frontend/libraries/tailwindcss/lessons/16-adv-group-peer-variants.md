@@ -1,5 +1,6 @@
 ---
 title: "Group, Peer & Has Variants: phối hợp trạng thái giữa cha, con và anh em"
+navTitle: "Group, peer, has variants"
 level: advanced
 course: tailwindcss
 part: "Part B: Nâng cao"

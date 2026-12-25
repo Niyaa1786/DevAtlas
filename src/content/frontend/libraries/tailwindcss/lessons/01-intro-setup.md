@@ -1,5 +1,6 @@
 ---
 title: "Tailwind CSS v4 là gì? Cài đặt với Vite và viết class đầu tiên"
+navTitle: "Introduction"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Tư duy Utility-First: vì sao không viết CSS rời và khi nào tách component"
+navTitle: "Utility-first fundamentals"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Component Patterns thực tế: Button, Card, Form và trạng thái Loading/Empty/Error"
+navTitle: "Component patterns"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

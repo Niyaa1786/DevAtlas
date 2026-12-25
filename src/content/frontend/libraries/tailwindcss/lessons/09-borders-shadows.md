@@ -1,5 +1,6 @@
 ---
 title: "Borders, Radius, Shadows & Rings: hoàn thiện đường nét và độ nổi"
+navTitle: "Borders and shadows"
 level: core
 course: tailwindcss
 part: "Part A: Cơ bản"

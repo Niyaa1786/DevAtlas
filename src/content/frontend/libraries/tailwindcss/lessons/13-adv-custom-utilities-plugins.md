@@ -1,5 +1,6 @@
 ---
 title: "Custom Utilities (@utility) và Plugins (@plugin) trong Tailwind CSS v4"
+navTitle: "Custom utilities and plugins"
 level: advanced
 course: tailwindcss
 part: "Part B: Nâng cao"
