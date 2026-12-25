@@ -26,7 +26,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 01-intro (BÀI MẪU CHUẨN — đã xong nội dung .md và nối pipeline render Giai đoạn 2)
 - [x] 02-http-methods
 - [x] 03-request-options (params/headers/data/timeout)
-- [ ] 04-axios-create  05-generic-response  06-interceptor-request  07-interceptor-response
+- [x] 04-axios-create
+- [ ] 05-generic-response  06-interceptor-request  07-interceptor-response
 - [ ] 08-error-handling  09-abort-request  10-api-structure
 
 ## Part B: Zod (Cơ bản)
