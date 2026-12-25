@@ -122,14 +122,15 @@
   - `src/content/frontend/libraries/axios-zod/lessons/36-adv-zod-discriminated-union.md` (`3dc9701` + `a637c34`) — `level: advanced`, đủ 7 mục theo khuôn (`z.discriminatedUnion`, `assertNever`).
   - `src/content/frontend/libraries/axios-zod/lessons/37-adv-zod-custom-error.md` (`e9559a9` + `a637c34`) — `level: advanced`, đủ 7 mục theo khuôn (`z.config({ customError })`, 5 cấp ưu tiên). **Hoàn tất trọn bộ 37/37 bài course `axios-zod`!**
 - **Giai đoạn 3 — Course `javascript` / Part A: Cơ bản** (đối chiếu MDN Web Docs):
-  - `src/content/frontend/languages/javascript/lessons/01-intro-variables.md` — đủ 7 mục theo khuôn (280 dòng, 13.768 ký tự, 18 TOC, ví von kệ tủ dán nhãn, bảng `const`/`let`/`var` + bảng 7 kiểu dữ liệu, 2 mục cú pháp 3 lớp: `const`/`let` + `typeof`/`=== null`/`Array.isArray()` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 4 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
+  - `src/content/frontend/languages/javascript/lessons/01-intro-variables.md` (`f069d2f`) — đủ 7 mục theo khuôn (280 dòng, 13.768 ký tự, 18 TOC, 4 link MDN đã xác minh).
+  - `src/content/frontend/languages/javascript/lessons/02-operators-conditions.md` — đủ 7 mục theo khuôn (303 dòng, 11.959 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
 
 ## Đang làm
 
-- Đã hoàn tất **1 bài** trong lượt này (`javascript/01-intro-variables`). Tổng tiến độ:
+- Đã hoàn tất **2 bài** trong `javascript` (`01-intro-variables`, `02-operators-conditions`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
-  - Course **`javascript`**: **1/17 bài** (`Part A`: 1/12, `Part B`: 0/5).
+  - Course **`javascript`**: **2/17 bài** (`Part A`: 2/12, `Part B`: 0/5).
 
 ## Bước tiếp theo
 
