@@ -5,6 +5,7 @@ export type LessonLevel = 'core' | 'advanced'
 export interface LessonMeta {
   slug: string
   title: string
+  navTitle?: string
   summary?: string
   level: LessonLevel
   order: number
@@ -37,6 +38,7 @@ export interface QuizItem {
 
 export interface LessonFrontmatter {
   title: string
+  navTitle?: string
   level: LessonLevel
   course: string
   part: string

@@ -66,7 +66,7 @@ function navigate(path: string) {
             <CommandItem
               v-for="lesson in part.lessons"
               :key="`${course.slug}-${lesson.slug}`"
-              :value="`${course.shortTitle} ${part.title} ${lesson.title} ${lesson.slug}`"
+              :value="`${course.shortTitle} ${part.title} ${lesson.title} ${lesson.navTitle ?? ''} ${lesson.slug}`"
               @select="navigate(`/${course.track}/${course.category}/${course.slug}/${lesson.slug}`)"
             >
               <FileCode2 class="mr-2 size-4 text-muted-foreground" />

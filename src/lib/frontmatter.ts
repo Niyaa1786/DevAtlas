@@ -256,10 +256,12 @@ export function parseFrontmatter(raw: string): {
 
   const data = parseFrontmatterYaml(match[1] ?? '')
   const body = match[2] ?? ''
+  const navTitle = asString(data.navTitle).trim()
 
   return {
     frontmatter: {
       title: asString(data.title),
+      ...(navTitle ? { navTitle } : {}),
       level: asLevel(data.level),
       course: asString(data.course),
       part: asString(data.part),

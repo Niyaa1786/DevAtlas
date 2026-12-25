@@ -33,6 +33,7 @@ const lessonRawModules = import.meta.glob<string>(
 interface LessonFileSummary {
   slug: string
   title: string
+  navTitle?: string
   level: LessonLevel
   part: string
   order: number
@@ -79,6 +80,7 @@ async function loadLessonIndex(
         return {
           slug,
           title: frontmatter.title || slug,
+          ...(frontmatter.navTitle ? { navTitle: frontmatter.navTitle } : {}),
           level: frontmatter.level,
           part: frontmatter.part,
           order: frontmatter.order,
@@ -117,6 +119,7 @@ function attachLessons(source: CourseMetaFile, indexed: LessonFileSummary[]): Co
     const lesson: LessonMeta = {
       slug: item.slug,
       title: item.title,
+      ...(item.navTitle ? { navTitle: item.navTitle } : {}),
       level: item.level,
       order: item.order,
     }
