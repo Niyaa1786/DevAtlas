@@ -1,5 +1,6 @@
 ---
 title: "Recursive Schemas trong Zod v4: Validate dữ liệu cây (comment, menu, thư mục)"
+navTitle: "Recursive schemas"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

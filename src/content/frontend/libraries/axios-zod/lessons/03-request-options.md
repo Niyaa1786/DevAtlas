@@ -1,5 +1,6 @@
 ---
 title: "Tuỳ chọn request trong Axios: params, headers, data, timeout"
+navTitle: "Request config"
 level: core
 course: axios-zod
 part: "Part A: Axios"

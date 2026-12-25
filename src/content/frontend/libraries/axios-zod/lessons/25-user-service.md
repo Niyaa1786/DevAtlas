@@ -1,5 +1,6 @@
 ---
 title: "Thực hành tổng hợp: Xây dựng userService.ts chuẩn production"
+navTitle: "User service example"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

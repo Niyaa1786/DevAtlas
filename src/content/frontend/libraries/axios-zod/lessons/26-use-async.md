@@ -1,5 +1,6 @@
 ---
 title: "Composable useAsync(): Quản lý loading, error, data và abort"
+navTitle: "useAsync composable"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

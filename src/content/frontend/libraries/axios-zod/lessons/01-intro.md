@@ -1,5 +1,6 @@
 ---
 title: "Axios là gì? Khác gì fetch? Cài đặt và request đầu tiên"
+navTitle: "Introduction"
 level: core
 course: axios-zod
 part: "Part A: Axios"

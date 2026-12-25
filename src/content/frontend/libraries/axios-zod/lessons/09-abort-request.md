@@ -1,5 +1,6 @@
 ---
 title: "Huỷ request đang chạy với AbortController và signal"
+navTitle: "Cancelling requests"
 level: core
 course: axios-zod
 part: "Part A: Axios"

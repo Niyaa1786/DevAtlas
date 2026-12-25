@@ -1,5 +1,6 @@
 ---
 title: "Đọc và hiển thị lỗi theo từng field: z.flattenError, z.treeifyError (Zod v4)"
+navTitle: "Formatting errors"
 level: core
 course: axios-zod
 part: "Part B: Zod"

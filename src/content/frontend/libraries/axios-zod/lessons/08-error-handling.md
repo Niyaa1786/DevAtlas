@@ -1,5 +1,6 @@
 ---
 title: "Xử lý lỗi trong Axios: isAxiosError, 4xx/5xx, lỗi mạng và timeout"
+navTitle: "Error handling"
 level: core
 course: axios-zod
 part: "Part A: Axios"

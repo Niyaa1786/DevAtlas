@@ -1,5 +1,6 @@
 ---
 title: "Validate Form với Zod v4 + hiển thị lỗi theo từng field khi gửi Axios"
+navTitle: "Form validation"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

@@ -1,5 +1,6 @@
 ---
 title: "Biến đổi và ép kiểu dữ liệu trong Zod: .transform() và z.coerce"
+navTitle: "Transforms and coercion"
 level: core
 course: axios-zod
 part: "Part B: Zod"

@@ -1,5 +1,6 @@
 ---
 title: "Request Interceptor: Gắn token và xử lý trước khi gửi request"
+navTitle: "Request interceptors"
 level: core
 course: axios-zod
 part: "Part A: Axios"

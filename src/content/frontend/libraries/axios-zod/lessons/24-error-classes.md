@@ -1,5 +1,6 @@
 ---
 title: "Chuẩn hoá lỗi bằng các class: AppError, ApiError, ValidationError"
+navTitle: "Error classes"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

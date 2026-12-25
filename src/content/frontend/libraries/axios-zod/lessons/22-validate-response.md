@@ -1,5 +1,6 @@
 ---
 title: "Kết hợp Axios + Zod: Validate API response chuẩn production"
+navTitle: "Validating responses"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

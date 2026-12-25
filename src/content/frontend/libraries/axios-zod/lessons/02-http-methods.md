@@ -1,5 +1,6 @@
 ---
 title: "Các phương thức HTTP: GET, POST, PUT, PATCH, DELETE"
+navTitle: "HTTP methods"
 level: core
 course: axios-zod
 part: "Part A: Axios"

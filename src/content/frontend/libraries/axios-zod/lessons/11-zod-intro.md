@@ -1,5 +1,6 @@
 ---
 title: "Zod là gì? Vì sao TypeScript vẫn chưa đủ để bảo vệ dữ liệu API?"
+navTitle: "Zod introduction"
 level: core
 course: axios-zod
 part: "Part B: Zod"

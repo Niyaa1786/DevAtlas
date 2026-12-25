@@ -1,5 +1,6 @@
 ---
 title: "Kiểm tra tuỳ chỉnh với .refine() và .superRefine()"
+navTitle: "Refinements"
 level: core
 course: axios-zod
 part: "Part B: Zod"

@@ -1,5 +1,6 @@
 ---
 title: "Checklist đưa Axios + Zod lên production (Tổng kết Part C)"
+navTitle: "Production checklist"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

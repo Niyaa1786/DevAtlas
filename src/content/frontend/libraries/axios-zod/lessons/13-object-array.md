@@ -1,5 +1,6 @@
 ---
 title: "Schema Object và Array: z.object(), z.array() và dữ liệu lồng nhau"
+navTitle: "Objects and arrays"
 level: core
 course: axios-zod
 part: "Part B: Zod"

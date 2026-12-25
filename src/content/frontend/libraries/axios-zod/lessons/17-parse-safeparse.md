@@ -1,5 +1,6 @@
 ---
 title: "So sánh .parse() và .safeParse() (và khi nào dùng cái nào)"
+navTitle: "Parse and safeParse"
 level: core
 course: axios-zod
 part: "Part B: Zod"

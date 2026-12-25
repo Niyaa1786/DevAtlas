@@ -1,5 +1,6 @@
 ---
 title: "Enum, Literal và Union: z.enum(), z.literal(), z.union()"
+navTitle: "Enums, literals, unions"
 level: core
 course: axios-zod
 part: "Part B: Zod"

@@ -1,5 +1,6 @@
 ---
 title: "Viết helper request() dùng chung kết hợp Axios + Zod"
+navTitle: "Request helper"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

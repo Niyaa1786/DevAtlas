@@ -1,5 +1,6 @@
 ---
 title: "Theo dõi tiến độ Upload / Download với Axios Progress Events"
+navTitle: "Progress events"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

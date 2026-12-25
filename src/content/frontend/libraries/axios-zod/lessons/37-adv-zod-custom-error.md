@@ -1,5 +1,6 @@
 ---
 title: "Tuỳ chỉnh thông báo lỗi toàn cục trong Zod v4: z.config({ customError })"
+navTitle: "Custom error messages"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

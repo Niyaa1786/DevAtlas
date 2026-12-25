@@ -1,5 +1,6 @@
 ---
 title: "Cấu trúc thư mục dự án hoàn chỉnh cho Axios + Zod + Vue 3"
+navTitle: "Project structure"
 level: core
 course: axios-zod
 part: "Part C: Kết hợp Axios + Zod"

@@ -1,5 +1,6 @@
 ---
 title: "Suy luận kiểu TypeScript tự động: z.infer, z.input và z.output"
+navTitle: "Type inference"
 level: core
 course: axios-zod
 part: "Part B: Zod"

@@ -1,5 +1,6 @@
 ---
 title: "Tiền xử lý và nối chuỗi schema trong Zod v4: z.preprocess() và .pipe()"
+navTitle: "Preprocess and pipe"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

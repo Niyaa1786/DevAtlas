@@ -1,5 +1,6 @@
 ---
 title: "Ràng buộc dữ liệu trong Zod: min, max, int, positive, regex, trim"
+navTitle: "Constraints"
 level: core
 course: axios-zod
 part: "Part B: Zod"

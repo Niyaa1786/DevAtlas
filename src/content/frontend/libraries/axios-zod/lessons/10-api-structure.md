@@ -1,5 +1,6 @@
 ---
 title: "Tổ chức tầng API sạch sẽ: client.ts, endpoints và services/"
+navTitle: "API layer structure"
 level: core
 course: axios-zod
 part: "Part A: Axios"

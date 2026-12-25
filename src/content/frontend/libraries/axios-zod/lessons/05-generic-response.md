@@ -1,5 +1,6 @@
 ---
 title: "Typing response với Generic: axios.get<T>() và AxiosResponse<T>"
+navTitle: "Typing responses"
 level: core
 course: axios-zod
 part: "Part A: Axios"

@@ -1,5 +1,6 @@
 ---
 title: "Branded Types trong Zod v4 (.brand()): Chống truyền nhầm ID cùng kiểu"
+navTitle: "Branded types"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

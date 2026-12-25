@@ -1,5 +1,6 @@
 ---
 title: "Response Interceptor: Xử lý lỗi chung và chuẩn hoá phản hồi"
+navTitle: "Response interceptors"
 level: core
 course: axios-zod
 part: "Part A: Axios"

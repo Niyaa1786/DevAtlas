@@ -1,5 +1,6 @@
 ---
 title: "Tạo instance riêng với axios.create()"
+navTitle: "Creating instances"
 level: core
 course: axios-zod
 part: "Part A: Axios"

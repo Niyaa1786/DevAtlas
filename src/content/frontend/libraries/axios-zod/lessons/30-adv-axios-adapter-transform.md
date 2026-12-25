@@ -1,5 +1,6 @@
 ---
 title: "Tuỳ biến Axios nâng cao: transformRequest, transformResponse và adapter"
+navTitle: "Transforms and adapters"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

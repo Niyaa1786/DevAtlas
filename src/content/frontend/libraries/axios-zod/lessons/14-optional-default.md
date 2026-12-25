@@ -1,5 +1,6 @@
 ---
 title: "Tuỳ chọn, null và mặc định: optional, nullable, nullish, default"
+navTitle: "Optional and defaults"
 level: core
 course: axios-zod
 part: "Part B: Zod"

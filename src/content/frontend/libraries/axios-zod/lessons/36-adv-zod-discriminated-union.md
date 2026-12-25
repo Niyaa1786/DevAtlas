@@ -1,5 +1,6 @@
 ---
 title: "Discriminated Unions trong Zod v4: z.discriminatedUnion() nhanh và rõ lỗi"
+navTitle: "Discriminated unions"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"

@@ -1,5 +1,6 @@
 ---
 title: "Các kiểu nguyên thuỷ trong Zod v4: string, number, boolean, date, email, url"
+navTitle: "Primitives"
 level: core
 course: axios-zod
 part: "Part B: Zod"

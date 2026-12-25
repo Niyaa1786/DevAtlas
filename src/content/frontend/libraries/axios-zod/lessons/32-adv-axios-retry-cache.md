@@ -1,5 +1,6 @@
 ---
 title: "Cơ chế Retry và Cache request đơn giản với Axios"
+navTitle: "Retry and caching"
 level: advanced
 course: axios-zod
 part: "Part D: Nâng cao"
