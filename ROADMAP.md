@@ -52,7 +52,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 
 - [x] 22-validate-response
 - [x] 23-request-helper
-- [ ] 24-error-classes  25-user-service
+- [x] 24-error-classes
+- [x] 25-user-service
 - [ ] 26-use-async  27-form-validation  28-project-structure  29-production-checklist
 
 ## Part D: Nâng cao

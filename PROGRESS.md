@@ -104,8 +104,10 @@
   - `src/content/frontend/libraries/axios-zod/lessons/20-transform-coerce.md` — đủ 7 mục theo khuôn (265+ dòng, 18 TOC, `z.coerce` + `.transform()` + bẫy `'false'`/`''`).
   - `src/content/frontend/libraries/axios-zod/lessons/21-refine.md` (`a6b0a02`) — đủ 7 mục theo khuôn. **Hoàn tất 11/11 bài Part B: Zod.**
 - **Giai đoạn 3 — Course `axios-zod` / Part C: Kết hợp Axios + Zod**:
-  - `src/content/frontend/libraries/axios-zod/lessons/22-validate-response.md` — đủ 7 mục theo khuôn (266 dòng, 17 TOC, `api.get<unknown>()` + `Schema.parse()`).
-  - `src/content/frontend/libraries/axios-zod/lessons/23-request-helper.md` — đủ 7 mục theo khuôn (277 dòng, 17 TOC, generic `request(config, schema)` + `requestVoid`).
+  - `src/content/frontend/libraries/axios-zod/lessons/22-validate-response.md` (`eb4373f`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/23-request-helper.md` (`92cd56b`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/24-error-classes.md` — đủ 7 mục theo khuôn (`AppError`/`ApiError`/`ValidationError` + `normalizeError`).
+  - `src/content/frontend/libraries/axios-zod/lessons/25-user-service.md` — đủ 7 mục theo khuôn (`src/schemas/user.ts` + `userService.ts` đủ CRUD).
 
 ## Đang làm
 
