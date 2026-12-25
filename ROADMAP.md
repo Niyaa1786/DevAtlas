@@ -104,7 +104,7 @@ Nguồn chính chủ: typescriptlang.org/docs
 ## Part A: Cơ bản
 
 - [x] 01-intro (vì sao TS)
-- [ ] 02-basic-types
+- [x] 02-basic-types
 - [ ] 03-interface-type
 - [ ] 04-functions-typing
 - [ ] 05-union-literal  06-arrays-tuples-enums  07-generics-basic  08-optional-readonly
