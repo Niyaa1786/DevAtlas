@@ -32,7 +32,7 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 07-interceptor-response
 - [x] 08-error-handling
 - [x] 09-abort-request
-- [ ] 10-api-structure
+- [x] 10-api-structure
 
 ## Part B: Zod (Cơ bản)
 
