@@ -61,7 +61,9 @@ Nguồn chính chủ: axios-http.com, zod.dev
 
 ## Part D: Nâng cao
 
-- [ ] 30-adv-axios-adapter-transform  31-adv-axios-progress  32-adv-axios-retry-cache
+- [x] 30-adv-axios-adapter-transform
+- [x] 31-adv-axios-progress
+- [ ] 32-adv-axios-retry-cache
 - [ ] 33-adv-zod-preprocess-pipe  34-adv-zod-brand  35-adv-zod-recursive
 - [ ] 36-adv-zod-discriminated-union  37-adv-zod-custom-error
 
