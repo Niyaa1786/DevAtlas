@@ -90,15 +90,17 @@
   - `src/content/frontend/libraries/axios-zod/lessons/07-interceptor-response.md` (`b90032a`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
   - `src/content/frontend/libraries/axios-zod/lessons/08-error-handling.md` (`5985a81`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
   - `src/content/frontend/libraries/axios-zod/lessons/09-abort-request.md` (`eb9226e`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
-  - `src/content/frontend/libraries/axios-zod/lessons/10-api-structure.md` — đủ 7 mục theo khuôn (289 dòng, 12.063 ký tự, ví von nhà hàng chuyên nghiệp, sơ đồ thư mục `src/api/`, bảng phân vai, 2 mục cú pháp 3 lớp: `client.ts` tổng hợp + `services/*Service.ts` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 4 ý tóm tắt, 3 link `axios-http.com`). **Hoàn tất 10/10 bài Part A: Axios.** Verified qua Vite SSR parser.
+  - `src/content/frontend/libraries/axios-zod/lessons/10-api-structure.md` (`f20f03e`) — đủ 7 mục theo khuôn, 3 link `axios-http.com`. **Hoàn tất 10/10 bài Part A: Axios.**
+- **Giai đoạn 3 — Course `axios-zod` / Part B: Zod** (đối chiếu tài liệu chính chủ **Zod v4** tại `zod.dev`):
+  - `src/content/frontend/libraries/axios-zod/lessons/11-zod-intro.md` — đủ 7 mục theo khuôn (276 dòng, 12.256 ký tự, 17 TOC, ví von cổng soi hành lý nhà ga, bảng so sánh TS `interface` vs Zod `schema`, 2 mục cú pháp 3 lớp: `z.object()`+`.parse()`, `.safeParse()`+`z.infer` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 3 link `zod.dev`). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đã hoàn tất 4 bài trong lượt này (`axios-zod/07` → `10`). Tổng tiến độ course `axios-zod`: **10/10 bài Part A: Axios** (`01-intro` → `10-api-structure`). Course `vue` đã hoàn tất **30/30 bài** từ trước.
+- Đã hoàn tất 1 bài trong lượt này (`axios-zod/11-zod-intro`). Tổng tiến độ course `axios-zod`: **10/10 Part A: Axios** + **1/11 Part B: Zod** = **11/37 bài**. Course `vue` đã hoàn tất **30/30 bài** từ trước.
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (bắt đầu `axios-zod / Part B: Zod`)**: 11 bài (`11-zod-intro` → `21-refine`), nguồn chính chủ `zod.dev` (lưu ý tra docs Zod bản mới nhất trước khi viết cú pháp!).
+- **Giai đoạn 3 (tiếp tục `axios-zod / Part B: Zod`)**: `12-primitives` (các kiểu nguyên thuỷ trong Zod v4 — nhớ tra cú pháp Zod v4 tại `zod.dev/api`, ví dụ `z.email()`, `z.url()`, `z.string()`, `z.number()`, `z.boolean()`, `z.date()`).
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
