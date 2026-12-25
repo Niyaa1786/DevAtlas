@@ -140,17 +140,20 @@
   - `src/content/frontend/languages/javascript/lessons/15-adv-generators-iterators.md` (`38cafde`) — `level: advanced`, đủ 7 mục theo khuôn (275 dòng, 10.499 ký tự, 17 TOC, 1 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/16-adv-proxy-reflect.md` (`ccb1db8`) — `level: advanced`, đủ 7 mục theo khuôn (293 dòng, 11.615 ký tự, 17 TOC, 2 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/17-adv-closures-patterns.md` — `level: advanced`, đủ 7 mục theo khuôn (306 dòng, 10.593 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 1 link MDN đã xác minh). **Hoàn tất trọn bộ 17/17 bài course `javascript`!**
+- **Giai đoạn 3 — Course `typescript` / Part A: Cơ bản** (đối chiếu `typescriptlang.org/docs`):
+  - `src/content/frontend/languages/typescript/lessons/01-intro.md` — đủ 7 mục theo khuôn (292 dòng, 14.314 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org` đã xác minh).
 
 ## Đang làm
 
-- Đã hoàn tất **17/17 bài** trong `javascript` (`01-intro-variables` → `17-adv-closures-patterns`). Tổng tiến độ:
+- Đã hoàn tất **1/18 bài** trong `typescript` (`01-intro`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
   - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
+  - Course **`typescript`**: **1/18 bài** (`Part A`: 1/12, `Part B`: 0/6).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (chuyển sang course `typescript / Part A: Cơ bản`)**: đã hoàn tất 100% `vue` (30/30), `axios-zod` (37/37) và `javascript` (17/17). Tiếp theo là course **`typescript`** (nguồn `typescriptlang.org/docs`), sau đó **`tailwindcss`**.
+- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `02-basic-types` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
