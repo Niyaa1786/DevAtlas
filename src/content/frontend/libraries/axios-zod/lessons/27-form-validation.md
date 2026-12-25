@@ -131,13 +131,9 @@ const serverError = ref('')
 const isSubmitting = ref(false)
 
 async function handleSubmit() {
-  fieldErrors.value = {}
-  serverError.value = ''
+  fieldErrors.value = {}; serverError.value = ''
   const parsed = CreateTodoSchema.safeParse(form)
-  if (!parsed.success) {
-    fieldErrors.value = z.flattenError(parsed.error).fieldErrors
-    return
-  }
+  if (!parsed.success) { fieldErrors.value = z.flattenError(parsed.error).fieldErrors; return }
   isSubmitting.value = true
   try {
     // await todoService.create(parsed.data)
@@ -176,6 +172,12 @@ async function handleSubmit() {
 ### 3.3. Biết thêm: Chuyển sang trải nghiệm tốt hơn với `:aria-invalid` và `role="alert"`
 
 Hai thuộc tính nhỏ `:aria-invalid` (báo ô input đang lỗi) và `role="alert"` (trình đọc màn hình tự đọc thông báo lỗi) giúp form của bạn đạt chuẩn truy cập (accessibility) chuyên nghiệp chỉ với vài ký tự.
+
+### 3.4. Quy trình kiểm thử nhanh một form Axios + Zod
+
+1. Bấm **Tạo** ngay khi ô trống → phải hiện lỗi tiếng Việt dưới ô, **không** gửi request trên tab Network.
+2. Nhập dữ liệu hợp lệ khi đang bật *Slow 3G* trong DevTools → nút chuyển `"Đang lưu..."` và bị `disabled`.
+3. Thử *Offline* → phải hiện `serverError` thân thiện và nút mở khoá lại nhờ khối `finally`.
 
 ## 4. Lỗi thường gặp
 
