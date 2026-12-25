@@ -178,14 +178,25 @@ Nguồn chính chủ: tailwindcss.com/docs
 ## Part A: Cơ bản
 
 - [x] 01-intro-setup
-- [ ] 02-utility-first  03-spacing-sizing  04-typography-colors
-- [ ] 05-flexbox-grid  06-responsive (breakpoints)  07-states (hover/focus)  08-dark-mode
-- [ ] 09-borders-shadows  10-component-patterns (button, card, form)  11-with-vue
+- [x] 02-utility-first
+- [x] 03-spacing-sizing
+- [x] 04-typography-colors
+- [x] 05-flexbox-grid
+- [x] 06-responsive
+- [x] 07-states
+- [x] 08-dark-mode
+- [x] 09-borders-shadows
+- [x] 10-component-patterns
+- [x] 11-with-vue
 
 ## Part B: Nâng cao
 
-- [ ] 12-adv-customize-theme  13-adv-custom-utilities-plugins  14-adv-animation
-- [ ] 15-adv-arbitrary-values  16-adv-group-peer-variants  17-adv-design-tokens
+- [x] 12-adv-customize-theme
+- [x] 13-adv-custom-utilities-plugins
+- [x] 14-adv-animation
+- [x] 15-adv-arbitrary-values
+- [x] 16-adv-group-peer-variants
+- [x] 17-adv-design-tokens
 
 # BACKEND (để trống, thêm sau)
 

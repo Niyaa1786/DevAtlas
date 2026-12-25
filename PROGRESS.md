@@ -162,6 +162,23 @@
   - `src/content/frontend/languages/typescript/lessons/18-adv-declaration-files.md` — `level: advanced`, đủ 7 mục theo khuôn (302 dòng, 12.328 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org`; có ghi chú cần kiểm tra lại URL con trang Declaration Files). **Hoàn tất 6/6 bài Part B: Nâng cao — trọn bộ 18/18 bài course `typescript`!**
 - **Giai đoạn 3 — Course `tailwindcss` / Part A: Cơ bản** (đối chiếu tài liệu chính chủ **Tailwind CSS v4** tại `tailwindcss.com/docs`):
   - `src/content/frontend/libraries/tailwindcss/lessons/01-intro-setup.md` — đủ 7 mục theo khuôn (294 dòng, 12.847 ký tự, 2 mục cú pháp 3 lớp + 2 sơ đồ, 4 lỗi thường gặp, 3 câu Quiz, 3 link `tailwindcss.com/docs` đã xác minh). Đã xác nhận phiên bản dự án cài `tailwindcss@^4.3.5` và `@tailwindcss/vite@^4.3.5`.
+  - `src/content/frontend/libraries/tailwindcss/lessons/02-utility-first.md` — đủ 7 mục theo khuôn (265 dòng, 12.289 ký tự, 2 mục cú pháp 3 lớp, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/03-spacing-sizing.md` — đủ 7 mục theo khuôn (274 dòng, 11.476 ký tự, 2 mục cú pháp 3 lớp + bảng tham chiếu, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/04-typography-colors.md` — đủ 7 mục theo khuôn (274 dòng, 12.109 ký tự, 2 mục cú pháp 3 lớp, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/05-flexbox-grid.md` — đủ 7 mục theo khuôn (267 dòng, 11.218 ký tự, 2 mục cú pháp 3 lớp, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/06-responsive.md` — đủ 7 mục theo khuôn (269 dòng, 11.850 ký tự, 2 mục cú pháp 3 lớp + bảng mẫu responsive, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/07-states.md` — đủ 7 mục theo khuôn (267 dòng, 12.462 ký tự, 2 mục cú pháp 3 lớp, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/08-dark-mode.md` — đủ 7 mục theo khuôn (270 dòng, ~11.7k ký tự, `@custom-variant dark` chuẩn v4, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/09-borders-shadows.md` — đủ 7 mục theo khuôn (269 dòng, ~12.8k ký tự, `border`/`ring`/`shadow` v4, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/10-component-patterns.md` — đủ 7 mục theo khuôn (265 dòng, 12.750 ký tự, Button/Card/Form/Loading/Empty/Error, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/11-with-vue.md` — đủ 7 mục theo khuôn (286 dòng, 12.566 ký tự, `BaseButton.vue` lookup map + `Record<Variant, string>`, 4 lỗi thường gặp, 3 câu Quiz). **Hoàn tất 11/11 bài Part A: Cơ bản!**
+- **Giai đoạn 3 — Course `tailwindcss` / Part B: Nâng cao** (`level: advanced`, đối chiếu **Tailwind CSS v4** tại `tailwindcss.com/docs`):
+  - `src/content/frontend/libraries/tailwindcss/lessons/12-adv-customize-theme.md` — `level: advanced`, đủ 7 mục theo khuôn (298 dòng, 10.881 ký tự, `@theme` & `@theme inline`, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/13-adv-custom-utilities-plugins.md` — `level: advanced`, đủ 7 mục theo khuôn (282 dòng, 10.509 ký tự, `@utility`, `@plugin`, `@layer base`, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/14-adv-animation.md` — `level: advanced`, đủ 7 mục theo khuôn (274 dòng, 11.379 ký tự, `--animate-*` + `@keyframes` + `motion-safe:`/`motion-reduce:`, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/15-adv-arbitrary-values.md` — `level: advanced`, đủ 7 mục theo khuôn (272 dòng, ~11.7k ký tự, `[...]` & v4 `(--var)`, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/16-adv-group-peer-variants.md` — `level: advanced`, đủ 7 mục theo khuôn (274 dòng, 11.652 ký tự, `group`, `peer`, `has-*:`, 4 lỗi thường gặp, 3 câu Quiz).
+  - `src/content/frontend/libraries/tailwindcss/lessons/17-adv-design-tokens.md` — `level: advanced`, đủ 7 mục theo khuôn (278 dòng, 11.631 ký tự, kiến trúc `tokens.css` + `@theme inline`, 4 lỗi thường gặp, 3 câu Quiz). **Hoàn tất 6/6 bài Part B: Nâng cao — trọn bộ 17/17 bài course `tailwindcss`!**
 
 ## Đang làm
 
@@ -170,12 +187,14 @@
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
   - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
   - Course **`typescript`**: **18/18 bài** (`Part A`: 12/12, `Part B`: 6/6 — **hoàn tất**).
-  - Course **`tailwindcss`**: **1/17 bài** (`Part A`: 1/11, `Part B`: 0/6).
+  - Course **`tailwindcss`**: **17/17 bài** (`Part A`: 11/11, `Part B`: 6/6 — **hoàn tất**).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (`tailwindcss` / Part A: Cơ bản)**: bài kế tiếp là `02-utility-first` (nguồn `tailwindcss.com/docs`, đối chiếu đúng cú pháp Tailwind v4 đã cài trong dự án).
-- **Lưu ý cần đồng bộ trong `src/content/tracks.ts`**: hiện `languages.courses` chỉ đăng ký `['javascript']` (chưa thêm `'typescript'`) và `libraries.courses` chỉ đăng ký `['axios-zod']` (chưa thêm `'tailwindcss'`). Chưa tự sửa vì lượt này chỉ viết bài.
+- **Hoàn tất toàn bộ nội dung Giai đoạn 3 (5/5 course Frontend: 119 bài học)**!
+  - `vue` (30), `axios-zod` (37), `javascript` (17), `typescript` (18), `tailwindcss` (17).
+- **Đồng bộ `src/content/tracks.ts`**: hiện `languages.courses` chỉ đăng ký `['javascript']` (chưa thêm `'typescript'`) và `libraries.courses` chỉ đăng ký `['axios-zod']` (chưa thêm `'tailwindcss'`).
+- **Giai đoạn 4**: hoàn thiện `Cheatsheet` (`CheatsheetCard.vue` + `cheatsheet.ts`), `Playground` (Axios + Zod gọi API thật), tìm kiếm `Fuse.js` xuyên nội dung bài, kiểm tra lại các URL con docs đang ghi chú "cần kiểm tra lại", và deploy Vercel.
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
