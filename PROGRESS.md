@@ -106,8 +106,10 @@
 - **Giai đoạn 3 — Course `axios-zod` / Part C: Kết hợp Axios + Zod**:
   - `src/content/frontend/libraries/axios-zod/lessons/22-validate-response.md` (`eb4373f`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/23-request-helper.md` (`92cd56b`) — đủ 7 mục theo khuôn.
-  - `src/content/frontend/libraries/axios-zod/lessons/24-error-classes.md` — đủ 7 mục theo khuôn (`AppError`/`ApiError`/`ValidationError` + `normalizeError`).
-  - `src/content/frontend/libraries/axios-zod/lessons/25-user-service.md` — đủ 7 mục theo khuôn (`src/schemas/user.ts` + `userService.ts` đủ CRUD).
+  - `src/content/frontend/libraries/axios-zod/lessons/24-error-classes.md` (`aac6910`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/25-user-service.md` (`84863ed`) — đủ 7 mục theo khuôn (mọi snippet ≤ 25 dòng).
+  - `src/content/frontend/libraries/axios-zod/lessons/26-use-async.md` — đủ 7 mục theo khuôn (`useAsync<T>`, `AbortController`, 4 trạng thái UI).
+  - `src/content/frontend/libraries/axios-zod/lessons/27-form-validation.md` — đủ 7 mục theo khuôn (`novalidate`, `safeParse`, `z.flattenError`, `isSubmitting`).
 
 ## Đang làm
 
