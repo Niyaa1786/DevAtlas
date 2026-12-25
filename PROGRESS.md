@@ -128,14 +128,15 @@
   - `src/content/frontend/languages/javascript/lessons/04-functions.md` (`f7fe1ba`) — đủ 7 mục theo khuôn (272 dòng, 10.910 ký tự, 17 TOC, 1 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/05-arrays.md` (`36eb149`) — đủ 7 mục theo khuôn (267 dòng, 11.416 ký tự, 17 TOC, 1 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/06-objects.md` (`c862c55`) — đủ 7 mục theo khuôn (265 dòng, 12.115 ký tự, 17 TOC, 3 link MDN đã xác minh).
-  - `src/content/frontend/languages/javascript/lessons/07-modules.md` — đủ 7 mục theo khuôn (270 dòng, 11.479 ký tự, 18 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 1 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
+  - `src/content/frontend/languages/javascript/lessons/07-modules.md` (`8a06b8f`) — đủ 7 mục theo khuôn (270 dòng, 11.479 ký tự, 18 TOC, 1 link MDN đã xác minh).
+  - `src/content/frontend/languages/javascript/lessons/08-this-scope-closure.md` — đủ 7 mục theo khuôn (298 dòng, 11.002 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
 
 ## Đang làm
 
-- Đã hoàn tất **7 bài** trong `javascript` (`01-intro-variables` → `07-modules`). Tổng tiến độ:
+- Đã hoàn tất **8 bài** trong `javascript` (`01-intro-variables` → `08-this-scope-closure`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
-  - Course **`javascript`**: **7/17 bài** (`Part A`: 7/12, `Part B`: 0/5).
+  - Course **`javascript`**: **8/17 bài** (`Part A`: 8/12, `Part B`: 0/5).
 
 ## Bước tiếp theo
 

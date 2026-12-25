@@ -83,7 +83,8 @@ Nguồn chính chủ: developer.mozilla.org (MDN)
 - [x] 05-arrays (map/filter/find/reduce)
 - [x] 06-objects (destructuring, spread, optional chaining)
 - [x] 07-modules (import/export)
-- [ ] 08-this-scope-closure (mức cơ bản)  09-async (Promise, async/await, try/catch)
+- [x] 08-this-scope-closure (mức cơ bản)
+- [ ] 09-async (Promise, async/await, try/catch)
 - [ ] 10-fetch-json  11-dom-events (cơ bản)  12-error-handling
 
 ## Part B: Nâng cao
