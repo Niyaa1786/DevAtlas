@@ -108,8 +108,10 @@
   - `src/content/frontend/libraries/axios-zod/lessons/23-request-helper.md` (`92cd56b`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/24-error-classes.md` (`aac6910`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/25-user-service.md` (`84863ed`) — đủ 7 mục theo khuôn (mọi snippet ≤ 25 dòng).
-  - `src/content/frontend/libraries/axios-zod/lessons/26-use-async.md` — đủ 7 mục theo khuôn (`useAsync<T>`, `AbortController`, 4 trạng thái UI).
-  - `src/content/frontend/libraries/axios-zod/lessons/27-form-validation.md` — đủ 7 mục theo khuôn (`novalidate`, `safeParse`, `z.flattenError`, `isSubmitting`).
+  - `src/content/frontend/libraries/axios-zod/lessons/26-use-async.md` (`089b611` + fix `over25lines=0`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/27-form-validation.md` (`8a235ef` + `f5044fa`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/28-project-structure.md` — đủ 7 mục theo khuôn (cây thư mục, chiều phụ thuộc một chiều, `env.ts`).
+  - `src/content/frontend/libraries/axios-zod/lessons/29-production-checklist.md` — đủ 7 mục theo khuôn (checklist 4 trụ cột). **Hoàn tất 8/8 bài Part C: Kết hợp Axios + Zod.**
 
 ## Đang làm
 

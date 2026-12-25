@@ -56,7 +56,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 25-user-service
 - [x] 26-use-async
 - [x] 27-form-validation
-- [ ] 28-project-structure  29-production-checklist
+- [x] 28-project-structure
+- [x] 29-production-checklist
 
 ## Part D: Nâng cao
 
