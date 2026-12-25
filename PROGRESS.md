@@ -97,8 +97,10 @@
   - `src/content/frontend/libraries/axios-zod/lessons/13-object-array.md` (`68c8856`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/14-optional-default.md` (`0195e5f`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/15-enum-union.md` (`8489a0a`) — đủ 7 mục theo khuôn.
-  - `src/content/frontend/libraries/axios-zod/lessons/16-constraints.md` — đủ 7 mục theo khuôn (268 dòng, 17 TOC, `.trim()`/`.min()`/`.max()`/`.regex()`/`.int()`/`.positive()`/`.length()`).
-  - `src/content/frontend/libraries/axios-zod/lessons/17-parse-safeparse.md` — đủ 7 mục theo khuôn (272 dòng, 17 TOC, `.parse()` vs `.safeParse()` + async variants + bảng chọn nhanh).
+  - `src/content/frontend/libraries/axios-zod/lessons/16-constraints.md` (`6847904`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/17-parse-safeparse.md` (`93c258a`) — đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/18-infer.md` — đủ 7 mục theo khuôn (268 dòng, 17 TOC, `z.infer`/`z.input`/`z.output`).
+  - `src/content/frontend/libraries/axios-zod/lessons/19-error-fields.md` — đủ 7 mục theo khuôn (268 dòng, 17 TOC, Zod v4 `z.flattenError`, `z.treeifyError`, `z.prettifyError`).
 
 ## Đang làm
 
