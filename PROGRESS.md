@@ -153,18 +153,29 @@
   - `src/content/frontend/languages/typescript/lessons/10-utility-types.md` (`0ac634d`) — đủ 7 mục theo khuôn (308 dòng, 11.816 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
   - `src/content/frontend/languages/typescript/lessons/11-modules-tsconfig.md` (`38c4270`) — đủ 7 mục theo khuôn (294 dòng, 11.259 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
   - `src/content/frontend/languages/typescript/lessons/12-typing-api-data.md` — đủ 7 mục theo khuôn (308 dòng, 12.964 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org` đã xác minh). **Hoàn tất 12/12 bài Part A: Cơ bản!**
+- **Giai đoạn 3 — Course `typescript` / Part B: Nâng cao** (`level: advanced`, đối chiếu `typescriptlang.org/docs`):
+  - `src/content/frontend/languages/typescript/lessons/13-adv-generics-constraints.md` — `level: advanced`, đủ 7 mục theo khuôn (338 dòng, 13.386 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/14-adv-conditional-types.md` — `level: advanced`, đủ 7 mục theo khuôn (308 dòng, 12.852 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/15-adv-mapped-types.md` — `level: advanced`, đủ 7 mục theo khuôn (327 dòng, 11.945 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/16-adv-template-literal-types.md` — `level: advanced`, đủ 7 mục theo khuôn (287 dòng, 11.772 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/17-adv-infer-keyword.md` — `level: advanced`, đủ 7 mục theo khuôn (307 dòng, 13.035 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/18-adv-declaration-files.md` — `level: advanced`, đủ 7 mục theo khuôn (302 dòng, 12.328 ký tự, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org`; có ghi chú cần kiểm tra lại URL con trang Declaration Files). **Hoàn tất 6/6 bài Part B: Nâng cao — trọn bộ 18/18 bài course `typescript`!**
+- **Giai đoạn 3 — Course `tailwindcss` / Part A: Cơ bản** (đối chiếu tài liệu chính chủ **Tailwind CSS v4** tại `tailwindcss.com/docs`):
+  - `src/content/frontend/libraries/tailwindcss/lessons/01-intro-setup.md` — đủ 7 mục theo khuôn (294 dòng, 12.847 ký tự, 2 mục cú pháp 3 lớp + 2 sơ đồ, 4 lỗi thường gặp, 3 câu Quiz, 3 link `tailwindcss.com/docs` đã xác minh). Đã xác nhận phiên bản dự án cài `tailwindcss@^4.3.5` và `@tailwindcss/vite@^4.3.5`.
 
 ## Đang làm
 
-- Đã hoàn tất **12/18 bài** trong `typescript` (`01-intro` → `12-typing-api-data`). Tổng tiến độ:
+- Đã hoàn tất trọn bộ **18/18 bài** trong `typescript` (`01-intro` → `18-adv-declaration-files`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
   - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
-  - Course **`typescript`**: **12/18 bài** (`Part A`: 12/12 — **hoàn tất**, `Part B`: 0/6).
+  - Course **`typescript`**: **18/18 bài** (`Part A`: 12/12, `Part B`: 6/6 — **hoàn tất**).
+  - Course **`tailwindcss`**: **1/17 bài** (`Part A`: 1/11, `Part B`: 0/6).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (chuyển sang `typescript / Part B: Nâng cao`, `level: advanced`)**: bài kế tiếp là `13-adv-generics-constraints` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
+- **Giai đoạn 3 (`tailwindcss` / Part A: Cơ bản)**: bài kế tiếp là `02-utility-first` (nguồn `tailwindcss.com/docs`, đối chiếu đúng cú pháp Tailwind v4 đã cài trong dự án).
+- **Lưu ý cần đồng bộ trong `src/content/tracks.ts`**: hiện `languages.courses` chỉ đăng ký `['javascript']` (chưa thêm `'typescript'`) và `libraries.courses` chỉ đăng ký `['axios-zod']` (chưa thêm `'tailwindcss'`). Chưa tự sửa vì lượt này chỉ viết bài.
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.

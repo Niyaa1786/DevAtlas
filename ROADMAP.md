@@ -118,8 +118,12 @@ Nguồn chính chủ: typescriptlang.org/docs
 
 ## Part B: Nâng cao
 
-- [ ] 13-adv-generics-constraints  14-adv-conditional-types  15-adv-mapped-types
-- [ ] 16-adv-template-literal-types  17-adv-infer-keyword  18-adv-declaration-files
+- [x] 13-adv-generics-constraints
+- [x] 14-adv-conditional-types
+- [x] 15-adv-mapped-types
+- [x] 16-adv-template-literal-types
+- [x] 17-adv-infer-keyword
+- [x] 18-adv-declaration-files
 
 # [Frontend / Frameworks] COURSE: vue
 
@@ -173,7 +177,8 @@ Nguồn chính chủ: tailwindcss.com/docs
 
 ## Part A: Cơ bản
 
-- [ ] 01-intro-setup  02-utility-first  03-spacing-sizing  04-typography-colors
+- [x] 01-intro-setup
+- [ ] 02-utility-first  03-spacing-sizing  04-typography-colors
 - [ ] 05-flexbox-grid  06-responsive (breakpoints)  07-states (hover/focus)  08-dark-mode
 - [ ] 09-borders-shadows  10-component-patterns (button, card, form)  11-with-vue
 
