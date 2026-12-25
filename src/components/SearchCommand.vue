@@ -84,7 +84,7 @@ function navigate(path: string) {
           <BookOpen class="mr-2 size-4 text-muted-foreground" />
           <span>Cheatsheet</span>
         </CommandItem>
-        <CommandItem value="playground thu nghiem api axios zod" @select="navigate('/playground')">
+        <CommandItem value="playground thu nghiem api" @select="navigate('/playground')">
           <FileCode2 class="mr-2 size-4 text-muted-foreground" />
           <span>Playground</span>
         </CommandItem>

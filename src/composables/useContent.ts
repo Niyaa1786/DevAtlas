@@ -1,5 +1,10 @@
 import { computed } from 'vue'
-import { tracks } from '@/content/tracks'
+import {
+  courseMetaList,
+  courseMetaMap,
+  getRecommendedPath,
+  tracks,
+} from '@/content/tracks'
 import { parseFrontmatter } from '@/lib/frontmatter'
 import type {
   CategoryId,
@@ -13,14 +18,8 @@ import type {
   TrackMeta,
 } from '@/types/content'
 
-// Lazy-load mọi file meta.ts trong src/content/<track>/<category>/<course>/meta.ts
-// Thêm course/track mới chỉ cần thêm thư mục + đăng ký trong tracks.ts.
-const metaModules = import.meta.glob<{ default: CourseMetaFile }>(
-  '../content/*/*/*/meta.ts',
-  { eager: false },
-)
-
 // Chỉ đọc frontmatter để lập mục lục. Thân bài không được giữ trong cache sidebar.
+// meta.ts đã được glob một lần duy nhất trong src/content/tracks.ts.
 const lessonRawModules = import.meta.glob<string>(
   '../content/*/*/*/lessons/*.md',
   {
@@ -29,6 +28,12 @@ const lessonRawModules = import.meta.glob<string>(
     eager: false,
   },
 )
+
+export { getRecommendedPath }
+
+export function getCourseMetaList(trackId?: string): CourseMetaFile[] {
+  return trackId ? courseMetaList.filter((c) => c.track === trackId) : courseMetaList
+}
 
 interface LessonFileSummary {
   slug: string
@@ -44,10 +49,6 @@ const lessonIndexCache = new Map<string, Promise<LessonFileSummary[]>>()
 
 function courseKey(track: string, category: string, course: string): string {
   return `${track}/${category}/${course}`
-}
-
-function findModulePath(track: string, category: string, course: string): string | undefined {
-  return `../content/${track}/${category}/${course}/meta.ts`
 }
 
 function isAdvancedPart(part: CoursePartDefinition): boolean {
@@ -110,8 +111,9 @@ function attachLessons(source: CourseMetaFile, indexed: LessonFileSummary[]): Co
     const target = placeLesson(parts, item)
     if (!target) {
       if (import.meta.env.DEV) {
+        const available = parts.map((p) => `"${p.title}"`).join(', ')
         console.warn(
-          `[content] Bài ${source.slug}/${item.slug} có part "${item.part}" không khớp title nào trong meta.ts`,
+          `[content] Bài ${source.track}/${source.category}/${source.slug}/${item.slug} có part "${item.part}" không khớp title nào trong meta.ts (${available})`,
         )
       }
       continue
@@ -141,15 +143,11 @@ async function hydrateCourse(
   category: string,
   course: string,
 ): Promise<CourseMeta | null> {
-  const modulePath = findModulePath(track, category, course)
-  const loader = modulePath ? metaModules[modulePath] : undefined
-  if (!loader) return null
+  const meta = courseMetaMap.get(courseKey(track, category, course))
+  if (!meta) return null
 
-  const [mod, indexed] = await Promise.all([
-    loader(),
-    loadLessonIndex(track, category, course),
-  ])
-  return attachLessons(mod.default, indexed)
+  const indexed = await loadLessonIndex(track, category, course)
+  return attachLessons(meta, indexed)
 }
 
 export async function loadCourseMeta(

@@ -9,6 +9,7 @@ const meta: CourseMetaFile = {
   description:
     'Xây dựng ứng dụng web theo Composition API, `<script setup>`, Vue Router và Pinia.',
   icon: 'Layers',
+  order: 1,
   orderLabel: 'Bước 2',
   officialDocs: [
     { label: 'Vue.js Guide', url: 'https://vuejs.org/guide/introduction.html' },

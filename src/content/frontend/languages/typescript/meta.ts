@@ -9,6 +9,7 @@ const meta: CourseMetaFile = {
   description:
     'JavaScript có kiểu tĩnh: mô tả dữ liệu, kiểm tra lỗi sớm và xây dựng ứng dụng dễ bảo trì.',
   icon: 'FileType',
+  order: 2,
   orderLabel: 'Bước 1',
   officialDocs: [
     { label: 'TypeScript Documentation', url: 'https://www.typescriptlang.org/docs/' },

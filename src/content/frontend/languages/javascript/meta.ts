@@ -9,6 +9,7 @@ const meta: CourseMetaFile = {
   description:
     'Nền tảng ngôn ngữ của web hiện đại: biến, hàm, mảng, object, bất đồng bộ (async/await) và ES modules.',
   icon: 'FileCode2',
+  order: 1,
   orderLabel: 'Bước 1',
   officialDocs: [
     { label: 'MDN JavaScript Guide', url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide' },

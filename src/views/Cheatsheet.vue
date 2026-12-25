@@ -1,6 +1,11 @@
 <script setup lang="ts">
+import { computed } from 'vue'
+import { RouterLink } from 'vue-router'
 import { BookMarked } from '@lucide/vue'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
+import { getCourseMetaList } from '@/composables/useContent'
+
+const courses = computed(() => getCourseMetaList())
 </script>
 
 <template>
@@ -12,6 +17,17 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
         Tổng hợp cú pháp ngắn gọn cho từng khoá học, kèm tìm kiếm và nút copy.
       </p>
     </header>
+
+    <div v-if="courses.length > 0" class="mt-6 flex flex-wrap gap-2">
+      <RouterLink
+        v-for="course in courses"
+        :key="`${course.track}/${course.category}/${course.slug}`"
+        :to="`/${course.track}/${course.category}/${course.slug}`"
+        class="rounded-[6px] border bg-card px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-brand hover:text-brand"
+      >
+        {{ course.shortTitle }}
+      </RouterLink>
+    </div>
 
     <Alert class="mt-8 rounded-[8px]">
       <BookMarked class="size-4" />

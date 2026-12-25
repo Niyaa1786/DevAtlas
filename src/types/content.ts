@@ -97,6 +97,8 @@ interface CourseMetaBase {
   shortTitle: string
   description: string
   icon: string
+  order: number
+  draft?: boolean
   orderLabel?: string
   officialDocs?: DocLink[]
 }
@@ -111,18 +113,25 @@ export interface CourseMeta extends CourseMetaBase {
   parts: CoursePart[]
 }
 
-export interface CategoryMeta {
+export interface CategoryDefinition {
   id: CategoryId
   title: string
   subtitle: string
   description: string
+}
+
+export interface CategoryMeta extends CategoryDefinition {
   courses: string[]
 }
 
-export interface TrackMeta {
+export interface TrackDefinition {
   id: string
   title: string
   shortTitle: string
   description: string
+  categories: CategoryDefinition[]
+}
+
+export interface TrackMeta extends Omit<TrackDefinition, 'categories'> {
   categories: CategoryMeta[]
 }

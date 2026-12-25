@@ -8,6 +8,7 @@ const meta: CourseMetaFile = {
   shortTitle: 'Axios + Zod',
   description: 'Gọi API an toàn với Axios và kiểm tra dữ liệu runtime với Zod + TypeScript strict.',
   icon: 'ShieldCheck',
+  order: 2,
   orderLabel: 'Bước 3',
   officialDocs: [
     { label: 'Axios Docs', url: 'https://axios-http.com/docs/intro' },

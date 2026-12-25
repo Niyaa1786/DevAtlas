@@ -9,6 +9,7 @@ const meta: CourseMetaFile = {
   description:
     'Xây dựng giao diện bằng utility classes, responsive design và các pattern component.',
   icon: 'PanelsTopLeft',
+  order: 1,
   orderLabel: 'Bước 3',
   officialDocs: [
     { label: 'Tailwind CSS Documentation', url: 'https://tailwindcss.com/docs' },

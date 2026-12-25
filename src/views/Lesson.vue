@@ -252,14 +252,14 @@ function calloutIconClass(variant: 'info' | 'warning' | 'error' | 'success'): st
       <Info class="size-4 text-info" />
       <AlertTitle>Bài học chưa có nội dung</AlertTitle>
       <AlertDescription class="mt-1 text-sm leading-relaxed">
-        File Markdown cho bài <code>{{ lessonSlug }}.md</code> chưa được viết (sẽ bổ sung ở
-        <strong>Giai đoạn 3</strong>). Bạn có thể xem bài mẫu đã render hoàn chỉnh tại
+        File Markdown cho bài <code>{{ lessonSlug }}.md</code> chưa có nội dung. Bạn có thể quay về
         <RouterLink
-          to="/frontend/libraries/axios-zod/01-intro"
+          :to="`/${trackId}/${categoryId}/${courseSlug}`"
           class="font-medium text-brand hover:underline"
         >
-          Axios + Zod — 01. Giới thiệu
-        </RouterLink>.
+          trang khoá học
+        </RouterLink>
+        để chọn bài khác.
       </AlertDescription>
     </Alert>
 

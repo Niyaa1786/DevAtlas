@@ -149,8 +149,8 @@ function totalLessons(course: CourseMeta) {
         <AlertTitle>Track chưa có nội dung</AlertTitle>
         <AlertDescription>
           Các category trong {{ track.title }} hiện đang trống nên được ẩn tự động. Khi thêm khoá học
-          vào <code>src/content/{{ track.id }}/</code> và đăng ký trong <code>tracks.ts</code>,
-          chúng sẽ tự động hiển thị mà không cần sửa khung.
+          có <code>meta.ts</code> vào <code>src/content/{{ track.id }}/</code>, chúng sẽ tự động
+          hiển thị mà không cần sửa khung.
         </AlertDescription>
       </Alert>
     </template>

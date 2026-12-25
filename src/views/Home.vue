@@ -11,9 +11,10 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card'
-import { recommendedPath } from '@/content/tracks'
 import {
+  getCourseMetaList,
   getNonEmptyTracks,
+  getRecommendedPath,
   getVisibleCategories,
   loadTrackCourses,
 } from '@/composables/useContent'
@@ -25,8 +26,15 @@ const activeTrack = computed(() => tracks.value[0])
 const visibleCategories = computed(() =>
   activeTrack.value ? getVisibleCategories(activeTrack.value) : [],
 )
+const recommendedPath = computed(() => getRecommendedPath(activeTrack.value?.id))
+const orderedCourseSequence = computed(() =>
+  getCourseMetaList(activeTrack.value?.id)
+    .map((c) => c.shortTitle)
+    .join(' → '),
+)
 
 const coursesMap = ref<Record<string, CourseMeta>>({})
+const firstLessonLink = ref<{ to: string; label: string } | null>(null)
 
 onMounted(async () => {
   if (!activeTrack.value) return
@@ -36,6 +44,18 @@ onMounted(async () => {
     map[`${course.track}/${course.category}/${course.slug}`] = course
   }
   coursesMap.value = map
+
+  for (const course of list) {
+    const firstPart = course.parts[0]
+    const firstLesson = firstPart?.lessons[0]
+    if (firstLesson) {
+      firstLessonLink.value = {
+        to: `/${course.track}/${course.category}/${course.slug}/${firstLesson.slug}`,
+        label: `Bắt đầu từ bài đầu: ${course.shortTitle}`,
+      }
+      break
+    }
+  }
 })
 
 function getCourse(trackId: string, categoryId: string, slug: string) {
@@ -69,10 +89,10 @@ function totalLessons(course: CourseMeta) {
             <ArrowRight class="ml-1.5 size-4" />
           </RouterLink>
         </Button>
-        <Button as-child variant="outline" class="rounded-[6px]">
-          <RouterLink to="/frontend/libraries/axios-zod/01-intro">
+        <Button v-if="firstLessonLink" as-child variant="outline" class="rounded-[6px]">
+          <RouterLink :to="firstLessonLink.to">
             <BookOpen class="mr-1.5 size-4" />
-            Xem bài mẫu: Axios 01
+            {{ firstLessonLink.label }}
           </RouterLink>
         </Button>
       </div>
@@ -84,8 +104,8 @@ function totalLessons(course: CourseMeta) {
         <h2 id="roadmap-heading" class="text-xl font-semibold tracking-tight">
           Lộ trình học gợi ý
         </h2>
-        <p class="text-sm text-muted-foreground">
-          Thứ tự đề xuất: JavaScript → TypeScript → Vue → Tailwind → Axios + Zod.
+        <p v-if="orderedCourseSequence" class="text-sm text-muted-foreground">
+          Thứ tự đề xuất: {{ orderedCourseSequence }}.
         </p>
       </div>
 
