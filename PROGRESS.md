@@ -150,19 +150,20 @@
   - `src/content/frontend/languages/typescript/lessons/07-generics-basic.md` (`bd6bb02`) — đủ 7 mục theo khuôn (294 dòng, 11.910 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
   - `src/content/frontend/languages/typescript/lessons/08-optional-readonly.md` (`5a063b0`) — đủ 7 mục theo khuôn (297 dòng, 11.476 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
   - `src/content/frontend/languages/typescript/lessons/09-type-narrowing.md` (`a7096a9`) — đủ 7 mục theo khuôn (321 dòng, 12.854 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
-  - `src/content/frontend/languages/typescript/lessons/10-utility-types.md` — đủ 7 mục theo khuôn (308 dòng, 11.816 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/10-utility-types.md` (`0ac634d`) — đủ 7 mục theo khuôn (308 dòng, 11.816 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/11-modules-tsconfig.md` — đủ 7 mục theo khuôn (294 dòng, 11.259 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
 
 ## Đang làm
 
-- Đã hoàn tất **10/18 bài** trong `typescript` (`01-intro` → `10-utility-types`). Tổng tiến độ:
+- Đã hoàn tất **11/18 bài** trong `typescript` (`01-intro` → `11-modules-tsconfig`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
   - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
-  - Course **`typescript`**: **10/18 bài** (`Part A`: 10/12, `Part B`: 0/6).
+  - Course **`typescript`**: **11/18 bài** (`Part A`: 11/12, `Part B`: 0/6).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `11-modules-tsconfig` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
+- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `12-typing-api-data` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.

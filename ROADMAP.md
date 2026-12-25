@@ -113,7 +113,7 @@ Nguồn chính chủ: typescriptlang.org/docs
 - [x] 08-optional-readonly
 - [x] 09-type-narrowing
 - [x] 10-utility-types (Partial/Pick/Omit/Record)
-- [ ] 11-modules-tsconfig
+- [x] 11-modules-tsconfig
 - [ ] 12-typing-api-data (typing dữ liệu API)
 
 ## Part B: Nâng cao
