@@ -88,15 +88,16 @@
   - `src/content/frontend/libraries/axios-zod/lessons/05-generic-response.md` (`e1fce3d`) — đủ 7 mục theo khuôn, 3 link chính chủ.
   - `src/content/frontend/libraries/axios-zod/lessons/06-interceptor-request.md` (`e9b7f17`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
   - `src/content/frontend/libraries/axios-zod/lessons/07-interceptor-response.md` (`b90032a`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
-  - `src/content/frontend/libraries/axios-zod/lessons/08-error-handling.md` — đủ 7 mục theo khuôn (272 dòng, 11.139 ký tự, ví von gọi điện đặt hàng, bảng phân loại 3 nhánh lỗi, 2 mục cú pháp 3 lớp: `isAxiosError` + `getApiErrorMessage` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `axios-http.com`). Verified qua Vite SSR parser (`contains_any=false`).
+  - `src/content/frontend/libraries/axios-zod/lessons/08-error-handling.md` (`5985a81`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
+  - `src/content/frontend/libraries/axios-zod/lessons/09-abort-request.md` — đủ 7 mục theo khuôn (270 dòng, 11.189 ký tự, ví von huỷ đơn giao hàng, bảng so sánh timeout vs `AbortController`, 2 mục cú pháp 3 lớp + mục 3.3 kết hợp timeout + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `axios-http.com`). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đang viết 4 bài cuối của `axios-zod / Part A: Axios` (đã xong `07`, `08`; còn `09-abort-request`, `10-api-structure`).
+- Đang viết 4 bài cuối của `axios-zod / Part A: Axios` (đã xong `07`, `08`, `09`; còn bài thứ 4: `10-api-structure`).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục `axios-zod / Part A`)**: `09-abort-request`.
+- **Giai đoạn 3 (bài cuối `axios-zod / Part A`)**: `10-api-structure`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
