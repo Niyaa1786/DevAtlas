@@ -87,7 +87,7 @@ Nguồn chính chủ: developer.mozilla.org (MDN)
 - [x] 09-async (Promise, async/await, try/catch)
 - [x] 10-fetch-json
 - [x] 11-dom-events (cơ bản)
-- [ ] 12-error-handling
+- [x] 12-error-handling
 
 ## Part B: Nâng cao
 

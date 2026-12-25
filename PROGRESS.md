@@ -132,14 +132,15 @@
   - `src/content/frontend/languages/javascript/lessons/08-this-scope-closure.md` (`9cb6c59`) — đủ 7 mục theo khuôn (298 dòng, 11.002 ký tự, 17 TOC, 2 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/09-async.md` (`02081b7`) — đủ 7 mục theo khuôn (294 dòng, 11.149 ký tự, 17 TOC, 2 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/10-fetch-json.md` (`d877142`) — đủ 7 mục theo khuôn (284 dòng, 10.824 ký tự, 17 TOC, 1 link MDN đã xác minh).
-  - `src/content/frontend/languages/javascript/lessons/11-dom-events.md` — đủ 7 mục theo khuôn (266 dòng, 10.828 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 1 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
+  - `src/content/frontend/languages/javascript/lessons/11-dom-events.md` (`0c66369`) — đủ 7 mục theo khuôn (266 dòng, 10.828 ký tự, 17 TOC, 1 link MDN đã xác minh).
+  - `src/content/frontend/languages/javascript/lessons/12-error-handling.md` — đủ 7 mục theo khuôn (298 dòng, 10.408 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 1 link MDN đã xác minh). **Hoàn tất 12/12 bài Part A: Cơ bản!**
 
 ## Đang làm
 
-- Đã hoàn tất **11 bài** trong `javascript` (`01-intro-variables` → `11-dom-events`). Tổng tiến độ:
+- Đã hoàn tất **12 bài** trong `javascript` (`01-intro-variables` → `12-error-handling`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
-  - Course **`javascript`**: **11/17 bài** (`Part A`: 11/12, `Part B`: 0/5).
+  - Course **`javascript`**: **12/17 bài** (`Part A`: 12/12, `Part B`: 0/5).
 
 ## Bước tiếp theo
 
