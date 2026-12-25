@@ -28,7 +28,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 03-request-options (params/headers/data/timeout)
 - [x] 04-axios-create
 - [x] 05-generic-response
-- [ ] 06-interceptor-request  07-interceptor-response
+- [x] 06-interceptor-request
+- [ ] 07-interceptor-response
 - [ ] 08-error-handling  09-abort-request  10-api-structure
 
 ## Part B: Zod (Cơ bản)
