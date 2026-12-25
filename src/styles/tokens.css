@@ -8,15 +8,15 @@
    ========================================================================== */
 
 :root {
-  /* Core surfaces & text (Light) */
---bg: #F6F5F1;
-  --bg-subtle: #EEEDE7;
-  --border-hairline: #DEDCD3;
-  --fg: #1C1C1A;
-  --fg-muted: #66645E;
-  
+  /* Core surfaces & text (Light — high-contrast Stripe cool white/gray) */
+  --bg: #FFFFFF;
+  --bg-subtle: #F6F8FA;
+  --border-hairline: #D5DBE1;
+  --fg: #0A2540;
+  --fg-muted: #425466;
+
   /* Dot pattern */
-  --dot-color: rgba(28, 28, 26, 0.10);
+  --dot-color: rgba(10, 37, 64, 0.16);
   --dot-size: 22px;
 
   /* Single Accent (Indigo) */
@@ -64,13 +64,13 @@
   /* shadcn-vue semantic mapping */
   --background: var(--bg);
   --foreground: var(--fg);
-  --card: #FBFAF7;
+  --card: #F6F8FA;
   --card-foreground: var(--fg);
-  --popover: #FBFAF7;
+  --popover: #FFFFFF;
   --popover-foreground: var(--fg);
   --primary: var(--accent-brand);
   --primary-foreground: var(--accent-brand-fg);
-  --secondary: var(--bg-subtle);
+  --secondary: #E9EEF3;
   --secondary-foreground: var(--fg);
   --muted: var(--bg-subtle);
   --muted-foreground: var(--fg-muted);
@@ -85,12 +85,12 @@
 
 .dark {
   /* Core surfaces & text (Dark) */
-  --dot-color: rgba(255, 255, 255, 0.06);
+  --dot-color: rgba(255, 255, 255, 0.13);
   --bg: #0A0A0A;
-  --bg-subtle: #111111;
-  --border-hairline: #262626;
+  --bg-subtle: #161616;
+  --border-hairline: #333333;
   --fg: #EDEDED;
-  --fg-muted: #A1A1A1;
+  --fg-muted: #B4B4B4;
 
   /* Single Accent (Indigo) */
   --accent-brand: #818CF8;
@@ -126,7 +126,7 @@
   --popover-foreground: var(--fg);
   --primary: var(--accent-brand);
   --primary-foreground: var(--accent-brand-fg);
-  --secondary: #171717;
+  --secondary: #262626;
   --secondary-foreground: var(--fg);
   --muted: #171717;
   --muted-foreground: var(--fg-muted);
@@ -212,7 +212,7 @@
   body {
     margin: 0;
     background-color: var(--bg);
-    background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
+    background-image: radial-gradient(var(--dot-color) 1.2px, transparent 1.2px);
     background-size: var(--dot-size) var(--dot-size);
     color: var(--fg);
     font-size: 1rem;
@@ -253,6 +253,14 @@
     outline-offset: 2px;
     border-radius: 4px;
   }
+}
+
+/* Clickable cards: clear brand border on hover (overrides utility border-brand/50) */
+a:hover [data-slot="card"],
+a[data-slot="card"]:hover,
+button:hover [data-slot="card"],
+button[data-slot="card"]:hover {
+  border-color: var(--accent-brand);
 }
 
 /* Smooth reduced motion respect */

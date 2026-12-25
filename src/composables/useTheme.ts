@@ -20,6 +20,7 @@ export function useTheme() {
     attribute: 'class',
     valueDark: 'dark',
     valueLight: '',
+    initialValue: 'light',
     storageKey: 'devatlas-theme',
     storage,
   })

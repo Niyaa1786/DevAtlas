@@ -16,7 +16,7 @@ const showDocsSidebar = computed(() => route.name !== 'home')
 
 <template>
   <TooltipProvider :delay-duration="250">
-    <div class="min-h-screen bg-background text-foreground">
+    <div class="min-h-screen text-foreground">
       <Navbar />
 
       <div
@@ -25,7 +25,7 @@ const showDocsSidebar = computed(() => route.name !== 'home')
       >
         <!-- Left Sidebar (Desktop: 260px sticky) -->
         <aside
-          class="hidden w-[250px] shrink-0 border-r lg:sticky lg:top-14 lg:block lg:h-[calc(100vh-3.5rem)] "
+          class="hidden w-[260px] shrink-0 border-r bg-card lg:sticky lg:top-14 lg:block lg:h-[calc(100vh-3.5rem)]"
           aria-label="Sidebar khoá học"
         >
           <Sidebar />
