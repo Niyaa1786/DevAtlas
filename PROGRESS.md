@@ -86,15 +86,16 @@
   - `src/content/frontend/libraries/axios-zod/lessons/03-request-options.md` (`e1c8870`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
   - `src/content/frontend/libraries/axios-zod/lessons/04-axios-create.md` (`f9ac11c`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
   - `src/content/frontend/libraries/axios-zod/lessons/05-generic-response.md` (`e1fce3d`) — đủ 7 mục theo khuôn, 3 link chính chủ.
-  - `src/content/frontend/libraries/axios-zod/lessons/06-interceptor-request.md` — đủ 7 mục theo khuôn (277 dòng, 11.472 ký tự, 17 TOC, ví von cổng kiểm soát an ninh sân bay, bảng so sánh 3 nơi gắn token, 2 mục cú pháp 3 lớp + mục 3.3 thứ tự LIFO + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `axios-http.com`). Verified qua Vite SSR parser.
+  - `src/content/frontend/libraries/axios-zod/lessons/06-interceptor-request.md` (`e9b7f17`) — đủ 7 mục theo khuôn, 2 link `axios-http.com`.
+  - `src/content/frontend/libraries/axios-zod/lessons/07-interceptor-response.md` — đủ 7 mục theo khuôn (278 dòng, 11.855 ký tự, 17 TOC, ví von quầy tiếp tân nhận thư, bảng so sánh Request vs Response Interceptor, 2 mục cú pháp 3 lớp + mục 3.3 giữ nguyên `return response` + sơ đồ đọc từ trái sang phải, 4 lỗi thường gặp, 3 câu Quiz, 5 ý tóm tắt, 2 link `axios-http.com`). Verified qua Vite SSR parser.
 
 ## Đang làm
 
-- Đã hoàn tất 5 bài trong lượt này (`axios-zod/02` → `06`). Tổng tiến độ course `axios-zod`: **6/10 bài Part A: Axios** (`01-intro` → `06-interceptor-request`). Course `vue` đã hoàn tất **30/30 bài** từ trước.
+- Đang viết 4 bài cuối của `axios-zod / Part A: Axios` (đã xong `07-interceptor-response`; còn `08-error-handling`, `09-abort-request`, `10-api-structure`).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục `axios-zod / Part A: Axios`)**: 4 bài còn lại của Part A là `07-interceptor-response`, `08-error-handling`, `09-abort-request`, `10-api-structure`, sau đó sang **Part B: Zod** (`11-zod-intro`).
+- **Giai đoạn 3 (tiếp tục `axios-zod / Part A`)**: `08-error-handling`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
