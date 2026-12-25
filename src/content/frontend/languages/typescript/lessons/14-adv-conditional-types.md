@@ -1,5 +1,6 @@
 ---
 title: "Conditional Types (T extends U ? X : Y)"
+navTitle: "Conditional types"
 level: advanced
 course: typescript
 part: "Part B: Nâng cao"

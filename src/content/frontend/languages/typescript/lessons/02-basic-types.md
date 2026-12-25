@@ -1,5 +1,6 @@
 ---
 title: "Các kiểu dữ liệu cơ bản: string, number, boolean, unknown, void, never"
+navTitle: "Basic types"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

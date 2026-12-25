@@ -1,5 +1,6 @@
 ---
 title: "Từ khoá infer trong Conditional Types (trích xuất kiểu thông minh)"
+navTitle: "The infer keyword"
 level: advanced
 course: typescript
 part: "Part B: Nâng cao"

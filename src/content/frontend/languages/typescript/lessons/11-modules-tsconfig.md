@@ -1,5 +1,6 @@
 ---
 title: "Modules (import type / export type) và cấu hình tsconfig.json cơ bản"
+navTitle: "Modules and tsconfig"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Union type và Literal type: mô tả trạng thái hữu hạn an toàn"
+navTitle: "Unions and literals"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

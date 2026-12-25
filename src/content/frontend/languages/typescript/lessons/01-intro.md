@@ -1,5 +1,6 @@
 ---
 title: "TypeScript là gì? Vì sao dùng TypeScript? Cài đặt và biên dịch đầu tiên"
+navTitle: "Introduction"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

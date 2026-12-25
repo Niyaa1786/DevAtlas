@@ -1,5 +1,6 @@
 ---
 title: "interface và type alias: so sánh và khi nào dùng cái nào"
+navTitle: "Interfaces and types"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

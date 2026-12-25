@@ -1,5 +1,6 @@
 ---
 title: "Generic Constraints nâng cao (extends, keyof, T[K])"
+navTitle: "Generic constraints"
 level: advanced
 course: typescript
 part: "Part B: Nâng cao"

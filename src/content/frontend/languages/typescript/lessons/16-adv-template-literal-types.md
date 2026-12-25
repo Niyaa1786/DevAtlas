@@ -1,5 +1,6 @@
 ---
 title: "Template Literal Types (${T}, Uppercase, Capitalize)"
+navTitle: "Template literal types"
 level: advanced
 course: typescript
 part: "Part B: Nâng cao"

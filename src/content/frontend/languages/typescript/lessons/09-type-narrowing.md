@@ -1,5 +1,6 @@
 ---
 title: "Type Narrowing: thu hẹp kiểu với typeof, in, instanceof và Discriminated Union"
+navTitle: "Type narrowing"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

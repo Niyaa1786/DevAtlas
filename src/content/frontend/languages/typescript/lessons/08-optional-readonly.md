@@ -1,5 +1,6 @@
 ---
 title: "Thuộc tính optional (?), readonly và truy cập an toàn với ?. và ??"
+navTitle: "Optional and readonly"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

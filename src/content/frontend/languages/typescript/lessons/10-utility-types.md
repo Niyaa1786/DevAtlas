@@ -1,5 +1,6 @@
 ---
 title: "Utility Types dùng hằng ngày: Partial, Pick, Omit và Record"
+navTitle: "Utility types"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

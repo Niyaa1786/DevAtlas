@@ -1,5 +1,6 @@
 ---
 title: "Định kiểu dữ liệu API thực tế: tổng hợp Part A với fetch và JSONPlaceholder"
+navTitle: "Typing API data"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

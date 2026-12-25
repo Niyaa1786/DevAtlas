@@ -1,5 +1,6 @@
 ---
 title: "Mapped Types ([K in keyof T], modifiers và key remapping)"
+navTitle: "Mapped types"
 level: advanced
 course: typescript
 part: "Part B: Nâng cao"

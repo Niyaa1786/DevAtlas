@@ -1,5 +1,6 @@
 ---
 title: "Generics cơ bản: viết hàm và interface tái sử dụng cho nhiều kiểu"
+navTitle: "Generics"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

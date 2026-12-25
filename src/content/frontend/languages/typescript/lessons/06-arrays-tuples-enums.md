@@ -1,5 +1,6 @@
 ---
 title: "Arrays, Tuples và Enums: mảng có kiểu, cặp cố định và tập hằng số"
+navTitle: "Arrays, tuples, and enums"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

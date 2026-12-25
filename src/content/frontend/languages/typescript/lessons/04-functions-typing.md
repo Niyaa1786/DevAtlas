@@ -1,5 +1,6 @@
 ---
 title: "Định kiểu cho hàm: tham số, giá trị trả về, optional và callback"
+navTitle: "Typing functions"
 level: core
 course: typescript
 part: "Part A: Cơ bản"

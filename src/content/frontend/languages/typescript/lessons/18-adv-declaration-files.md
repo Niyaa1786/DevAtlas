@@ -1,5 +1,6 @@
 ---
 title: "Declaration Files (.d.ts): mô tả kiểu cho code JavaScript và mở rộng module"
+navTitle: "Declaration files"
 level: advanced
 course: typescript
 part: "Part B: Nâng cao"
