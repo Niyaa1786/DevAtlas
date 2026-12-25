@@ -9,13 +9,13 @@ Mỗi bài phải có mục cuối "Đối chiếu tài liệu chính chủ" (AG
 
 - [x] Khung: layout 3 cột, router /:track/:category/:course/:lesson, tokens.css, dark mode
 - [x] Đăng ký tracks.ts + meta.ts (Track → Category → Course → Part, level), sidebar nhóm theo Category
-- [ ] Component: CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, Sidebar, DocsReference (xong), CheatsheetCard (Giai đoạn 4)
+- [x] Component: CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, Sidebar, DocsReference, CheatsheetCard
 - [x] Pipeline render .md (frontmatter, mục lục phải, Shiki, thẻ DocsReference từ frontmatter `docs`)
 - [x] Trang Home (chia Track, 3 khối Category) + TrackHome + CourseHome
-- [ ] Tìm kiếm Ctrl+K xuyên course
-- [ ] Trang Cheatsheet (mỗi course 1 cheatsheet, có tìm kiếm + copy)
-- [ ] Trang Playground (Axios + Zod, gọi API thật)
-- [ ] Deploy Vercel
+- [x] Tìm kiếm Ctrl+K xuyên course
+- [x] Trang Cheatsheet (mỗi course 1 cheatsheet, có tìm kiếm + copy)
+- [x] Trang Playground (Axios + Zod, gọi API thật)
+- [ ] Deploy Vercel (đã cấu hình `vercel.json` SPA rewrite, chờ push/deploy)
 
 # [Frontend / Libraries & Tools] COURSE: axios-zod  (làm đầu tiên)
 

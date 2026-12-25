@@ -135,3 +135,28 @@ export interface TrackDefinition {
 export interface TrackMeta extends Omit<TrackDefinition, 'categories'> {
   categories: CategoryMeta[]
 }
+
+export interface CheatsheetItem {
+  id: string
+  title: string
+  description: string
+  code: string
+  lang: string
+  tags: string[]
+  lessonSlug?: string
+}
+
+export interface CheatsheetSection {
+  id: string
+  title: string
+  items: CheatsheetItem[]
+}
+
+export interface CourseCheatsheet {
+  courseSlug: string
+  track: string
+  category: CategoryId
+  title: string
+  subtitle: string
+  sections: CheatsheetSection[]
+}

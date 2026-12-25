@@ -18,8 +18,11 @@
 - `@fontsource-variable/geist-mono`: `^5.3.1` (có subset `vietnamese`)
 - `shiki`: `^4.6.1` (fine-grained bundle: `shiki/core` + `shiki/engine/javascript`, theme `github-dark-default`, 9 ngôn ngữ web)
 - `markdown-it`: `^15.1.1`, `@types/markdown-it`: `^14.2.0`
+- `axios`: `^1.23.0`
+- `zod`: `^4.6.7`
+- `fuse.js`: `^7.5.0`
 
-*(Chưa cài `axios`, `zod`, `pinia`, `fuse.js` — sẽ cài đúng giai đoạn cần dùng.)*
+*(Không cài `pinia` trong website vì Pinia chỉ là nội dung của course `vue`.)*
 
 ## Đã xong
 
@@ -180,14 +183,23 @@
   - `src/content/frontend/libraries/tailwindcss/lessons/16-adv-group-peer-variants.md` — `level: advanced`, đủ 7 mục theo khuôn (274 dòng, 11.652 ký tự, `group`, `peer`, `has-*:`, 4 lỗi thường gặp, 3 câu Quiz).
   - `src/content/frontend/libraries/tailwindcss/lessons/17-adv-design-tokens.md` — `level: advanced`, đủ 7 mục theo khuôn (278 dòng, 11.631 ký tự, kiến trúc `tokens.css` + `@theme inline`, 4 lỗi thường gặp, 3 câu Quiz). **Hoàn tất 6/6 bài Part B: Nâng cao — trọn bộ 17/17 bài course `tailwindcss`!**
 
+- **Giai đoạn 4: Tìm kiếm, Cheatsheet, Playground & cấu hình deploy Vercel**:
+  - Cài thêm `axios` (`^1.23.0`), `zod` (`^4.6.7`), `fuse.js` (`^7.5.0`).
+  - `src/components/SearchCommand.vue`: nâng cấp tìm kiếm `Ctrl+K` bằng `Fuse.js` (tìm mờ tiếng Việt + tiếng Anh xuyên khoá học, bài học theo `title`, `navTitle`, `courseTitle`, `partTitle`, `slug` và trang nhanh; hỗ trợ phím `↑↓`, `Enter`, `Esc`).
+  - `src/types/content.ts`: bổ sung types `CheatsheetItem`, `CheatsheetSection`, `CourseCheatsheet`.
+  - `src/composables/useCheatsheets.ts`: tự động glob & lazy-load `src/content/*/*/*/cheatsheet.ts` kèm cache bộ nhớ.
+  - `src/components/CheatsheetCard.vue`: thẻ snippet có highlight Shiki, nút Copy (đổi sang `"Đã copy!"` trong 1.5s), tags và link mở thẳng bài học gốc.
+  - 5 file `cheatsheet.ts` cho đủ 5 khoá học: `javascript`, `typescript`, `vue`, `tailwindcss`, `axios-zod` (tách chunk riêng khi build).
+  - `src/views/Cheatsheet.vue`: chuyển khoá học (đồng bộ query `?course=`), lọc snippet theo từ khoá, trạng thái loading/error/empty.
+  - `src/schemas/playground.ts` & `src/api/playgroundApi.ts`: tách riêng schema Zod v4 và service Axios (`baseURL`, `timeout`, `AbortController`, hàm giả lập dữ liệu sai để minh hoạ lỗi runtime).
+  - `src/views/Playground.vue`: chọn tài nguyên (`Users`/`Posts`/`Todos`), giới hạn `_limit`, lọc `userId`, nút huỷ request, bật/tắt giả lập dữ liệu sai, hiển thị trạng thái loading/error/empty, badge HTTP status / thời gian / kết quả Zod, tab dữ liệu hiển thị & Raw JSON.
+  - `vercel.json`: cấu hình SPA rewrite (`/(.*) -> /index.html`).
+  - **Kiểm thử**: `npm.cmd run build` (`vue-tsc -b && vite build`) pass sạch, 0 lỗi TypeScript, 0 cảnh báo Vite (`2.75s`). 5 file `cheatsheet.ts` tách thành 5 chunk lazy riêng (~1.4 kB gzip mỗi chunk); `Playground` tách riêng chunk `53.06 kB` gzip.
+
 ## Đang làm
 
-- Đã hoàn tất trọn bộ **18/18 bài** trong `typescript` (`01-intro` → `18-adv-declaration-files`). Tổng tiến độ:
-  - Course **`vue`**: **30/30 bài** (hoàn tất).
-  - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
-  - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
-  - Course **`typescript`**: **18/18 bài** (`Part A`: 12/12, `Part B`: 6/6 — **hoàn tất**).
-  - Course **`tailwindcss`**: **17/17 bài** (`Part A`: 11/11, `Part B`: 6/6 — **hoàn tất**).
+- Đã hoàn tất Giai đoạn 4 (code, build sạch). Còn lại: thực hiện deploy lên Vercel từ repository/dashboard Vercel.
+- Xác nhận bổ sung: `src/content/tracks.ts` đã tự động glob `meta.ts` của cả 5 khoá học (không cần sửa tay).
 
 ## Bước tiếp theo
 
