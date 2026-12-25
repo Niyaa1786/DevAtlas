@@ -15,7 +15,7 @@ Mỗi bài phải có mục cuối "Đối chiếu tài liệu chính chủ" (AG
 - [x] Tìm kiếm Ctrl+K xuyên course
 - [x] Trang Cheatsheet (mỗi course 1 cheatsheet, có tìm kiếm + copy)
 - [x] Trang Playground (Axios + Zod, gọi API thật)
-- [ ] Deploy Vercel (đã cấu hình `vercel.json` SPA rewrite, chờ push/deploy)
+- [x] Deploy Vercel (đã cấu hình `vercel.json` SPA rewrite và deploy)
 
 # [Frontend / Libraries & Tools] COURSE: axios-zod  (làm đầu tiên)
 
