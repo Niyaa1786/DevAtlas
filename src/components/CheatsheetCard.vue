@@ -67,7 +67,7 @@ async function handleCopy() {
 </script>
 
 <template>
-  <article class="flex h-full flex-col overflow-hidden rounded-[8px] border bg-card">
+  <article class="flex h-full min-w-0 flex-col overflow-hidden rounded-[8px] border bg-card">
     <div class="flex items-start justify-between gap-3 border-b px-4 py-3">
       <div class="min-w-0 space-y-1">
         <h3 class="text-sm font-semibold leading-snug text-foreground">
@@ -98,7 +98,7 @@ async function handleCopy() {
         </span>
       </div>
       <div
-        class="code-block-body overflow-x-auto text-[12.5px]"
+        class="code-block-body cheatsheet-code-block min-w-0 overflow-x-hidden"
         v-html="highlightedHtml || fallbackHtml"
       />
     </div>

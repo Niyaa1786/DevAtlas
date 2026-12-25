@@ -8,6 +8,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light;
   /* Core surfaces & text (Light — high-contrast Stripe cool white/gray) */
   --bg: #FFFFFF;
   --bg-subtle: #F6F8FA;
@@ -84,6 +85,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   /* Core surfaces & text (Dark) */
   --dot-color: rgba(255, 255, 255, 0.13);
   --bg: #0A0A0A;
@@ -367,6 +369,10 @@ button[data-slot="card"]:hover {
 }
 
 /* Shiki code blocks (always soft dark #0F0F10 in both themes) */
+.code-block-body {
+  color-scheme: dark;
+}
+
 .code-block-body pre,
 .code-block-body pre.shiki {
   margin: 0 !important;
@@ -386,6 +392,20 @@ button[data-slot="card"]:hover {
   font-size: inherit;
   font-family: var(--font-mono);
   white-space: pre;
+}
+
+/* Cheatsheet-only soft wrap (does not affect lesson CodeBlock) */
+.code-block-body.cheatsheet-code-block pre,
+.code-block-body.cheatsheet-code-block pre.shiki {
+  font-size: 0.8rem;
+  overflow-x: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.code-block-body.cheatsheet-code-block pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 /* Layer 1 placeholder <...> highlight */

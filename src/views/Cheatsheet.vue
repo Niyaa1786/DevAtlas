@@ -92,7 +92,7 @@ const totalMatched = computed(() =>
 </script>
 
 <template>
-  <div class="mx-auto max-w-[1040px] px-4 py-10 sm:px-6">
+  <div class="mx-auto max-w-[1280px] px-4 py-10 sm:px-6 lg:px-8">
     <header class="space-y-2 border-b pb-6">
       <p class="text-xs font-semibold uppercase tracking-[0.06em] text-brand">Tra cứu nhanh</p>
       <h1 class="text-foreground">Cheatsheet</h1>
@@ -146,7 +146,7 @@ const totalMatched = computed(() =>
     </div>
 
     <!-- Loading state -->
-    <div v-if="isLoading" class="mt-8 grid gap-4 md:grid-cols-2">
+    <div v-if="isLoading" class="mt-8 grid grid-cols-1 gap-4 xl:grid-cols-2">
       <div v-for="i in 4" :key="i" class="h-56 animate-pulse rounded-[8px] border bg-muted/40" />
     </div>
 
@@ -196,7 +196,7 @@ const totalMatched = computed(() =>
         <h3 class="border-b pb-2 text-base font-semibold text-foreground">
           {{ section.title }}
         </h3>
-        <div class="grid gap-4 md:grid-cols-2">
+        <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
           <CheatsheetCard
             v-for="item in section.items"
             :key="item.id"
