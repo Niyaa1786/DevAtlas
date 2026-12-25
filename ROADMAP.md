@@ -45,7 +45,8 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 17-parse-safeparse
 - [x] 18-infer
 - [x] 19-error-fields
-- [ ] 20-transform-coerce  21-refine
+- [x] 20-transform-coerce
+- [x] 21-refine
 
 ## Part C: Kết hợp Axios + Zod (Cơ bản, trọng tâm production)
 
