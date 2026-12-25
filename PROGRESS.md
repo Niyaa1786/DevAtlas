@@ -127,18 +127,19 @@
   - `src/content/frontend/languages/javascript/lessons/03-loops.md` (`811c876`) — đủ 7 mục theo khuôn (284 dòng, 11.338 ký tự, 17 TOC, 1 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/04-functions.md` (`f7fe1ba`) — đủ 7 mục theo khuôn (272 dòng, 10.910 ký tự, 17 TOC, 1 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/05-arrays.md` (`36eb149`) — đủ 7 mục theo khuôn (267 dòng, 11.416 ký tự, 17 TOC, 1 link MDN đã xác minh).
-  - `src/content/frontend/languages/javascript/lessons/06-objects.md` — đủ 7 mục theo khuôn (265 dòng, 12.115 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
+  - `src/content/frontend/languages/javascript/lessons/06-objects.md` (`c862c55`) — đủ 7 mục theo khuôn (265 dòng, 12.115 ký tự, 17 TOC, 3 link MDN đã xác minh).
+  - `src/content/frontend/languages/javascript/lessons/07-modules.md` — đủ 7 mục theo khuôn (270 dòng, 11.479 ký tự, 18 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 1 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
 
 ## Đang làm
 
-- Đã hoàn tất **6 bài** trong `javascript` (`01-intro-variables` → `06-objects`). Tổng tiến độ:
+- Đã hoàn tất **7 bài** trong `javascript` (`01-intro-variables` → `07-modules`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
-  - Course **`javascript`**: **6/17 bài** (`Part A`: 6/12, `Part B`: 0/5).
+  - Course **`javascript`**: **7/17 bài** (`Part A`: 7/12, `Part B`: 0/5).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (tiếp tục `javascript / Part A: Cơ bản`)**: `02-operators-conditions` (toán tử, `===` vs `==`, `if/else`, `switch`, toán tử ba ngôi, truthy/falsy — nguồn MDN), sau đó `03-loops` → `12-error-handling` và Part B (`13-adv-prototype-class` → `17-adv-closures-patterns`).
+- **Giai đoạn 3 (tiếp tục `javascript / Part A: Cơ bản`)**: `08-this-scope-closure` (`this`, scope, closure mức cơ bản — nguồn MDN), sau đó `09-async` → `12-error-handling` và Part B (`13-adv-prototype-class` → `17-adv-closures-patterns`).
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
