@@ -1,5 +1,6 @@
 ---
 title: "Event Loop, Call Stack, Microtask và Macrotask"
+navTitle: "Event loop"
 level: advanced
 course: javascript
 part: "Part B: Nâng cao"

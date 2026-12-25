@@ -1,5 +1,6 @@
 ---
 title: "Mảng và phương thức hằng ngày (map, filter, find, reduce)"
+navTitle: "Arrays"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Bất đồng bộ trong JavaScript (Promise, async/await và try/catch)"
+navTitle: "Async/await"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

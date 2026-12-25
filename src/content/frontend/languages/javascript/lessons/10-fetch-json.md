@@ -1,5 +1,6 @@
 ---
 title: "Gọi API bằng Fetch API và làm việc với JSON (JSON.parse/stringify)"
+navTitle: "Fetch and JSON"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

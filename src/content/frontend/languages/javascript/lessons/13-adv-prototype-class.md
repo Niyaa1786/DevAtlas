@@ -1,5 +1,6 @@
 ---
 title: "Prototype chain và Class hiện đại (extends, super, #private)"
+navTitle: "Prototypes and classes"
 level: advanced
 course: javascript
 part: "Part B: Nâng cao"

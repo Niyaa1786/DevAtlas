@@ -1,5 +1,6 @@
 ---
 title: "ES Modules (import, export, default export và đổi tên với as)"
+navTitle: "ES modules"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

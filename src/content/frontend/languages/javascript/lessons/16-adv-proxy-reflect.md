@@ -1,5 +1,6 @@
 ---
 title: "Proxy và Reflect (chặn thao tác object & nền tảng reactivity)"
+navTitle: "Proxy and Reflect"
 level: advanced
 course: javascript
 part: "Part B: Nâng cao"

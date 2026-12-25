@@ -1,5 +1,6 @@
 ---
 title: "Mẫu ứng dụng thực chiến của Closure (debounce, memoize, once)"
+navTitle: "Closure patterns"
 level: advanced
 course: javascript
 part: "Part B: Nâng cao"

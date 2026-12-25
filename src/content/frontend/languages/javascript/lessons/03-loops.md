@@ -1,5 +1,6 @@
 ---
 title: "Vòng lặp (for, for...of, while) và điều khiển luồng (break/continue)"
+navTitle: "Loops"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

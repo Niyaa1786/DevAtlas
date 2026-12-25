@@ -1,5 +1,6 @@
 ---
 title: "Xử lý lỗi chủ động (try/catch/finally, throw và Error tuỳ chỉnh)"
+navTitle: "Error handling"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Phạm vi biến (scope), từ khoá this và closure mức cơ bản"
+navTitle: "Scope and closures"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Giới thiệu JavaScript, biến (const/let) và các kiểu dữ liệu cơ bản"
+navTitle: "Variables and types"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

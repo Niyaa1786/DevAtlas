@@ -1,5 +1,6 @@
 ---
 title: "Hàm (function declaration, arrow function, tham số mặc định và early return)"
+navTitle: "Functions"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

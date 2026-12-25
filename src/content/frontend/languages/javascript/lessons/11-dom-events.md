@@ -1,5 +1,6 @@
 ---
 title: "DOM và sự kiện cơ bản (querySelector, addEventListener, preventDefault)"
+navTitle: "DOM and events"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

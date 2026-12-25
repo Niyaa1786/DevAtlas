@@ -1,5 +1,6 @@
 ---
 title: "Iterators và Generators (Symbol.iterator, function* và yield)"
+navTitle: "Iterators and generators"
 level: advanced
 course: javascript
 part: "Part B: Nâng cao"

@@ -1,5 +1,6 @@
 ---
 title: "Toán tử, so sánh chặt (===) và câu lệnh điều kiện (if/else, switch)"
+navTitle: "Operators and conditionals"
 level: core
 course: javascript
 part: "Part A: Cơ bản"

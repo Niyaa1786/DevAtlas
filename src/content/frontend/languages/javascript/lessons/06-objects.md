@@ -1,5 +1,6 @@
 ---
 title: "Object (destructuring, spread, optional chaining ?. và nullish ??)"
+navTitle: "Objects"
 level: core
 course: javascript
 part: "Part A: Cơ bản"
