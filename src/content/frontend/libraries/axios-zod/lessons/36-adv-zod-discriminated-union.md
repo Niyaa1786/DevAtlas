@@ -149,6 +149,23 @@ function assertNever(value: never): never {
 
 Nếu các nhánh là kiểu nguyên thuỷ (ví dụ `z.union([z.string(), z.number()])` cho `EntityId`), bạn không có object hay trường discriminator — lúc đó dùng `z.union()` thường là đúng nhất.
 
+### 3.4. Ví dụ thực tế: Kiểm tra mảng sự kiện hỗn hợp từ API
+
+```ts
+import * as z from 'zod'
+import { NotificationSchema } from '@/schemas/notification'
+
+const NotificationsListSchema = z.array(NotificationSchema)
+
+const parsed = NotificationsListSchema.safeParse([
+  { type: 'email', to: 'leanne@example.com', subject: 'Welcome' },
+  { type: 'sms', phone: '0901234567', body: 'OTP: 123456' },
+])
+if (parsed.success) console.log('Valid count:', parsed.data.length)
+```
+
+Nhờ `z.discriminatedUnion()`, chỉ cần 1 dòng sai (như email thiếu `@`), Zod báo thẳng lỗi tại `[0, 'to']` thay vì liệt kê hàng loạt lỗi của cả nhánh SMS và Push.
+
 ## 4. Lỗi thường gặp
 
 ### Lỗi 1. Hai nhánh cùng dùng chung giá trị `z.literal()` cho discriminator

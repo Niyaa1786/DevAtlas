@@ -163,6 +163,22 @@ console.log(valid.parent?.name) // 'Frontend'
 
 Với getter đơn giản trả về `z.array(SelfSchema)` hoặc `SelfSchema.nullable()`, TypeScript tự suy luận ổn định. Riêng khi bạn bọc `z.discriminatedUnion([NodeA, NodeB])` bên trong getter, bạn nên gắn thêm kiểu trả về tường minh (ví dụ `get next(): z.ZodDiscriminatedUnion<...>`) để tránh giới hạn đệ quy của TypeScript.
 
+### 3.4. Ví dụ thực tế: Tải cây bình luận qua `request()`
+
+```ts
+import { request } from '@/api/request'
+import { CommentSchema, type Comment } from '@/schemas/comment'
+import * as z from 'zod'
+
+const CommentsTreeSchema = z.array(CommentSchema)
+
+export function getPostComments(postId: number, signal?: AbortSignal): Promise<Comment[]> {
+  return request({ url: `/posts/${postId}/comments`, signal }, CommentsTreeSchema)
+}
+```
+
+Nhờ tích hợp trực tiếp vào `request()`, toàn bộ cây bình luận ở mọi cấp độ sâu đều được kiểm chứng tự động trước khi render đệ quy trên UI Vue.
+
 ## 4. Lỗi thường gặp
 
 ### Lỗi 1. Tham chiếu thẳng `CommentSchema` không qua getter

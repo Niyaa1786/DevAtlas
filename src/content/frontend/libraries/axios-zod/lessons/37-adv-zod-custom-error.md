@@ -176,6 +176,21 @@ if (!result.success) console.log(result.error.issues[0]?.message)
 
 Nhờ thứ tự ưu tiên, `customError` tự động chảy qua `z.flattenError(result.error)`, `z.treeifyError(result.error)` lẫn `z.prettifyError(result.error)` mà bạn không phải sửa bất kỳ component form nào!
 
+### 3.4. Ví dụ hoàn chỉnh: Thứ tự ưu tiên hoạt động ra sao?
+
+```ts
+import * as z from 'zod'
+import { setupZodLocale } from '@/schemas/config'
+
+setupZodLocale()
+const UserSchema = z.object({
+  name: z.string().min(2), // Dùng customError toàn cục ("Giá trị tối thiểu là 2.")
+  email: z.email({ error: 'Vui lòng nhập email hợp lệ.' }), // Ưu tiên schema-level
+})
+const res = UserSchema.safeParse({ name: 'A', email: 'bad' })
+if (!res.success) console.log(z.flattenError(res.error).fieldErrors)
+```
+
 ## 4. Lỗi thường gặp
 
 ### Lỗi 1. Gọi `setupZodLocale()` quá muộn (sau khi đã parse `env.ts`)
