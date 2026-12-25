@@ -142,19 +142,20 @@
   - `src/content/frontend/languages/javascript/lessons/17-adv-closures-patterns.md` — `level: advanced`, đủ 7 mục theo khuôn (306 dòng, 10.593 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 1 link MDN đã xác minh). **Hoàn tất trọn bộ 17/17 bài course `javascript`!**
 - **Giai đoạn 3 — Course `typescript` / Part A: Cơ bản** (đối chiếu `typescriptlang.org/docs`):
   - `src/content/frontend/languages/typescript/lessons/01-intro.md` (`fa06460`) — đủ 7 mục theo khuôn (292 dòng, 14.314 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 3 link `typescriptlang.org` đã xác minh).
-  - `src/content/frontend/languages/typescript/lessons/02-basic-types.md` — đủ 7 mục theo khuôn (296 dòng, 13.150 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/02-basic-types.md` (`64eb375`) — đủ 7 mục theo khuôn (296 dòng, 13.150 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
+  - `src/content/frontend/languages/typescript/lessons/03-interface-type.md` — đủ 7 mục theo khuôn (323 dòng, 13.151 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link `typescriptlang.org` đã xác minh).
 
 ## Đang làm
 
-- Đã hoàn tất **2/18 bài** trong `typescript` (`01-intro` → `02-basic-types`). Tổng tiến độ:
+- Đã hoàn tất **3/18 bài** trong `typescript` (`01-intro` → `03-interface-type`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
   - Course **`javascript`**: **17/17 bài** (`Part A`: 12/12, `Part B`: 5/5 — **hoàn tất**).
-  - Course **`typescript`**: **2/18 bài** (`Part A`: 2/12, `Part B`: 0/6).
+  - Course **`typescript`**: **3/18 bài** (`Part A`: 3/12, `Part B`: 0/6).
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `03-interface-type` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
+- **Giai đoạn 3 (đang làm `typescript / Part A: Cơ bản`)**: bài kế tiếp là `04-functions-typing` (nguồn `typescriptlang.org/docs`). Sau khi xong 18/18 bài `typescript`, chuyển sang **`tailwindcss`**.
 - Lưu ý: khi xong `javascript` sẽ chuyển sang `typescript` rồi `tailwindcss`.
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
