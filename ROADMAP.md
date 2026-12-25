@@ -92,7 +92,8 @@ Nguồn chính chủ: developer.mozilla.org (MDN)
 ## Part B: Nâng cao
 
 - [x] 13-adv-prototype-class
-- [ ] 14-adv-event-loop  15-adv-generators-iterators
+- [x] 14-adv-event-loop
+- [ ] 15-adv-generators-iterators
 - [ ] 16-adv-proxy-reflect  17-adv-closures-patterns
 
 # [Frontend / Programming Languages] COURSE: typescript

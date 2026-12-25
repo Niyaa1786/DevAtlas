@@ -135,14 +135,15 @@
   - `src/content/frontend/languages/javascript/lessons/11-dom-events.md` (`0c66369`) — đủ 7 mục theo khuôn (266 dòng, 10.828 ký tự, 17 TOC, 1 link MDN đã xác minh).
   - `src/content/frontend/languages/javascript/lessons/12-error-handling.md` (`4ddc2ee`) — đủ 7 mục theo khuôn (298 dòng, 10.408 ký tự, 17 TOC, 1 link MDN đã xác minh). **Hoàn tất 12/12 bài Part A: Cơ bản!**
 - **Giai đoạn 3 — Course `javascript` / Part B: Nâng cao** (`level: advanced`, đối chiếu MDN Web Docs):
-  - `src/content/frontend/languages/javascript/lessons/13-adv-prototype-class.md` — `level: advanced`, đủ 7 mục theo khuôn (285 dòng, 10.766 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
+  - `src/content/frontend/languages/javascript/lessons/13-adv-prototype-class.md` (`f06c101`) — `level: advanced`, đủ 7 mục theo khuôn (285 dòng, 10.766 ký tự, 17 TOC, 2 link MDN đã xác minh).
+  - `src/content/frontend/languages/javascript/lessons/14-adv-event-loop.md` — `level: advanced`, đủ 7 mục theo khuôn (270 dòng, 10.713 ký tự, 17 TOC, 2 template, 2 sơ đồ, 2 bảng giải phẫu, 4 lỗi thường gặp, 3 câu Quiz, 2 link MDN đã xác minh). Verified qua Vite SSR parser (`over25lines=0`, `contains_any=false`).
 
 ## Đang làm
 
-- Đã hoàn tất **13 bài** trong `javascript` (`01-intro-variables` → `13-adv-prototype-class`). Tổng tiến độ:
+- Đã hoàn tất **14 bài** trong `javascript` (`01-intro-variables` → `14-adv-event-loop`). Tổng tiến độ:
   - Course **`vue`**: **30/30 bài** (hoàn tất).
   - Course **`axios-zod`**: **37/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 8/8 — **hoàn tất**).
-  - Course **`javascript`**: **13/17 bài** (`Part A`: 12/12, `Part B`: 1/5).
+  - Course **`javascript`**: **14/17 bài** (`Part A`: 12/12, `Part B`: 2/5).
 
 ## Bước tiếp theo
 
