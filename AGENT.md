@@ -37,9 +37,9 @@ src/
 ├─ components/          (CodeBlock, LessonLayout, Quiz, SyntaxBreakdown, CheatsheetCard, Sidebar, DocsReference)
 ├─ composables/
 ├─ content/
-│  ├─ tracks.ts                       (track → category → danh sách course)
+│  ├─ tracks.ts                       (chỉ khai báo Track & Category; tự glob meta.ts để sinh danh sách khoá học)
 │  └─ <track>/<category>/<course>/
-│     ├─ meta.ts                      (tên, mô tả, icon, danh sách Part: id, title, level, description — KHÔNG có mảng lessons)
+│     ├─ meta.ts                      (tên, mô tả, icon, order, draft?, danh sách Part — KHÔNG có mảng lessons)
 │     ├─ cheatsheet.ts
 │     └─ lessons/NN-ten-bai.md        (frontmatter: title, navTitle, level, part, order, goals, quiz, docs; slug = tên file bỏ .md)
 ├─ views/               (Home, TrackHome, CourseHome, Lesson, Cheatsheet, Playground)
@@ -61,7 +61,73 @@ Ví dụ: src/content/frontend/libraries/axios-zod/lessons/01-intro.md
   - Trang bài học, breadcrumb, nút Trước/Sau và search vẫn hiển thị `title` đầy đủ; search tìm được cả `title` và `navTitle`.
   - Ví dụ: `"Introduction"`, `"Variables and types"`, `"Operators and conditionals"`, `"Loops"`, `"Functions"`, `"Arrays"`, `"Objects"`, `"ES modules"`, `"Scope and closures"`, `"Async/await"`, `"Fetch and JSON"`, `"DOM and events"`.
 - Thêm bài mới chỉ cần tạo file `.md`, KHÔNG sửa `meta.ts`.
-- Thêm course/track mới = thêm thư mục content + đăng ký trong tracks.ts và meta.ts (thông tin course và các Part), KHÔNG sửa khung.
+- Thêm khoá học mới: KHÔNG cần sửa `tracks.ts` hay bất kỳ file nào ngoài thư mục của khoá đó.
+  1. Tạo thư mục `src/content/<track>/<category>/<course>/` (ví dụ `src/content/frontend/libraries/vitest/`).
+  2. Tạo file `meta.ts` với `track`, `category`, `slug` khớp đúng tên 3 thư mục, kèm `order` (số thứ tự không trùng trong cùng `track/category`) và tuỳ chọn `draft: true` nếu muốn ẩn khi đang viết dở.
+  3. Tạo các file bài học trong `src/content/<track>/<category>/<course>/lessons/NN-ten-bai.md` có `part` khớp đúng `title` của một Part trong `meta.ts`.
+  4. Chạy `npm run dev` — hệ thống tự đăng ký khoá học, tự dựng `recommendedPath`, search, Cheatsheet và Home; nếu sai thư mục, trùng `order`, hoặc lệch `part` sẽ có cảnh báo trong console dev.
+
+Mẫu `meta.ts`:
+
+```ts
+import type { CourseMetaFile } from '@/types/content'
+
+const meta: CourseMetaFile = {
+  slug: '<course-slug>',
+  track: 'frontend', // khớp thư mục <track>
+  category: 'libraries', // khớp thư mục <category>
+  title: 'Course Full Name',
+  shortTitle: 'Course Name',
+  description: 'Mô tả ngắn gọn khoá học.',
+  icon: 'BookOpen', // tên icon lucide trong src/lib/icons.ts
+  order: 3, // số thứ tự trong cùng track/category
+  // draft: true, // bật để ẩn khoá học đang viết dở
+  orderLabel: 'Bước 3',
+  officialDocs: [
+    { label: 'Official Docs', url: 'https://example.com/docs' },
+  ],
+  parts: [
+    {
+      id: 'core',
+      title: 'Part A: Cơ bản',
+      level: 'core',
+      description: 'Các khái niệm dùng hằng ngày.',
+    },
+    {
+      id: 'advanced',
+      title: 'Part B: Nâng cao',
+      level: 'advanced',
+      description: 'Tuỳ chọn, học khi đã vững phần Cơ bản.',
+    },
+  ],
+}
+
+export default meta
+```
+
+Mẫu frontmatter bài học (`lessons/01-intro.md`):
+
+```yaml
+---
+title: "Giới thiệu <Tên công nghệ> và ví dụ đầu tiên"
+navTitle: "Introduction"
+level: core
+course: <course-slug>
+part: "Part A: Cơ bản"
+order: 1
+goals:
+  - "Hiểu ..."
+  - "Biết ..."
+docs:
+  - label: "Official Docs"
+    url: "https://example.com/docs"
+quiz:
+  - question: "Câu hỏi?"
+    options: ["A", "B", "C", "D"]
+    answer: 0
+    explanation: "Giải thích đáp án."
+---
+```
 - Mỗi course chia thành các **Part** (ví dụ course Vue: Cơ bản, Vue Router, Pinia, Nâng cao).
 - Mỗi course có Part cuối tên **"Nâng cao"** (xem mục 6).
 
