@@ -66,8 +66,9 @@ Nguồn chính chủ: axios-http.com, zod.dev
 - [x] 32-adv-axios-retry-cache
 - [x] 33-adv-zod-preprocess-pipe
 - [x] 34-adv-zod-brand
-- [ ] 35-adv-zod-recursive
-- [ ] 36-adv-zod-discriminated-union  37-adv-zod-custom-error
+- [x] 35-adv-zod-recursive
+- [x] 36-adv-zod-discriminated-union
+- [x] 37-adv-zod-custom-error
 
 # [Frontend / Programming Languages] COURSE: javascript
 
