@@ -1,5 +1,6 @@
 ---
 title: "Navigation Guards: chặn, chuyển hướng và dọn dẹp khi đổi trang"
+navTitle: "Navigation guards"
 level: core
 course: vue
 part: "Part B: Vue Router"

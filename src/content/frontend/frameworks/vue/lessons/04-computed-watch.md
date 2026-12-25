@@ -1,5 +1,6 @@
 ---
 title: "Computed properties và Watchers (computed / watch)"
+navTitle: "Computed and watchers"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

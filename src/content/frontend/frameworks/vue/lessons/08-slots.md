@@ -1,5 +1,6 @@
 ---
 title: "Slots: Truyền giao diện từ Cha vào Con (<slot>, Named Slots)"
+navTitle: "Slots"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Nested Routes: Route lồng nhau với children và <RouterView />"
+navTitle: "Nested routes"
 level: core
 course: vue
 part: "Part B: Vue Router"

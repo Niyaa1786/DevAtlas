@@ -1,5 +1,6 @@
 ---
 title: "Plugins: đóng gói tính năng dùng chung cho cả ứng dụng Vue"
+navTitle: "Plugins"
 level: advanced
 course: vue
 part: "Part D: Nâng cao"

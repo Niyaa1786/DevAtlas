@@ -1,5 +1,6 @@
 ---
 title: "Giới thiệu Vue 3, cài đặt dự án và cấu trúc file .vue (<script setup>)"
+navTitle: "Introduction"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

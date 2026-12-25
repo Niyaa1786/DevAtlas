@@ -1,5 +1,6 @@
 ---
 title: "Render functions: dựng giao diện bằng h() thay cho template"
+navTitle: "Render functions"
 level: advanced
 course: vue
 part: "Part D: Nâng cao"

@@ -1,5 +1,6 @@
 ---
 title: "Teleport và Suspense: đặt nội dung ra ngoài cây DOM và chờ dữ liệu bất đồng bộ"
+navTitle: "Teleport and Suspense"
 level: advanced
 course: vue
 part: "Part D: Nâng cao"

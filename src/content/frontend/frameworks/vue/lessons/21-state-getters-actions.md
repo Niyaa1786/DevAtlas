@@ -1,5 +1,6 @@
 ---
 title: "State, getters, actions: sửa dữ liệu, tính giá trị và đặt logic trong store"
+navTitle: "State, getters, actions"
 level: core
 course: vue
 part: "Part C: Pinia"

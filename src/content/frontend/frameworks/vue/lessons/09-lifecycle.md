@@ -1,5 +1,6 @@
 ---
 title: "Vòng đời Component (Lifecycle Hooks: onMounted, onUnmounted)"
+navTitle: "Lifecycle hooks"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

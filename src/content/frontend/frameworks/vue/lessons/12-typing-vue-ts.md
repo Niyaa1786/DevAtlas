@@ -1,5 +1,6 @@
 ---
 title: "Typing Vue 3 với TypeScript (defineProps, defineEmits, withDefaults)"
+navTitle: "TypeScript with Vue"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

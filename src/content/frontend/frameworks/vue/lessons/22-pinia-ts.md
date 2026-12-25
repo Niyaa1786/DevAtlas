@@ -1,5 +1,6 @@
 ---
 title: "Pinia với TypeScript: gõ kiểu cho state, getters và actions"
+navTitle: "TypeScript with Pinia"
 level: core
 course: vue
 part: "Part C: Pinia"

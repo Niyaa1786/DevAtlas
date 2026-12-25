@@ -1,5 +1,6 @@
 ---
 title: "storeToRefs: lấy state và getters ra mà không mất reactivity"
+navTitle: "Using storeToRefs"
 level: core
 course: vue
 part: "Part C: Pinia"

@@ -1,5 +1,6 @@
 ---
 title: "Custom directives: tự tạo v-xxx để thao tác trực tiếp lên DOM"
+navTitle: "Custom directives"
 level: advanced
 course: vue
 part: "Part D: Nâng cao"

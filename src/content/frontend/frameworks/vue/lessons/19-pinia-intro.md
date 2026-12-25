@@ -1,5 +1,6 @@
 ---
 title: "Pinia là gì? Cài đặt và đăng ký Pinia vào app Vue"
+navTitle: "Pinia setup"
 level: core
 course: vue
 part: "Part C: Pinia"

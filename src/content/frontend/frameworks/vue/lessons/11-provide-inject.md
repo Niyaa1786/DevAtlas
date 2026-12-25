@@ -1,5 +1,6 @@
 ---
 title: "Provide / Inject: Truyền dữ liệu xuyên nhiều cấp component"
+navTitle: "Provide and inject"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

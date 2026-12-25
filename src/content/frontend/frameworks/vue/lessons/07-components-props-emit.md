@@ -1,5 +1,6 @@
 ---
 title: "Component, Props và Emit: Giao tiếp Cha ↔ Con"
+navTitle: "Components, props, emits"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

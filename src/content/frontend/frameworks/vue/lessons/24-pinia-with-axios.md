@@ -1,5 +1,6 @@
 ---
 title: "Pinia với Axios: gọi API trong action, quản lý loading và lỗi"
+navTitle: "Pinia with Axios"
 level: core
 course: vue
 part: "Part C: Pinia"

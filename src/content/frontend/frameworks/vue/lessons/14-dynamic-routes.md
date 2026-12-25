@@ -1,5 +1,6 @@
 ---
 title: "Dynamic Routes: Đường dẫn động (:id), useRoute() và trang 404"
+navTitle: "Dynamic routes"
 level: core
 course: vue
 part: "Part B: Vue Router"

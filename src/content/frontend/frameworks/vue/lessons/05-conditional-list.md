@@ -1,5 +1,6 @@
 ---
 title: "Render có điều kiện và danh sách (v-if / v-show / v-for)"
+navTitle: "Conditionals and lists"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

@@ -1,5 +1,6 @@
 ---
 title: "Composables: Tái sử dụng logic có state (use...)"
+navTitle: "Composables"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

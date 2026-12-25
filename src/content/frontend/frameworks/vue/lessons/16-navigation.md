@@ -1,5 +1,6 @@
 ---
 title: "Điều hướng: RouterLink và useRouter"
+navTitle: "Navigation"
 level: core
 course: vue
 part: "Part B: Vue Router"

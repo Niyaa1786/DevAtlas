@@ -1,5 +1,6 @@
 ---
 title: "Xử lý sự kiện và Form: v-on (@) và v-model"
+navTitle: "Events and forms"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

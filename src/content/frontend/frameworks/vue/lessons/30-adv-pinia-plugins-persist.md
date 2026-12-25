@@ -1,5 +1,6 @@
 ---
 title: "Pinia plugins và persist: mở rộng store và lưu state qua lần tải lại trang"
+navTitle: "Pinia plugins and persist"
 level: advanced
 course: vue
 part: "Part D: Nâng cao"

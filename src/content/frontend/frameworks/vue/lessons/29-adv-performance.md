@@ -1,5 +1,6 @@
 ---
 title: "Tối ưu hiệu năng: props ổn định, v-once, v-memo và shallowRef"
+navTitle: "Performance optimization"
 level: advanced
 course: vue
 part: "Part D: Nâng cao"

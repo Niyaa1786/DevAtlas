@@ -1,5 +1,6 @@
 ---
 title: "Lazy loading routes: chỉ tải trang khi người dùng cần"
+navTitle: "Lazy-loaded routes"
 level: core
 course: vue
 part: "Part B: Vue Router"

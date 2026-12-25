@@ -1,5 +1,6 @@
 ---
 title: "Cú pháp Template: Interpolation, v-bind (:), biểu thức và Directive"
+navTitle: "Template syntax"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

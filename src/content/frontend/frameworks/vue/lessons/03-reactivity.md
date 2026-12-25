@@ -1,5 +1,6 @@
 ---
 title: "Reactivity với ref() và reactive()"
+navTitle: "Reactivity fundamentals"
 level: core
 course: vue
 part: "Part A: Vue cơ bản"

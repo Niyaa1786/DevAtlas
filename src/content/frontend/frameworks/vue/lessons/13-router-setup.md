@@ -1,5 +1,6 @@
 ---
 title: "Cài đặt và cấu hình Vue Router 4 (createRouter, RouterView)"
+navTitle: "Router setup"
 level: core
 course: vue
 part: "Part B: Vue Router"

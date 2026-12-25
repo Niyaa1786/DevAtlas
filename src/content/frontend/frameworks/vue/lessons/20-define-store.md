@@ -1,5 +1,6 @@
 ---
 title: "defineStore: setup store và option store"
+navTitle: "Defining stores"
 level: core
 course: vue
 part: "Part C: Pinia"
