@@ -113,16 +113,19 @@
   - `src/content/frontend/libraries/axios-zod/lessons/28-project-structure.md` (`340dd84`) — đủ 7 mục theo khuôn.
   - `src/content/frontend/libraries/axios-zod/lessons/29-production-checklist.md` (`8dd97a7`) — đủ 7 mục theo khuôn. **Hoàn tất 8/8 bài Part C: Kết hợp Axios + Zod.**
 - **Giai đoạn 3 — Course `axios-zod` / Part D: Nâng cao**:
-  - `src/content/frontend/libraries/axios-zod/lessons/30-adv-axios-adapter-transform.md` — `level: advanced`, đủ 7 mục theo khuôn (`transformRequest`, `transformResponse`, `adapter`).
-  - `src/content/frontend/libraries/axios-zod/lessons/31-adv-axios-progress.md` — `level: advanced`, đủ 7 mục theo khuôn (`onUploadProgress`, `onDownloadProgress`, `FormData`, `saveBlob`).
+  - `src/content/frontend/libraries/axios-zod/lessons/30-adv-axios-adapter-transform.md` (`2994759`) — `level: advanced`, đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/31-adv-axios-progress.md` (`62b43a5`) — `level: advanced`, đủ 7 mục theo khuôn.
+  - `src/content/frontend/libraries/axios-zod/lessons/32-adv-axios-retry-cache.md` — `level: advanced`, đủ 7 mục theo khuôn (`withRetry`, exponential backoff, `withCache` TTL).
+  - `src/content/frontend/libraries/axios-zod/lessons/33-adv-zod-preprocess-pipe.md` — `level: advanced`, đủ 7 mục theo khuôn (`z.preprocess`, `.pipe`, `z.NEVER`).
+  - `src/content/frontend/libraries/axios-zod/lessons/34-adv-zod-brand.md` — `level: advanced`, đủ 7 mục theo khuôn (`.brand()` cho `UserId`, `PostId`, `VerifiedEmail`).
 
 ## Đang làm
 
-- Đã hoàn tất **10 bài** trong lượt này (`axios-zod/22` → `31`): trọn bộ **Part C: Kết hợp Axios + Zod (8/8)** và **2/8 bài Part D: Nâng cao**. Tổng tiến độ course `axios-zod`: **31/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 2/8). Course `vue` đã hoàn tất **30/30 bài** từ trước.
+- Đã hoàn tất **3 bài** trong lượt này (`axios-zod/32`, `33`, `34`). Tổng tiến độ course `axios-zod`: **34/37 bài** (`Part A`: 10/10, `Part B`: 11/11, `Part C`: 8/8, `Part D`: 5/8). Course `vue` đã hoàn tất **30/30 bài** từ trước.
 
 ## Bước tiếp theo
 
-- **Giai đoạn 3 (6 bài cuối của `axios-zod / Part D: Nâng cao`)**: `32-adv-axios-retry-cache`, `33-adv-zod-preprocess-pipe`, `34-adv-zod-brand`, `35-adv-zod-recursive`, `36-adv-zod-discriminated-union`, `37-adv-zod-custom-error`. Xong là hoàn tất **37/37 bài course `axios-zod`** → chuyển sang course `javascript` (MDN).
+- **Giai đoạn 3 (3 bài cuối cùng của `axios-zod / Part D: Nâng cao`)**: `35-adv-zod-recursive`, `36-adv-zod-discriminated-union`, `37-adv-zod-custom-error`. Xong là hoàn tất **37/37 bài course `axios-zod`** → chuyển sang course `javascript` (MDN).
 - Danh sách bài không còn gõ tay trong `meta.ts`. `loadCourseMeta` đọc `lessons/*.md` (chỉ frontmatter) và điền `parts[].lessons`. Thêm bài mới chỉ cần tạo file `.md`, không sửa `meta.ts`.
   - Lưu ý: khi chuyển sang Giai đoạn 3 các course khác, nhớ đồng bộ thứ tự `ROADMAP.md` (`axios-zod` từ `02-http-methods` → `javascript` → `typescript` → `vue` → `tailwindcss`). Frontmatter `part` của bài phải khớp `title` Part trong `meta.ts`.
 - **Cải tiến nhỏ cần duyệt cho `src/lib/shiki.ts`**: ở bài `vue/01-intro-setup.md`, code block Lớp 1 ngôn ngữ `vue` có các thẻ thật `<template>`, `<h1>` hiện cũng khớp regex `/<([a-zA-Z][a-zA-Z0-9]*)>/g` của `preparePlaceholders()`. Chưa sửa vì quy tắc lượt này chỉ tạo/sửa file bài đang làm — có thể bổ sung danh sách bỏ qua thẻ HTML/Vue ở lượt bảo trì riêng.
